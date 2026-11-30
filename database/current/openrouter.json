@@ -1,9 +1,167 @@
 {
   "source": "openrouter",
-  "fetched_at": "2026-11-30T12:23:09.213100+00:00",
+  "fetched_at": "2026-11-30T18:21:03.041880+00:00",
   "api_url": "https://openrouter.ai/api/v1/models",
-  "model_count": 472,
+  "model_count": 469,
   "data": [
+    {
+      "id": "~moonshotai/kimi-pro-latest",
+      "canonical_slug": "~moonshotai/kimi-pro-latest",
+      "alias_target": {
+        "name": "MoonshotAI: Kimi K3.1 Pro",
+        "slug": "moonshotai/kimi-k3.1-pro"
+      },
+      "hugging_face_id": null,
+      "name": "MoonshotAI: Kimi Pro Latest",
+      "created": 1796047803,
+      "description": "This model always redirects to the latest model in the Kimi Pro family.",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Router",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.0000002403",
+        "completion": "0.0000081523",
+        "input_cache_read": "0.0000002"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "default_parameters": {
+        "top_p": 0.95
+      },
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/~moonshotai/kimi-pro-latest/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low",
+          "none"
+        ],
+        "default_effort": "max"
+      }
+    },
+    {
+      "id": "stepfun/step-5",
+      "canonical_slug": "stepfun/step-5-20261130",
+      "hugging_face_id": null,
+      "name": "StepFun: Step 5",
+      "created": 1796019325,
+      "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
+      "context_length": 1000000,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.000001",
+        "completion": "0.0000027",
+        "input_cache_read": "0.0000001"
+      },
+      "top_provider": {
+        "context_length": 1000000,
+        "max_completion_tokens": 64000,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/stepfun/step-5-20261130/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low"
+        ],
+        "default_effort": "max"
+      }
+    },
     {
       "id": "inclusionai/lingsante-3.1-air-vl",
       "canonical_slug": "inclusionai/lingsante-3.1-air-vl-20261126",
@@ -60,6 +218,71 @@
       "expiration_date": null,
       "links": {
         "details": "/api/v1/models/inclusionai/lingsante-3.1-air-vl-20261126/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true
+      }
+    },
+    {
+      "id": "inclusionai/ling-3.2-air",
+      "canonical_slug": "inclusionai/ling-3.2-air-20261125",
+      "hugging_face_id": "inclusionAI/Ling-3.2-air",
+      "name": "inclusionAI: Ling 3.2 Air",
+      "created": 1795589560,
+      "description": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybrid-linear Mixture-of-Experts (MoE) architecture...",
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text+image->text",
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.0000005",
+        "completion": "0.000001",
+        "input_cache_read": "0.00000005"
+      },
+      "top_provider": {
+        "context_length": 262144,
+        "max_completion_tokens": 32768,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "seed",
+        "stop",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/inclusionai/ling-3.2-air-20261125/endpoints"
       },
       "endpoints": [
         "/api/v1/chat/completions",
@@ -1637,9 +1860,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000035",
-        "completion": "0.0000001405",
-        "input_cache_read": "0.0000000015"
+        "prompt": "0.00000007",
+        "completion": "0.000000281",
+        "input_cache_read": "0.000000003"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -2719,78 +2942,6 @@
           "low"
         ],
         "default_effort": "medium"
-      }
-    },
-    {
-      "id": "nex-agi/nex-n2.6",
-      "canonical_slug": "nex-agi/nex-n2.6-20261110",
-      "hugging_face_id": "nex-agi/Nex-N2.6",
-      "name": "Nex AGI: Nex-N2.6",
-      "created": 1794282379,
-      "description": "Nex-N2.6 is an agentic model from Nex AGI, built on [GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash-BF16) with about 321B parameters. It is suited for computer use, coding, and long-horizon tasks that involve tools. Compared with...",
-      "context_length": 262144,
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.00000012",
-        "completion": "0.0000004",
-        "input_cache_read": "0.000000024"
-      },
-      "top_provider": {
-        "context_length": 262144,
-        "max_completion_tokens": 235929,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": 0.7,
-        "top_p": 0.95,
-        "top_k": 40
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/nex-agi/nex-n2.6-20261110/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "reasoning": {
-        "mandatory": true,
-        "supported_efforts": [
-          "high",
-          "medium"
-        ],
-        "default_effort": "high"
       }
     },
     {
@@ -5157,9 +5308,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -5932,124 +6083,6 @@
       "reasoning": {
         "mandatory": false,
         "default_enabled": true
-      }
-    },
-    {
-      "id": "moondream/moondream3-preview",
-      "canonical_slug": "moondream/moondream3-preview-20261013",
-      "hugging_face_id": "moondream/moondream3-preview",
-      "name": "Moondream: Moondream 3 Preview",
-      "created": 1792102385,
-      "description": "Moondream 3 Preview is a vision-language model from Moondream with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and visual reasoning over images, with...",
-      "context_length": 32000,
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000025"
-      },
-      "top_provider": {
-        "context_length": 32000,
-        "max_completion_tokens": 4096,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_completion_tokens",
-        "max_tokens",
-        "reasoning",
-        "temperature",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": 0.2,
-        "top_p": 0.9
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/moondream/moondream3-preview-20261013/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false
-      }
-    },
-    {
-      "id": "moondream/moondream3.1-9b-a2b",
-      "canonical_slug": "moondream/moondream3.1-9b-a2b-20261013",
-      "hugging_face_id": "moondream/moondream3.1-9B-A2B",
-      "name": "Moondream: Moondream 3.1",
-      "created": 1792102373,
-      "description": "Moondream 3.1 is a vision-language model from Moondream, the successor to Moondream 3 Preview, with 9B total parameters and 2B active (mixture-of-experts). It handles visual question answering, captioning, OCR, and...",
-      "context_length": 32000,
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000025"
-      },
-      "top_provider": {
-        "context_length": 32000,
-        "max_completion_tokens": 4096,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_completion_tokens",
-        "max_tokens",
-        "reasoning",
-        "temperature",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": 0.2,
-        "top_p": 0.9
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/moondream/moondream3.1-9b-a2b-20261013/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false
       }
     },
     {
@@ -7311,7 +7344,7 @@
       "name": "StepFun: Step 5 Preview",
       "created": 1791462849,
       "description": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional...",
-      "context_length": 1000000,
+      "context_length": 262144,
       "architecture": {
         "modality": "text+image+video->text",
         "input_modalities": [
@@ -7331,15 +7364,14 @@
         "input_cache_read": "0.0000001"
       },
       "top_provider": {
-        "context_length": 1000000,
-        "max_completion_tokens": 64000,
+        "context_length": 262144,
+        "max_completion_tokens": 32768,
         "is_moderated": false
       },
       "per_request_limits": null,
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
-        "logprobs",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -7354,7 +7386,6 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ],
       "default_parameters": {
@@ -9524,7 +9555,7 @@
       "default_parameters": {},
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": null,
+      "expiration_date": "2026-12-03",
       "links": {
         "details": "/api/v1/models/upstage/solar-mini4-20260922/endpoints"
       },
@@ -12858,148 +12889,6 @@
       }
     },
     {
-      "id": "nex-agi/nex-n2.5-mini",
-      "canonical_slug": "nex-agi/nex-n2.5-mini-20260908",
-      "hugging_face_id": "nex-agi/Nex-N2.5-mini",
-      "name": "Nex AGI: Nex-N2.5-Mini",
-      "created": 1788890061,
-      "description": "Nex-N2.5 is an agentic model built to turn goals into working, verified outcomes. Its core strength is agentic coding within a visual feedback loop: it can explore codebases, implement multi-file...",
-      "context_length": 262144,
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Qwen3",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.000000025",
-        "completion": "0.0000001",
-        "input_cache_read": "0.0000000025"
-      },
-      "top_provider": {
-        "context_length": 262144,
-        "max_completion_tokens": 235929,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "structured_outputs",
-        "temperature",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": 0.7,
-        "top_p": 0.95,
-        "top_k": 40
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/nex-agi/nex-n2.5-mini-20260908/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "reasoning": {
-        "mandatory": false,
-        "supported_efforts": [
-          "high",
-          "medium",
-          "none"
-        ],
-        "default_effort": "high"
-      }
-    },
-    {
-      "id": "nex-agi/nex-n2.5-pro",
-      "canonical_slug": "nex-agi/nex-n2.5-pro-20260907",
-      "hugging_face_id": "nex-agi/Nex-N2.5-Pro",
-      "name": "Nex AGI: Nex-N2.5-Pro",
-      "created": 1788890050,
-      "description": "Nex-N2.5 is an agentic model built to turn goals into working, verified outcomes. Its core strength is agentic coding within a visual feedback loop: it can explore codebases, implement multi-file...",
-      "context_length": 262144,
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Qwen3",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.00000025",
-        "input_cache_read": "0.000000015"
-      },
-      "top_provider": {
-        "context_length": 262144,
-        "max_completion_tokens": 235929,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": 0.7,
-        "top_p": 0.95,
-        "top_k": 40
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/nex-agi/nex-n2.5-pro-20260907/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "reasoning": {
-        "mandatory": false,
-        "supported_efforts": [
-          "high",
-          "medium",
-          "none"
-        ],
-        "default_effort": "high"
-      }
-    },
-    {
       "id": "openai/gpt-6-astra",
       "canonical_slug": "openai/gpt-6-astra-20260903",
       "hugging_face_id": null,
@@ -14783,9 +14672,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000834",
-        "completion": "0.000002501",
-        "input_cache_read": "0.000000042",
+        "prompt": "0.0000007506",
+        "completion": "0.0000022509",
+        "input_cache_read": "0.0000000378",
         "overrides": [
           {
             "utc_start": 0,
@@ -18364,13 +18253,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000000456",
-        "completion": "0.00000027",
-        "input_cache_read": "0.000000035"
+        "prompt": "0.00000004532",
+        "completion": "0.00000013596",
+        "input_cache_read": "0.000000001442"
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 131072,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -22619,9 +22508,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000132",
-        "completion": "0.000000528",
-        "input_cache_read": "0.000000033",
+        "prompt": "0.0000000825",
+        "completion": "0.00000033",
+        "input_cache_read": "0.000000020625",
         "overrides": [
           {
             "utc_start": 0,
@@ -23712,9 +23601,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000006",
-        "completion": "0.000003",
-        "input_cache_read": "0.00000012"
+        "prompt": "0.00000063",
+        "completion": "0.0000035",
+        "input_cache_read": "0.00000015"
       },
       "top_provider": {
         "context_length": 262144,
@@ -29444,9 +29333,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000888188",
-        "completion": "0.0000015069",
-        "input_cache_read": "0.0000002"
+        "prompt": "0.00000075895",
+        "completion": "0.0000015063",
+        "input_cache_read": "0.00000021"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -32771,9 +32660,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000085",
-        "completion": "0.000000125",
-        "input_cache_read": "0.0000000765"
+        "prompt": "0.000000079",
+        "completion": "0.000000116",
+        "input_cache_read": "0.000000071"
       },
       "top_provider": {
         "context_length": 262144,
@@ -41877,7 +41766,6 @@
       "per_request_limits": null,
       "supported_parameters": [
         "include_reasoning",
-        "max_completion_tokens",
         "max_tokens",
         "reasoning",
         "response_format",
@@ -41908,181 +41796,6 @@
         "/api/v1/completions",
         "/api/v1/messages",
         "/api/v1/responses"
-      ],
-      "benchmarks": {
-        "design_arena": [
-          {
-            "arena": "models",
-            "category": "3d",
-            "elo": 1122,
-            "win_rate": 51,
-            "rank": 81
-          },
-          {
-            "arena": "models",
-            "category": "asciiart",
-            "elo": 1180,
-            "win_rate": 55.9,
-            "rank": 31
-          },
-          {
-            "arena": "models",
-            "category": "codecategories",
-            "elo": 1224,
-            "win_rate": 51.5,
-            "rank": 74
-          },
-          {
-            "arena": "models",
-            "category": "dataviz",
-            "elo": 1160,
-            "win_rate": 47.4,
-            "rank": 81
-          },
-          {
-            "arena": "models",
-            "category": "gamedev",
-            "elo": 1137,
-            "win_rate": 51.1,
-            "rank": 78
-          },
-          {
-            "arena": "models",
-            "category": "svg",
-            "elo": 1155,
-            "win_rate": 52.2,
-            "rank": 66
-          },
-          {
-            "arena": "models",
-            "category": "uicomponent",
-            "elo": 1156,
-            "win_rate": 49.4,
-            "rank": 80
-          },
-          {
-            "arena": "models",
-            "category": "website",
-            "elo": 1230,
-            "win_rate": 51.8,
-            "rank": 78
-          },
-          {
-            "arena": "agents",
-            "category": "fullstack",
-            "elo": 1096,
-            "win_rate": 43.7,
-            "rank": 39
-          },
-          {
-            "arena": "agents",
-            "category": "mobileapps",
-            "elo": 1131,
-            "win_rate": 53,
-            "rank": 40
-          },
-          {
-            "arena": "agents",
-            "category": "webapps",
-            "elo": 1027,
-            "win_rate": 43.2,
-            "rank": 45
-          }
-        ],
-        "artificial_analysis": {
-          "intelligence_index": null,
-          "coding_index": null,
-          "agentic_index": null,
-          "finance_and_accounting_index": null,
-          "strategy_and_ops_index": null,
-          "legal_index": null,
-          "healthcare_and_medical_index": null,
-          "engineering_index": null,
-          "economics_index": null,
-          "cyber_index": null,
-          "openness_index": 11.1,
-          "multilingual_index": 0.893,
-          "decision_index": null
-        }
-      },
-      "reasoning": {
-        "mandatory": false
-      }
-    },
-    {
-      "id": "anthropic/claude-sonnet-4.5:batch",
-      "canonical_slug": "anthropic/claude-4.5-sonnet-20250929",
-      "hugging_face_id": "",
-      "name": "Anthropic: Claude Sonnet 4.5 (batch)",
-      "created": 1759161676,
-      "description": "Claude Sonnet 4.5 is Anthropic’s most advanced Sonnet model to date, optimized for real-world agents and coding workflows. It delivers state-of-the-art performance on coding benchmarks such as SWE-bench Verified, with...",
-      "context_length": 1000000,
-      "architecture": {
-        "modality": "text+image+file->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "file"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Claude",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.0000015",
-        "completion": "0.0000075",
-        "web_search": "0.01",
-        "input_cache_read": "0.00000015",
-        "input_cache_write": "0.000001875",
-        "input_cache_write_1h": "0.000003",
-        "overrides": [
-          {
-            "min_prompt_tokens": 200000,
-            "prompt": "0.000003",
-            "completion": "0.00001125",
-            "input_cache_read": "0.0000003",
-            "input_cache_write": "0.00000375",
-            "input_cache_write_1h": "0.000006"
-          }
-        ]
-      },
-      "top_provider": {
-        "context_length": 1000000,
-        "max_completion_tokens": 64000,
-        "is_moderated": true
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": 1,
-        "top_p": 1,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": "2025-01-31",
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/anthropic/claude-4.5-sonnet-20250929/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/batches"
       ],
       "benchmarks": {
         "design_arena": [

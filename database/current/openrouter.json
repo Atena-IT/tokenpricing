@@ -1,9 +1,121 @@
 {
   "source": "openrouter",
-  "fetched_at": "2026-12-01T12:30:01.751869+00:00",
+  "fetched_at": "2026-12-01T18:26:01.228840+00:00",
   "api_url": "https://openrouter.ai/api/v1/models",
-  "model_count": 472,
+  "model_count": 470,
   "data": [
+    {
+      "id": "amazon/ergo-1.0",
+      "canonical_slug": "amazon/ergo-1.0-20261201",
+      "hugging_face_id": "Amazon-FMR/Ergo",
+      "name": "Amazon: Ergo 1.0",
+      "created": 1796147413,
+      "description": "Ergo 1.0 is an open-weight agentic reasoning model from Amazon, built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters....",
+      "context_length": 1048568,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.000001",
+        "completion": "0.000003",
+        "web_search": "0.01",
+        "input_cache_read": "0.00000003"
+      },
+      "top_provider": {
+        "context_length": 1048568,
+        "max_completion_tokens": 131072,
+        "is_moderated": true
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "stop",
+        "top_k"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/amazon/ergo-1.0-20261201/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low"
+        ],
+        "default_effort": "medium"
+      }
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "canonical_slug": "scaledown/toolcall-20261201",
+      "hugging_face_id": null,
+      "name": "ScaleDown: Toolcall (free)",
+      "created": 1796133865,
+      "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
+      "context_length": 1000000,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1000000,
+        "max_completion_tokens": 900000,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "tool_choice",
+        "tools"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/scaledown/toolcall-20261201/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ]
+    },
     {
       "id": "~google/gemini-hydrogen-latest",
       "canonical_slug": "~google/gemini-hydrogen-latest",
@@ -121,15 +233,15 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
-        "image": "0.000002",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000001",
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "image": "0.000004",
+        "audio": "0.000004",
+        "input_audio_cache": "0.0000002",
         "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.0000001",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -2888,15 +3000,15 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
-        "image": "0.000002",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000001",
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "image": "0.000004",
+        "audio": "0.000004",
+        "input_audio_cache": "0.0000002",
         "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.0000001",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -3068,15 +3180,15 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.000005",
-        "image": "0.000001",
-        "audio": "0.000001",
-        "input_audio_cache": "0.00000005",
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "image": "0.000002",
+        "audio": "0.000002",
+        "input_audio_cache": "0.0000001",
         "web_search": "0.014",
-        "internal_reasoning": "0.000005",
-        "input_cache_read": "0.00000005",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00001",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.000000375"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -5603,9 +5715,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -6893,15 +7005,15 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
-        "image": "0.000002",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000001",
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "image": "0.000004",
+        "audio": "0.000004",
+        "input_audio_cache": "0.0000002",
         "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.0000001",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -7094,15 +7206,15 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.000005",
-        "image": "0.000001",
-        "audio": "0.000001",
-        "input_audio_cache": "0.00000005",
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "image": "0.000002",
+        "audio": "0.000002",
+        "input_audio_cache": "0.0000001",
         "web_search": "0.014",
-        "internal_reasoning": "0.000005",
-        "input_cache_read": "0.00000005",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00001",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.000000375"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -12062,7 +12174,7 @@
       },
       "pricing": {
         "prompt": "0.0000000999",
-        "completion": "0.000005",
+        "completion": "0.0000044",
         "input_cache_read": "0.0000000999"
       },
       "top_provider": {
@@ -14893,9 +15005,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000834",
-        "completion": "0.000002501",
-        "input_cache_read": "0.000000042",
+        "prompt": "0.0000007506",
+        "completion": "0.0000022509",
+        "input_cache_read": "0.0000000378",
         "overrides": [
           {
             "utc_start": 0,
@@ -18473,13 +18585,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000000456",
-        "completion": "0.00000027",
-        "input_cache_read": "0.000000035"
+        "prompt": "0.00000004532",
+        "completion": "0.00000013596",
+        "input_cache_read": "0.000000001442"
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 131072,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -21950,18 +22062,18 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.00002",
+        "prompt": "0.000005",
+        "completion": "0.00003",
         "web_search": "0.01",
-        "input_cache_read": "0.0000004",
-        "input_cache_write": "0.000005",
+        "input_cache_read": "0.0000005",
+        "input_cache_write": "0.00000625",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
-            "prompt": "0.000008",
-            "completion": "0.00003",
-            "input_cache_read": "0.0000008",
-            "input_cache_write": "0.00001"
+            "prompt": "0.00001",
+            "completion": "0.000045",
+            "input_cache_read": "0.000001",
+            "input_cache_write": "0.0000125"
           }
         ]
       },
@@ -22040,18 +22152,18 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
+        "prompt": "0.0000025",
+        "completion": "0.000015",
         "web_search": "0.01",
-        "input_cache_read": "0.0000002",
-        "input_cache_write": "0.0000025",
+        "input_cache_read": "0.00000025",
+        "input_cache_write": "0.000003125",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
-            "prompt": "0.000004",
-            "completion": "0.000015",
-            "input_cache_read": "0.0000004",
-            "input_cache_write": "0.000005"
+            "prompt": "0.000005",
+            "completion": "0.0000225",
+            "input_cache_read": "0.0000005",
+            "input_cache_write": "0.00000625"
           }
         ]
       },
@@ -22126,18 +22238,18 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.00002",
+        "prompt": "0.000005",
+        "completion": "0.00003",
         "web_search": "0.01",
-        "input_cache_read": "0.0000004",
-        "input_cache_write": "0.000005",
+        "input_cache_read": "0.0000005",
+        "input_cache_write": "0.00000625",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
-            "prompt": "0.000008",
-            "completion": "0.00003",
-            "input_cache_read": "0.0000008",
-            "input_cache_write": "0.00001"
+            "prompt": "0.00001",
+            "completion": "0.000045",
+            "input_cache_read": "0.000001",
+            "input_cache_write": "0.0000125"
           }
         ]
       },
@@ -22216,18 +22328,18 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
+        "prompt": "0.0000025",
+        "completion": "0.000015",
         "web_search": "0.01",
-        "input_cache_read": "0.0000002",
-        "input_cache_write": "0.0000025",
+        "input_cache_read": "0.00000025",
+        "input_cache_write": "0.000003125",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
-            "prompt": "0.000004",
-            "completion": "0.000015",
-            "input_cache_read": "0.0000004",
-            "input_cache_write": "0.000005"
+            "prompt": "0.000005",
+            "completion": "0.0000225",
+            "input_cache_read": "0.0000005",
+            "input_cache_write": "0.00000625"
           }
         ]
       },
@@ -22730,9 +22842,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000132",
-        "completion": "0.000000528",
-        "input_cache_read": "0.000000033",
+        "prompt": "0.0000000825",
+        "completion": "0.00000033",
+        "input_cache_read": "0.000000020625",
         "overrides": [
           {
             "utc_start": 0,
@@ -28249,15 +28361,15 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
-        "image": "0.000002",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000001",
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "image": "0.000004",
+        "audio": "0.000004",
+        "input_audio_cache": "0.0000002",
         "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.0000001",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -29557,8 +29669,8 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000888188",
-        "completion": "0.0000015082",
+        "prompt": "0.00000084683",
+        "completion": "0.0000015228",
         "input_cache_read": "0.0000002"
       },
       "top_provider": {
@@ -40895,101 +41007,6 @@
       }
     },
     {
-      "id": "openai/gpt-5-image-mini",
-      "canonical_slug": "openai/gpt-5-image-mini",
-      "hugging_face_id": "",
-      "name": "OpenAI: GPT-5 Image Mini",
-      "created": 1760624583,
-      "description": "GPT-5 Image Mini combines OpenAI's advanced language capabilities, powered by [GPT-5 Mini](https://openrouter.ai/openai/gpt-5-mini), with GPT Image 1 Mini for efficient image generation. This natively multimodal model features superior instruction following, text...",
-      "context_length": 400000,
-      "architecture": {
-        "modality": "text+image+file->text+image",
-        "input_modalities": [
-          "file",
-          "image",
-          "text"
-        ],
-        "output_modalities": [
-          "image",
-          "text"
-        ],
-        "tokenizer": "GPT",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.0000025",
-        "completion": "0.000002",
-        "image_output": "0.000008",
-        "web_search": "0.01",
-        "input_cache_read": "0.00000025"
-      },
-      "top_provider": {
-        "context_length": 400000,
-        "max_completion_tokens": 128000,
-        "is_moderated": true
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "seed",
-        "structured_outputs",
-        "temperature",
-        "top_logprobs",
-        "top_p",
-        "verbosity"
-      ],
-      "default_parameters": {
-        "temperature": null,
-        "top_p": null,
-        "frequency_penalty": null
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": "2026-12-01",
-      "links": {
-        "details": "/api/v1/models/openai/gpt-5-image-mini/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses",
-        "/api/v1/images"
-      ],
-      "benchmarks": {
-        "design_arena": [
-          {
-            "arena": "models",
-            "category": "graphicdesign",
-            "elo": 1223,
-            "win_rate": 47.7,
-            "rank": 11
-          },
-          {
-            "arena": "models",
-            "category": "image",
-            "elo": 1226,
-            "win_rate": 51,
-            "rank": 13
-          },
-          {
-            "arena": "models",
-            "category": "logo",
-            "elo": 1249,
-            "win_rate": 51.4,
-            "rank": 8
-          }
-        ]
-      },
-      "reasoning": {
-        "mandatory": true
-      }
-    },
-    {
       "id": "anthropic/claude-haiku-4.5",
       "canonical_slug": "anthropic/claude-4.5-haiku-20251001",
       "hugging_face_id": "",
@@ -46216,295 +46233,6 @@
       }
     },
     {
-      "id": "google/gemini-2.5-flash",
-      "canonical_slug": "google/gemini-2.5-flash",
-      "hugging_face_id": "",
-      "name": "Google: Gemini 2.5 Flash",
-      "created": 1750172488,
-      "description": "Gemini 2.5 Flash is Google's state-of-the-art workhorse model, specifically designed for advanced reasoning, coding, mathematics, and scientific tasks. It includes built-in \"thinking\" capabilities, enabling it to provide responses with greater...",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+file+audio+video->text",
-        "input_modalities": [
-          "file",
-          "image",
-          "text",
-          "audio",
-          "video"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Gemini",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000025",
-        "image": "0.0000003",
-        "audio": "0.000001",
-        "input_audio_cache": "0.0000001",
-        "web_search": "0.014",
-        "internal_reasoning": "0.0000025",
-        "input_cache_read": "0.00000003",
-        "input_cache_write": "0.0000000833333333333333"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 65535,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": null,
-        "top_p": null,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": "2025-01-31",
-      "expiration_date": "2026-12-01",
-      "links": {
-        "details": "/api/v1/models/google/gemini-2.5-flash/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "benchmarks": {
-        "design_arena": [
-          {
-            "arena": "models",
-            "category": "3d",
-            "elo": 1035,
-            "win_rate": 47.4,
-            "rank": 115
-          },
-          {
-            "arena": "models",
-            "category": "codecategories",
-            "elo": 1145,
-            "win_rate": 46.9,
-            "rank": 114
-          },
-          {
-            "arena": "models",
-            "category": "dataviz",
-            "elo": 1127,
-            "win_rate": 49.1,
-            "rank": 98
-          },
-          {
-            "arena": "models",
-            "category": "gamedev",
-            "elo": 1037,
-            "win_rate": 44.3,
-            "rank": 121
-          },
-          {
-            "arena": "models",
-            "category": "uicomponent",
-            "elo": 1075,
-            "win_rate": 48.9,
-            "rank": 111
-          },
-          {
-            "arena": "models",
-            "category": "website",
-            "elo": 1156,
-            "win_rate": 47.1,
-            "rank": 114
-          },
-          {
-            "arena": "models",
-            "category": "svg",
-            "elo": 1060,
-            "win_rate": 43.1,
-            "rank": 91
-          }
-        ],
-        "artificial_analysis": {
-          "intelligence_index": null,
-          "coding_index": null,
-          "agentic_index": null,
-          "finance_and_accounting_index": null,
-          "strategy_and_ops_index": null,
-          "legal_index": null,
-          "healthcare_and_medical_index": null,
-          "engineering_index": null,
-          "economics_index": null,
-          "cyber_index": null,
-          "openness_index": 5.6,
-          "multilingual_index": 0.888,
-          "decision_index": null
-        }
-      },
-      "reasoning": {
-        "mandatory": false
-      }
-    },
-    {
-      "id": "google/gemini-2.5-pro",
-      "canonical_slug": "google/gemini-2.5-pro",
-      "hugging_face_id": "",
-      "name": "Google: Gemini 2.5 Pro",
-      "created": 1750169544,
-      "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced accuracy...",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+file+audio+video->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "file",
-          "audio",
-          "video"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Gemini",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.00000125",
-        "completion": "0.00001",
-        "image": "0.00000125",
-        "audio": "0.00000125",
-        "input_audio_cache": "0.000000125",
-        "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.000000125",
-        "input_cache_write": "0.000000375",
-        "overrides": [
-          {
-            "min_prompt_tokens": 200000,
-            "prompt": "0.0000025",
-            "completion": "0.000015",
-            "audio": "0.0000025",
-            "input_audio_cache": "0.00000025",
-            "input_cache_read": "0.00000025"
-          }
-        ]
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 65536,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "seed",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": null,
-        "top_p": null,
-        "frequency_penalty": null
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": "2025-01-31",
-      "expiration_date": "2026-12-01",
-      "links": {
-        "details": "/api/v1/models/google/gemini-2.5-pro/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "benchmarks": {
-        "design_arena": [
-          {
-            "arena": "models",
-            "category": "3d",
-            "elo": 1045,
-            "win_rate": 50.6,
-            "rank": 109
-          },
-          {
-            "arena": "models",
-            "category": "codecategories",
-            "elo": 1193,
-            "win_rate": 57.5,
-            "rank": 93
-          },
-          {
-            "arena": "models",
-            "category": "dataviz",
-            "elo": 1215,
-            "win_rate": 68.2,
-            "rank": 57
-          },
-          {
-            "arena": "models",
-            "category": "gamedev",
-            "elo": 1083,
-            "win_rate": 54.2,
-            "rank": 101
-          },
-          {
-            "arena": "models",
-            "category": "uicomponent",
-            "elo": 1122,
-            "win_rate": 57.5,
-            "rank": 96
-          },
-          {
-            "arena": "models",
-            "category": "website",
-            "elo": 1208,
-            "win_rate": 58.4,
-            "rank": 92
-          }
-        ],
-        "artificial_analysis": {
-          "intelligence_index": null,
-          "coding_index": null,
-          "agentic_index": null,
-          "finance_and_accounting_index": null,
-          "strategy_and_ops_index": null,
-          "legal_index": null,
-          "healthcare_and_medical_index": null,
-          "engineering_index": null,
-          "economics_index": null,
-          "cyber_index": null,
-          "openness_index": 5.6,
-          "multilingual_index": 0.903,
-          "decision_index": null
-        }
-      },
-      "reasoning": {
-        "mandatory": true
-      }
-    },
-    {
       "id": "openai/o3-pro",
       "canonical_slug": "openai/o3-pro-2025-06-10",
       "hugging_face_id": "",
@@ -50512,63 +50240,6 @@
       ]
     },
     {
-      "id": "sao10k/l3.1-euryale-70b",
-      "canonical_slug": "sao10k/l3.1-euryale-70b",
-      "hugging_face_id": "Sao10K/L3.1-70B-Euryale-v2.2",
-      "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-      "created": 1724803200,
-      "description": "Euryale L3.1 70B v2.2 is a model focused on creative roleplay from [Sao10k](https://ko-fi.com/sao10k). It is the successor of [Euryale L3 70B v2.1](/models/sao10k/l3-euryale-70b).",
-      "context_length": 131072,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Llama3",
-        "instruct_type": "llama3"
-      },
-      "pricing": {
-        "prompt": "0.00000085",
-        "completion": "0.00000085"
-      },
-      "top_provider": {
-        "context_length": 131072,
-        "max_completion_tokens": 16384,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "frequency_penalty",
-        "logit_bias",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "repetition_penalty",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "top_k",
-        "top_p"
-      ],
-      "default_parameters": {},
-      "supported_voices": null,
-      "knowledge_cutoff": "2023-12-31",
-      "expiration_date": "2026-12-01",
-      "links": {
-        "details": "/api/v1/models/sao10k/l3.1-euryale-70b/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ]
-    },
-    {
       "id": "sao10k/l3-lunaris-8b",
       "canonical_slug": "sao10k/l3-lunaris-8b",
       "hugging_face_id": "Sao10K/L3-8B-Lunaris-v1",
@@ -50602,7 +50273,6 @@
         "logit_bias",
         "logprobs",
         "max_tokens",
-        "min_p",
         "presence_penalty",
         "repetition_penalty",
         "response_format",
@@ -50617,7 +50287,7 @@
       "default_parameters": {},
       "supported_voices": null,
       "knowledge_cutoff": "2023-12-31",
-      "expiration_date": "2026-12-01",
+      "expiration_date": null,
       "links": {
         "details": "/api/v1/models/sao10k/l3-lunaris-8b/endpoints"
       },

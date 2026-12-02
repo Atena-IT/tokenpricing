@@ -1,9 +1,90 @@
 {
   "source": "openrouter",
-  "fetched_at": "2026-12-02T00:46:59.483700+00:00",
+  "fetched_at": "2026-12-02T06:34:14.775891+00:00",
   "api_url": "https://openrouter.ai/api/v1/models",
   "model_count": 469,
   "data": [
+    {
+      "id": "z-ai/glm-5.4",
+      "canonical_slug": "z-ai/glm-5.4-20261202",
+      "hugging_face_id": "zai-org/GLM-5.4",
+      "name": "Z.ai: GLM 5.4",
+      "created": 1796186836,
+      "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.0000014",
+        "completion": "0.0000044",
+        "input_cache_read": "0.00000026"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "default_parameters": {
+        "temperature": 1,
+        "top_p": 0.95
+      },
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/z-ai/glm-5.4-20261202/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low"
+        ],
+        "default_effort": "max"
+      }
+    },
     {
       "id": "amazon/ergo-1.0",
       "canonical_slug": "amazon/ergo-1.0-20261201",
@@ -693,7 +774,7 @@
       "id": "upstage/solar-mini-4-5",
       "canonical_slug": "upstage/solar-mini-4-5-20261125",
       "hugging_face_id": null,
-      "name": "Upstage: Solar Mini 4.5 (Preview)",
+      "name": "Upstage: Solar Mini 4.5",
       "created": 1795562304,
       "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step...",
       "context_length": 524288,
@@ -2436,71 +2517,6 @@
           "none"
         ],
         "default_effort": "high"
-      }
-    },
-    {
-      "id": "inclusionai/ling-3.2-flash",
-      "canonical_slug": "inclusionai/ling-3.2-flash-20261113",
-      "hugging_face_id": "inclusionAI/Ling-3.2-flash",
-      "name": "inclusionAI: Ling 3.2 Flash",
-      "created": 1794591958,
-      "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000009",
-        "input_cache_read": "0.00000006"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 262144,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ],
-      "default_parameters": {},
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/inclusionai/ling-3.2-flash-20261113/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true
       }
     },
     {
@@ -5641,9 +5657,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -15756,8 +15772,8 @@
       "id": "~z-ai/glm-latest",
       "canonical_slug": "~z-ai/glm-latest",
       "alias_target": {
-        "name": "Z.ai: GLM 5.3",
-        "slug": "z-ai/glm-5.3"
+        "name": "Z.ai: GLM 5.4",
+        "slug": "z-ai/glm-5.4"
       },
       "hugging_face_id": null,
       "name": "Z.ai: GLM Latest",
@@ -15765,9 +15781,11 @@
       "description": "This model always redirects to the latest GLM model from Z.ai.",
       "context_length": 1048576,
       "architecture": {
-        "modality": "text->text",
+        "modality": "text+image+video->text",
         "input_modalities": [
-          "text"
+          "text",
+          "image",
+          "video"
         ],
         "output_modalities": [
           "text"
@@ -15776,9 +15794,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000000698",
-        "completion": "0.00000132",
-        "input_cache_read": "0.0000000703"
+        "prompt": "0.0000004",
+        "completion": "0.000002464",
+        "input_cache_read": "0.0000000744"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -15793,7 +15811,6 @@
         "logprobs",
         "max_tokens",
         "min_p",
-        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -29606,9 +29623,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000075386",
-        "completion": "0.0000015099",
-        "input_cache_read": "0.00000021"
+        "prompt": "0.000000888188",
+        "completion": "0.0000015082",
+        "input_cache_read": "0.0000002"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -30744,9 +30761,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000000765",
-        "completion": "0.000000255",
-        "input_cache_read": "0.0000000425"
+        "prompt": "0.00000009",
+        "completion": "0.0000003",
+        "input_cache_read": "0.00000005"
       },
       "top_provider": {
         "context_length": 262144,

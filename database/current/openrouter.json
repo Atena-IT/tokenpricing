@@ -1,6 +1,6 @@
 {
   "source": "openrouter",
-  "fetched_at": "2026-12-02T12:29:36.638090+00:00",
+  "fetched_at": "2026-12-02T18:27:19.432509+00:00",
   "api_url": "https://openrouter.ai/api/v1/models",
   "model_count": 465,
   "data": [
@@ -123,6 +123,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -774,7 +775,7 @@
       "id": "upstage/solar-mini-4-5",
       "canonical_slug": "upstage/solar-mini-4-5-20261125",
       "hugging_face_id": null,
-      "name": "Upstage: Solar Mini 4.5",
+      "name": "Upstage: Solar Mini 4.5 (Preview)",
       "created": 1795562304,
       "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step...",
       "context_length": 524288,
@@ -996,7 +997,6 @@
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
-        "response_format",
         "seed",
         "stop",
         "structured_outputs",
@@ -3846,14 +3846,13 @@
       "pricing": {
         "prompt": "0.0000001",
         "completion": "0.0000005",
-        "web_search": "0.0025",
-        "input_cache_read": "0.000000004",
-        "input_cache_write": "0.000000125"
+        "web_search": "0.01",
+        "input_cache_read": "0.000000004"
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": true
+        "max_completion_tokens": 524288,
+        "is_moderated": false
       },
       "per_request_limits": null,
       "supported_parameters": [
@@ -5671,9 +5670,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -7674,7 +7673,6 @@
         "reasoning",
         "reasoning_effort",
         "repetition_penalty",
-        "response_format",
         "seed",
         "stop",
         "structured_outputs",
@@ -12136,9 +12134,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000000999",
+        "prompt": "0.000000214",
         "completion": "0.0000044",
-        "input_cache_read": "0.0000000999"
+        "input_cache_read": "0.00000021"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -13015,7 +13013,7 @@
       },
       "pricing": {
         "prompt": "0.000000051",
-        "completion": "0.000000567",
+        "completion": "0.00000048",
         "input_cache_read": "0.000000018"
       },
       "top_provider": {
@@ -14968,9 +14966,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000834",
-        "completion": "0.000002501",
-        "input_cache_read": "0.000000042",
+        "prompt": "0.0000007506",
+        "completion": "0.0000022509",
+        "input_cache_read": "0.0000000378",
         "overrides": [
           {
             "utc_start": 0,
@@ -15808,9 +15806,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000004",
-        "completion": "0.000002464",
-        "input_cache_read": "0.0000000744"
+        "prompt": "0.0000012",
+        "completion": "0.000004",
+        "input_cache_read": "0.0000001"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -17096,9 +17094,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000111",
+        "prompt": "0.000000275",
         "completion": "0.0000043",
-        "input_cache_read": "0.000000097"
+        "input_cache_read": "0.000000274"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -18549,13 +18547,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000000456",
-        "completion": "0.00000027",
-        "input_cache_read": "0.000000035"
+        "prompt": "0.00000004532",
+        "completion": "0.00000013596",
+        "input_cache_read": "0.000000001442"
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 131072,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -22804,9 +22802,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000132",
-        "completion": "0.000000528",
-        "input_cache_read": "0.000000033",
+        "prompt": "0.0000000825",
+        "completion": "0.00000033",
+        "input_cache_read": "0.000000020625",
         "overrides": [
           {
             "utc_start": 0,
@@ -28912,13 +28910,12 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000025",
-        "completion": "0.000002",
-        "input_cache_read": "0.000000025"
+        "prompt": "0.00000032",
+        "completion": "0.0000032"
       },
       "top_provider": {
         "context_length": 262144,
-        "max_completion_tokens": 65536,
+        "max_completion_tokens": 81920,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -29637,9 +29634,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000888188",
-        "completion": "0.0000015082",
-        "input_cache_read": "0.0000002"
+        "prompt": "0.000000742028",
+        "completion": "0.0000015028",
+        "input_cache_read": "0.00000021"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -32964,9 +32961,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000085",
-        "completion": "0.000000125",
-        "input_cache_read": "0.0000000765"
+        "prompt": "0.000000082",
+        "completion": "0.00000012",
+        "input_cache_read": "0.000000074"
       },
       "top_provider": {
         "context_length": 262144,
@@ -37260,7 +37257,7 @@
       "name": "Z.ai: GLM 4.7",
       "created": 1766378014,
       "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while...",
-      "context_length": 204800,
+      "context_length": 202752,
       "architecture": {
         "modality": "text->text",
         "input_modalities": [
@@ -45857,7 +45854,6 @@
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
-        "response_format",
         "seed",
         "stop",
         "structured_outputs",
@@ -46363,11 +46359,12 @@
       },
       "pricing": {
         "prompt": "0.0000005",
-        "completion": "0.00000218"
+        "completion": "0.00000215",
+        "input_cache_read": "0.00000035"
       },
       "top_provider": {
         "context_length": 163840,
-        "max_completion_tokens": 147456,
+        "max_completion_tokens": 32768,
         "is_moderated": false
       },
       "per_request_limits": null,

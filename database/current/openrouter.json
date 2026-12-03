@@ -1,8 +1,8 @@
 {
   "source": "openrouter",
-  "fetched_at": "2026-12-03T00:49:31.064532+00:00",
+  "fetched_at": "2026-12-03T06:35:55.080849+00:00",
   "api_url": "https://openrouter.ai/api/v1/models",
-  "model_count": 469,
+  "model_count": 468,
   "data": [
     {
       "id": "~recursive/flint-latest:free",
@@ -915,9 +915,9 @@
       "id": "upstage/solar-mini-4-5",
       "canonical_slug": "upstage/solar-mini-4-5-20261125",
       "hugging_face_id": null,
-      "name": "Upstage: Solar Mini 4.5 (Preview)",
+      "name": "Upstage: Solar Mini 4.5",
       "created": 1795562304,
-      "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is a step...",
+      "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K context window. It is a step...",
       "context_length": 524288,
       "architecture": {
         "modality": "text->text",
@@ -4958,6 +4958,85 @@
       }
     },
     {
+      "id": "particle-ai/particle-1:free",
+      "canonical_slug": "particle-ai/particle-1-20261027",
+      "hugging_face_id": null,
+      "name": "Particle AI: Particle-1 (free)",
+      "created": 1793207893,
+      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image->text",
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/particle-ai/particle-1-20261027/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal",
+          "none"
+        ],
+        "default_effort": "high"
+      }
+    },
+    {
       "id": "openai/gpt-6.1-terra-pro",
       "canonical_slug": "openai/gpt-6.1-terra-pro-20261026",
       "hugging_face_id": null,
@@ -5771,9 +5850,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -7886,103 +7965,6 @@
       }
     },
     {
-      "id": "stepfun/step-5-preview",
-      "canonical_slug": "stepfun/step-5-preview-20261008",
-      "hugging_face_id": "stepfun-ai/Step-5-Preview",
-      "name": "StepFun: Step 5 Preview",
-      "created": 1791462849,
-      "description": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional...",
-      "context_length": 262144,
-      "architecture": {
-        "modality": "text+image+video->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.0000027",
-        "input_cache_read": "0.0000001"
-      },
-      "top_provider": {
-        "context_length": 262144,
-        "max_completion_tokens": 32768,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "seed",
-        "stop",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": null,
-        "top_p": null,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/stepfun/step-5-preview-20261008/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "benchmarks": {
-        "design_arena": [],
-        "artificial_analysis": {
-          "intelligence_index": 40,
-          "coding_index": null,
-          "agentic_index": null,
-          "finance_and_accounting_index": 52,
-          "strategy_and_ops_index": 53,
-          "legal_index": 47,
-          "healthcare_and_medical_index": 47,
-          "engineering_index": 48,
-          "economics_index": 48,
-          "cyber_index": 55,
-          "openness_index": 33,
-          "multilingual_index": null,
-          "decision_index": null
-        }
-      },
-      "reasoning": {
-        "mandatory": true,
-        "supported_efforts": [
-          "high",
-          "medium",
-          "low"
-        ],
-        "default_effort": "medium"
-      }
-    },
-    {
       "id": "anthropic/claude-haiku-5.5",
       "canonical_slug": "anthropic/claude-haiku-5.5-20261007",
       "hugging_face_id": null,
@@ -10051,147 +10033,6 @@
           "low"
         ],
         "default_effort": "high"
-      }
-    },
-    {
-      "id": "upstage/solar-mini4",
-      "canonical_slug": "upstage/solar-mini4-20260922",
-      "hugging_face_id": null,
-      "name": "Upstage: Solar Mini 4",
-      "created": 1790160358,
-      "description": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response...",
-      "context_length": 524288,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.0000002",
-        "input_cache_read": "0.000000005"
-      },
-      "top_provider": {
-        "context_length": 524288,
-        "max_completion_tokens": 131072,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "parallel_tool_calls",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "default_parameters": {},
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": "2026-12-03",
-      "links": {
-        "details": "/api/v1/models/upstage/solar-mini4-20260922/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "benchmarks": {
-        "design_arena": [
-          {
-            "arena": "agents",
-            "category": "pdf",
-            "elo": 1104,
-            "win_rate": 40,
-            "rank": 43
-          },
-          {
-            "arena": "models",
-            "category": "3d",
-            "elo": 1036,
-            "win_rate": 21.8,
-            "rank": 111
-          },
-          {
-            "arena": "models",
-            "category": "codecategories",
-            "elo": 1158,
-            "win_rate": 27.6,
-            "rank": 106
-          },
-          {
-            "arena": "models",
-            "category": "dataviz",
-            "elo": 1117,
-            "win_rate": 31.8,
-            "rank": 106
-          },
-          {
-            "arena": "models",
-            "category": "gamedev",
-            "elo": 1033,
-            "win_rate": 22.9,
-            "rank": 120
-          },
-          {
-            "arena": "models",
-            "category": "uicomponent",
-            "elo": 1074,
-            "win_rate": 26,
-            "rank": 111
-          },
-          {
-            "arena": "models",
-            "category": "website",
-            "elo": 1179,
-            "win_rate": 30.9,
-            "rank": 103
-          }
-        ],
-        "artificial_analysis": {
-          "intelligence_index": null,
-          "coding_index": null,
-          "agentic_index": null,
-          "finance_and_accounting_index": null,
-          "strategy_and_ops_index": 21,
-          "legal_index": null,
-          "healthcare_and_medical_index": null,
-          "engineering_index": null,
-          "economics_index": null,
-          "cyber_index": null,
-          "openness_index": null,
-          "multilingual_index": null,
-          "decision_index": null
-        }
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false,
-        "supported_efforts": [
-          "max",
-          "xhigh",
-          "high",
-          "medium",
-          "low",
-          "minimal",
-          "none"
-        ],
-        "default_effort": "medium"
       }
     },
     {
@@ -17686,13 +17527,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000275",
-        "completion": "0.0000043",
-        "input_cache_read": "0.000000274"
+        "prompt": "0.0000002475",
+        "completion": "0.0000044",
+        "input_cache_read": "0.00000025"
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 393216,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -29450,9 +29291,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000111",
-        "completion": "0.000000833",
-        "input_cache_read": "0.0000001"
+        "prompt": "0.000000117",
+        "completion": "0.000000878",
+        "input_cache_read": "0.000000105"
       },
       "top_provider": {
         "context_length": 262144,
@@ -30283,7 +30124,6 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
-        "logprobs",
         "max_completion_tokens",
         "max_tokens",
         "min_p",
@@ -30299,7 +30139,6 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ],
       "default_parameters": {
@@ -31407,9 +31246,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000000765",
-        "completion": "0.000000255",
-        "input_cache_read": "0.0000000425"
+        "prompt": "0.00000009",
+        "completion": "0.0000003",
+        "input_cache_read": "0.00000005"
       },
       "top_provider": {
         "context_length": 262144,

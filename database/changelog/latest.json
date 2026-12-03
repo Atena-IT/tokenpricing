@@ -1,29 +1,93 @@
 {
-  "generated_at": "2026-12-03T06:35:55.438956+00:00",
+  "generated_at": "2026-12-03T12:29:53.724794+00:00",
   "summary": {
-    "model_additions": 19,
-    "model_removals": 4,
-    "pricing_changes": 5,
-    "cache_price_changes": 4
+    "model_additions": 0,
+    "model_removals": 0,
+    "pricing_changes": 9,
+    "cache_price_changes": 9
   },
   "changes": [
+    {
+      "type": "pricing_changed",
+      "model_id": "bedrock_mantle/openai.gpt-5.6-sol",
+      "model_type": "text",
+      "before": {
+        "input_per_million": 4.4,
+        "output_per_million": 22.0,
+        "cache_read_per_million": 0.44,
+        "cache_creation_per_million": 5.5,
+        "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 5.5,
+        "output_per_million": 33.0,
+        "cache_read_per_million": 0.55,
+        "cache_creation_per_million": 6.875,
+        "currency": "USD"
+      }
+    },
+    {
+      "type": "cache_price_changed",
+      "model_id": "bedrock_mantle/openai.gpt-5.6-sol",
+      "model_type": "text",
+      "before": {
+        "cache_read_per_million": 0.44,
+        "cache_creation_per_million": 5.5
+      },
+      "after": {
+        "cache_read_per_million": 0.55,
+        "cache_creation_per_million": 6.875
+      }
+    },
+    {
+      "type": "pricing_changed",
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "model_type": "text",
+      "before": {
+        "input_per_million": 0.13,
+        "output_per_million": 0.23,
+        "cache_read_per_million": 0.125,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.0456,
+        "output_per_million": 0.27,
+        "cache_read_per_million": 0.035,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      }
+    },
+    {
+      "type": "cache_price_changed",
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "model_type": "text",
+      "before": {
+        "cache_read_per_million": 0.125,
+        "cache_creation_per_million": null
+      },
+      "after": {
+        "cache_read_per_million": 0.035,
+        "cache_creation_per_million": null
+      }
+    },
     {
       "type": "pricing_changed",
       "model_id": "deepseek/deepseek-v4-pro-0813",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.275,
-        "output_per_million": 4.3,
-        "cache_read_per_million": 0.274,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
         "input_per_million": 0.2475,
         "output_per_million": 4.4,
         "cache_read_per_million": 0.25,
         "cache_creation_per_million": null,
         "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.2863,
+        "output_per_million": 4.4,
+        "cache_read_per_million": 0.29,
+        "cache_creation_per_million": null,
+        "currency": "USD"
       }
     },
     {
@@ -31,110 +95,44 @@
       "model_id": "deepseek/deepseek-v4-pro-0813",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.274,
-        "cache_creation_per_million": null
-      },
-      "after": {
         "cache_read_per_million": 0.25,
         "cache_creation_per_million": null
-      }
-    },
-    {
-      "type": "pricing_changed",
-      "model_id": "google/gemma-4-26b-a4b-it",
-      "model_type": "text",
-      "before": {
-        "input_per_million": 0.0765,
-        "output_per_million": 0.255,
-        "cache_read_per_million": 0.0425,
-        "cache_creation_per_million": null,
-        "currency": "USD"
       },
       "after": {
-        "input_per_million": 0.09,
-        "output_per_million": 0.3,
-        "cache_read_per_million": 0.05,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "google/gemma-4-26b-a4b-it",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": 0.0425,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": 0.05,
+        "cache_read_per_million": 0.29,
         "cache_creation_per_million": null
       }
     },
     {
       "type": "pricing_changed",
-      "model_id": "minimax/minimax-m3.1-flash",
+      "model_id": "global.openai.gpt-5.6-sol",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.075,
-        "output_per_million": 0.3,
-        "cache_read_per_million": 0.0075,
-        "cache_creation_per_million": null,
+        "input_per_million": 4.0,
+        "output_per_million": 20.0,
+        "cache_read_per_million": 0.4,
+        "cache_creation_per_million": 5.0,
         "currency": "USD"
       },
       "after": {
-        "input_per_million": 0.15,
-        "output_per_million": 0.6,
-        "cache_read_per_million": 0.015,
-        "cache_creation_per_million": null,
+        "input_per_million": 5.0,
+        "output_per_million": 30.0,
+        "cache_read_per_million": 0.5,
+        "cache_creation_per_million": 6.25,
         "currency": "USD"
       }
     },
     {
       "type": "cache_price_changed",
-      "model_id": "minimax/minimax-m3.1-flash",
+      "model_id": "global.openai.gpt-5.6-sol",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.0075,
-        "cache_creation_per_million": null
+        "cache_read_per_million": 0.4,
+        "cache_creation_per_million": 5.0
       },
       "after": {
-        "cache_read_per_million": 0.015,
-        "cache_creation_per_million": null
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "particle-ai/particle-1:free",
-      "model_type": "text",
-      "after": {
-        "provider": "particle-ai",
-        "model_id": "particle-ai/particle-1:free",
-        "display_name": "Particle AI: Particle-1 (free)",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 1048576,
-        "max_output_tokens": 943718,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "openrouter": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.080849Z"
-          }
-        },
-        "affiliate_links": {}
+        "cache_read_per_million": 0.5,
+        "cache_creation_per_million": 6.25
       }
     },
     {
@@ -142,18 +140,18 @@
       "model_id": "qwen/qwen3.6-35b-a3b",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.111,
-        "output_per_million": 0.833,
-        "cache_read_per_million": 0.1,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
         "input_per_million": 0.117,
         "output_per_million": 0.878,
         "cache_read_per_million": 0.105,
         "cache_creation_per_million": null,
         "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.107,
+        "output_per_million": 0.804,
+        "cache_read_per_million": 0.096,
+        "cache_creation_per_million": null,
+        "currency": "USD"
       }
     },
     {
@@ -161,779 +159,140 @@
       "model_id": "qwen/qwen3.6-35b-a3b",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.1,
+        "cache_read_per_million": 0.105,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.105,
+        "cache_read_per_million": 0.096,
         "cache_creation_per_million": null
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "together_ai/stepfun-ai/Step-5",
-      "model_type": "text",
-      "after": {
-        "provider": "together_ai",
-        "model_id": "together_ai/stepfun-ai/Step-5",
-        "display_name": "together_ai",
-        "pricing": {
-          "input_per_million": 1.0,
-          "output_per_million": 2.7,
-          "cache_read_per_million": 0.1,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 1048576,
-        "max_output_tokens": 1048576,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 1.0,
-            "price_output": 2.7,
-            "price_cache_read": 0.1,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.155805Z"
-          }
-        },
-        "affiliate_links": {}
       }
     },
     {
       "type": "pricing_changed",
-      "model_id": "together_ai/tencent/Hy4",
+      "model_id": "reflection/beam-1.0-501b-a23b",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.83,
-        "output_per_million": 2.5,
-        "cache_read_per_million": 0.042,
+        "input_per_million": 0.25,
+        "output_per_million": 1.0,
+        "cache_read_per_million": 0.05,
         "cache_creation_per_million": null,
         "currency": "USD"
       },
       "after": {
-        "input_per_million": 0.834,
-        "output_per_million": 2.501,
-        "cache_read_per_million": 0.042,
+        "input_per_million": 0.3,
+        "output_per_million": 1.0,
+        "cache_read_per_million": 0.04,
         "cache_creation_per_million": null,
         "currency": "USD"
       }
     },
     {
-      "type": "model_added",
-      "model_id": "zoom_ai/add-on/diarization",
-      "model_type": "transcription",
-      "after": {
-        "provider": "zoom_ai",
-        "model_id": "zoom_ai/add-on/diarization",
-        "display_name": "zoom_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "transcription",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.155805Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "zoom_ai/add-on/language_detection",
-      "model_type": "transcription",
-      "after": {
-        "provider": "zoom_ai",
-        "model_id": "zoom_ai/add-on/language_detection",
-        "display_name": "zoom_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "transcription",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.155805Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "zoom_ai/add-on/text_polishing",
-      "model_type": "transcription",
-      "after": {
-        "provider": "zoom_ai",
-        "model_id": "zoom_ai/add-on/text_polishing",
-        "display_name": "zoom_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "transcription",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.155805Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "zoom_ai/auto",
-      "model_type": "transcription",
-      "after": {
-        "provider": "zoom_ai",
-        "model_id": "zoom_ai/auto",
-        "display_name": "zoom_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "transcription",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.155805Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "zoom_ai/whisper",
-      "model_type": "transcription",
-      "after": {
-        "provider": "zoom_ai",
-        "model_id": "zoom_ai/whisper",
-        "display_name": "zoom_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "transcription",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.155805Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "zoom_ai/zoom-scribe-ar",
-      "model_type": "transcription",
-      "after": {
-        "provider": "zoom_ai",
-        "model_id": "zoom_ai/zoom-scribe-ar",
-        "display_name": "zoom_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "transcription",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.155805Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "zoom_ai/zoom-scribe-de",
-      "model_type": "transcription",
-      "after": {
-        "provider": "zoom_ai",
-        "model_id": "zoom_ai/zoom-scribe-de",
-        "display_name": "zoom_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "transcription",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.155805Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "zoom_ai/zoom-scribe-en",
-      "model_type": "transcription",
-      "after": {
-        "provider": "zoom_ai",
-        "model_id": "zoom_ai/zoom-scribe-en",
-        "display_name": "zoom_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "transcription",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.155805Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "zoom_ai/zoom-scribe-en-pro",
-      "model_type": "transcription",
-      "after": {
-        "provider": "zoom_ai",
-        "model_id": "zoom_ai/zoom-scribe-en-pro",
-        "display_name": "zoom_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "transcription",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "flagship",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.155805Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "zoom_ai/zoom-scribe-es",
-      "model_type": "transcription",
-      "after": {
-        "provider": "zoom_ai",
-        "model_id": "zoom_ai/zoom-scribe-es",
-        "display_name": "zoom_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "transcription",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.155805Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "zoom_ai/zoom-scribe-fr",
-      "model_type": "transcription",
-      "after": {
-        "provider": "zoom_ai",
-        "model_id": "zoom_ai/zoom-scribe-fr",
-        "display_name": "zoom_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "transcription",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.155805Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "zoom_ai/zoom-scribe-it",
-      "model_type": "transcription",
-      "after": {
-        "provider": "zoom_ai",
-        "model_id": "zoom_ai/zoom-scribe-it",
-        "display_name": "zoom_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "transcription",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.155805Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "zoom_ai/zoom-scribe-ja",
-      "model_type": "transcription",
-      "after": {
-        "provider": "zoom_ai",
-        "model_id": "zoom_ai/zoom-scribe-ja",
-        "display_name": "zoom_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "transcription",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.155805Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "zoom_ai/zoom-scribe-ko",
-      "model_type": "transcription",
-      "after": {
-        "provider": "zoom_ai",
-        "model_id": "zoom_ai/zoom-scribe-ko",
-        "display_name": "zoom_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "transcription",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.155805Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "zoom_ai/zoom-scribe-multilingual",
-      "model_type": "transcription",
-      "after": {
-        "provider": "zoom_ai",
-        "model_id": "zoom_ai/zoom-scribe-multilingual",
-        "display_name": "zoom_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "transcription",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.155805Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "zoom_ai/zoom-scribe-pt",
-      "model_type": "transcription",
-      "after": {
-        "provider": "zoom_ai",
-        "model_id": "zoom_ai/zoom-scribe-pt",
-        "display_name": "zoom_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "transcription",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.155805Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "zoom_ai/zoom-scribe-zh",
-      "model_type": "transcription",
-      "after": {
-        "provider": "zoom_ai",
-        "model_id": "zoom_ai/zoom-scribe-zh",
-        "display_name": "zoom_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "transcription",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T06:35:55.155805Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_removed",
-      "model_id": "gemini/imagen-3.0-fast-generate-001",
-      "model_type": "image",
-      "before": {
-        "provider": "gemini",
-        "model_id": "gemini/imagen-3.0-fast-generate-001",
-        "display_name": "gemini",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "image",
-        "supports_vision": true,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "budget",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T00:49:31.140962Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_removed",
-      "model_id": "gemini/imagen-3.0-generate-001",
-      "model_type": "image",
-      "before": {
-        "provider": "gemini",
-        "model_id": "gemini/imagen-3.0-generate-001",
-        "display_name": "gemini",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "image",
-        "supports_vision": true,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "budget",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T00:49:31.140962Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_removed",
-      "model_id": "stepfun/step-5-preview",
+      "type": "cache_price_changed",
+      "model_id": "reflection/beam-1.0-501b-a23b",
       "model_type": "text",
       "before": {
-        "provider": "stepfun",
-        "model_id": "stepfun/step-5-preview",
-        "display_name": "StepFun: Step 5 Preview",
-        "pricing": {
-          "input_per_million": 1.0,
-          "output_per_million": 2.7,
-          "cache_read_per_million": 0.1,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 262144,
-        "max_output_tokens": 32768,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "openrouter": {
-            "price_input": 1.0,
-            "price_output": 2.7,
-            "price_cache_read": 0.1,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T00:49:31.064532Z"
-          }
-        },
-        "affiliate_links": {}
+        "cache_read_per_million": 0.05,
+        "cache_creation_per_million": null
+      },
+      "after": {
+        "cache_read_per_million": 0.04,
+        "cache_creation_per_million": null
       }
     },
     {
-      "type": "model_removed",
-      "model_id": "upstage/solar-mini4",
+      "type": "pricing_changed",
+      "model_id": "us.openai.gpt-5.6-sol",
       "model_type": "text",
       "before": {
-        "provider": "upstage",
-        "model_id": "upstage/solar-mini4",
-        "display_name": "Upstage: Solar Mini 4",
-        "pricing": {
-          "input_per_million": 0.05,
-          "output_per_million": 0.2,
-          "cache_read_per_million": 0.005,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 524288,
-        "max_output_tokens": 131072,
-        "model_type": "text",
-        "supports_vision": false,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "budget",
-        "sources": {
-          "openrouter": {
-            "price_input": 0.05,
-            "price_output": 0.2,
-            "price_cache_read": 0.005,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-03T00:49:31.064532Z"
-          }
-        },
-        "affiliate_links": {}
+        "input_per_million": 4.4,
+        "output_per_million": 22.0,
+        "cache_read_per_million": 0.44,
+        "cache_creation_per_million": 5.5,
+        "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 5.5,
+        "output_per_million": 33.0,
+        "cache_read_per_million": 0.55,
+        "cache_creation_per_million": 6.875,
+        "currency": "USD"
+      }
+    },
+    {
+      "type": "cache_price_changed",
+      "model_id": "us.openai.gpt-5.6-sol",
+      "model_type": "text",
+      "before": {
+        "cache_read_per_million": 0.44,
+        "cache_creation_per_million": 5.5
+      },
+      "after": {
+        "cache_read_per_million": 0.55,
+        "cache_creation_per_million": 6.875
+      }
+    },
+    {
+      "type": "pricing_changed",
+      "model_id": "~deepseek/deepseek-pro-latest",
+      "model_type": "text",
+      "before": {
+        "input_per_million": 0.2475,
+        "output_per_million": 4.4,
+        "cache_read_per_million": 0.25,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.2863,
+        "output_per_million": 4.4,
+        "cache_read_per_million": 0.29,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      }
+    },
+    {
+      "type": "cache_price_changed",
+      "model_id": "~deepseek/deepseek-pro-latest",
+      "model_type": "text",
+      "before": {
+        "cache_read_per_million": 0.25,
+        "cache_creation_per_million": null
+      },
+      "after": {
+        "cache_read_per_million": 0.29,
+        "cache_creation_per_million": null
+      }
+    },
+    {
+      "type": "pricing_changed",
+      "model_id": "~z-ai/glm-latest",
+      "model_type": "text",
+      "before": {
+        "input_per_million": 1.2,
+        "output_per_million": 4.0,
+        "cache_read_per_million": 0.1,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.7,
+        "output_per_million": 2.2,
+        "cache_read_per_million": 0.13,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      }
+    },
+    {
+      "type": "cache_price_changed",
+      "model_id": "~z-ai/glm-latest",
+      "model_type": "text",
+      "before": {
+        "cache_read_per_million": 0.1,
+        "cache_creation_per_million": null
+      },
+      "after": {
+        "cache_read_per_million": 0.13,
+        "cache_creation_per_million": null
       }
     }
   ]

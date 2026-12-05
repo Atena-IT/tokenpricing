@@ -1,9 +1,76 @@
 {
   "source": "openrouter",
-  "fetched_at": "2026-12-05T00:35:16.200389+00:00",
+  "fetched_at": "2026-12-05T06:23:12.827636+00:00",
   "api_url": "https://openrouter.ai/api/v1/models",
-  "model_count": 471,
+  "model_count": 472,
   "data": [
+    {
+      "id": "stealth/tinsel-alpha",
+      "canonical_slug": "stealth/tinsel-alpha",
+      "hugging_face_id": null,
+      "is_open_weight": false,
+      "name": "Tinsel Alpha",
+      "created": 1796352012,
+      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image+file+audio+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video",
+          "file",
+          "audio"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/stealth/tinsel-alpha/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "max"
+        ],
+        "default_effort": "max"
+      }
+    },
     {
       "id": "qwen/qwen4-35b-a3b",
       "canonical_slug": "qwen/qwen4-35b-a3b-20261203",
@@ -6466,9 +6533,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -11392,7 +11459,7 @@
       "top_provider": {
         "context_length": 1050000,
         "max_completion_tokens": 128000,
-        "is_moderated": false
+        "is_moderated": true
       },
       "per_request_limits": null,
       "supported_parameters": [
@@ -30094,9 +30161,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000117",
-        "completion": "0.000000875",
-        "input_cache_read": "0.000000105"
+        "prompt": "0.000000114",
+        "completion": "0.000000856",
+        "input_cache_read": "0.000000103"
       },
       "top_provider": {
         "context_length": 262144,
@@ -30919,9 +30986,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000060516",
-        "completion": "0.0000015075",
-        "input_cache_read": "0.00000022"
+        "prompt": "0.00000043278",
+        "completion": "0.0000015356",
+        "input_cache_read": "0.00000023"
       },
       "top_provider": {
         "context_length": 1048576,

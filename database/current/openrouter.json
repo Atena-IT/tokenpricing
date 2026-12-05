@@ -1,8 +1,8 @@
 {
   "source": "openrouter",
-  "fetched_at": "2026-12-05T12:20:39.159265+00:00",
+  "fetched_at": "2026-12-05T18:17:01.390361+00:00",
   "api_url": "https://openrouter.ai/api/v1/models",
-  "model_count": 471,
+  "model_count": 472,
   "data": [
     {
       "id": "stealth/tinsel-alpha",
@@ -1410,6 +1410,79 @@
           "none"
         ],
         "default_effort": "medium"
+      }
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-flash-mopd",
+      "canonical_slug": "xiaomi/mimo-v2.6-flash-mopd-20260927",
+      "hugging_face_id": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
+      "is_open_weight": true,
+      "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+      "created": 1795456634,
+      "description": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image+audio+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video",
+          "audio"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.00000025",
+        "completion": "0.0000005",
+        "input_cache_read": "0.000000025"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 32768,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ],
+      "default_parameters": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "frequency_penalty": 0
+      },
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/xiaomi/mimo-v2.6-flash-mopd-20260927/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": false
       }
     },
     {
@@ -6474,9 +6547,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -15871,9 +15944,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000834",
-        "completion": "0.000002501",
-        "input_cache_read": "0.000000042",
+        "prompt": "0.0000007506",
+        "completion": "0.0000022509",
+        "input_cache_read": "0.0000000378",
         "overrides": [
           {
             "utc_start": 0,
@@ -24048,9 +24121,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000132",
-        "completion": "0.000000528",
-        "input_cache_read": "0.000000033",
+        "prompt": "0.0000000825",
+        "completion": "0.00000033",
+        "input_cache_read": "0.000000020625",
         "overrides": [
           {
             "utc_start": 0,
@@ -30116,9 +30189,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000109",
-        "completion": "0.000000815",
-        "input_cache_read": "0.000000098"
+        "prompt": "0.000000106",
+        "completion": "0.000000794",
+        "input_cache_read": "0.000000095"
       },
       "top_provider": {
         "context_length": 262144,
@@ -30941,9 +31014,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000028068",
-        "completion": "0.0000015638",
-        "input_cache_read": "0.00000024"
+        "prompt": "0.00000089",
+        "completion": "0.0000015069",
+        "input_cache_read": "0.0000002"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -40945,13 +41018,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000259",
-        "completion": "0.0000008",
-        "input_cache_read": "0.00000014"
+        "prompt": "0.00000028",
+        "completion": "0.00000042",
+        "input_cache_read": "0.000000028"
       },
       "top_provider": {
-        "context_length": 163840,
-        "max_completion_tokens": 147456,
+        "context_length": 131072,
+        "max_completion_tokens": 65536,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -45621,13 +45694,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000017",
-        "completion": "0.00000036",
-        "input_cache_read": "0.00000009"
+        "prompt": "0.00000003",
+        "completion": "0.00000013",
+        "input_cache_read": "0.00000003"
       },
       "top_provider": {
         "context_length": 131072,
-        "max_completion_tokens": 65536,
+        "max_completion_tokens": 117964,
         "is_moderated": false
       },
       "per_request_limits": null,

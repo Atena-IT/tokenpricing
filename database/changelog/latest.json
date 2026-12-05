@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T06:23:13.138684+00:00",
+  "generated_at": "2026-12-05T12:20:39.594804+00:00",
   "summary": {
-    "model_additions": 4,
-    "model_removals": 0,
-    "pricing_changes": 3,
-    "cache_price_changes": 3
+    "model_additions": 0,
+    "model_removals": 1,
+    "pricing_changes": 2,
+    "cache_price_changes": 2
   },
   "changes": [
     {
@@ -12,16 +12,16 @@
       "model_id": "deepseek/deepseek-v4-pro",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.60516,
-        "output_per_million": 1.5075,
-        "cache_read_per_million": 0.22,
+        "input_per_million": 0.43278,
+        "output_per_million": 1.5356,
+        "cache_read_per_million": 0.23,
         "cache_creation_per_million": 0.0,
         "currency": "USD"
       },
       "after": {
-        "input_per_million": 0.43278,
-        "output_per_million": 1.5356,
-        "cache_read_per_million": 0.23,
+        "input_per_million": 0.28068,
+        "output_per_million": 1.5638,
+        "cache_read_per_million": 0.24,
         "cache_creation_per_million": 0.0,
         "currency": "USD"
       }
@@ -31,44 +31,12 @@
       "model_id": "deepseek/deepseek-v4-pro",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.22,
-        "cache_creation_per_million": 0.0
-      },
-      "after": {
         "cache_read_per_million": 0.23,
         "cache_creation_per_million": 0.0
-      }
-    },
-    {
-      "type": "pricing_changed",
-      "model_id": "minimax/minimax-m3.1-flash",
-      "model_type": "text",
-      "before": {
-        "input_per_million": 0.075,
-        "output_per_million": 0.3,
-        "cache_read_per_million": 0.0075,
-        "cache_creation_per_million": null,
-        "currency": "USD"
       },
       "after": {
-        "input_per_million": 0.15,
-        "output_per_million": 0.6,
-        "cache_read_per_million": 0.015,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "minimax/minimax-m3.1-flash",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": 0.0075,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": 0.015,
-        "cache_creation_per_million": null
+        "cache_read_per_million": 0.24,
+        "cache_creation_per_million": 0.0
       }
     },
     {
@@ -76,18 +44,18 @@
       "model_id": "qwen/qwen3.6-35b-a3b",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.117,
-        "output_per_million": 0.875,
-        "cache_read_per_million": 0.105,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
         "input_per_million": 0.114,
         "output_per_million": 0.856,
         "cache_read_per_million": 0.103,
         "cache_creation_per_million": null,
         "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.109,
+        "output_per_million": 0.815,
+        "cache_read_per_million": 0.098,
+        "cache_creation_per_million": null,
+        "currency": "USD"
       }
     },
     {
@@ -95,143 +63,41 @@
       "model_id": "qwen/qwen3.6-35b-a3b",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.105,
+        "cache_read_per_million": 0.103,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.103,
+        "cache_read_per_million": 0.098,
         "cache_creation_per_million": null
       }
     },
     {
-      "type": "model_added",
-      "model_id": "seltz/search",
+      "type": "model_removed",
+      "model_id": "xiaomi/mimo-v2.6-flash-mopd",
       "model_type": "text",
-      "after": {
-        "provider": "seltz",
-        "model_id": "seltz/search",
-        "display_name": "seltz",
+      "before": {
+        "provider": "xiaomi",
+        "model_id": "xiaomi/mimo-v2.6-flash-mopd",
+        "display_name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
         "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "text",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-05T06:23:12.919751Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "seltz/search-base",
-      "model_type": "text",
-      "after": {
-        "provider": "seltz",
-        "model_id": "seltz/search-base",
-        "display_name": "seltz",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "text",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-05T06:23:12.919751Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "seltz/search-pro",
-      "model_type": "text",
-      "after": {
-        "provider": "seltz",
-        "model_id": "seltz/search-pro",
-        "display_name": "seltz",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "text",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "flagship",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-05T06:23:12.919751Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "stealth/tinsel-alpha",
-      "model_type": "text",
-      "after": {
-        "provider": "stealth",
-        "model_id": "stealth/tinsel-alpha",
-        "display_name": "Tinsel Alpha",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
+          "input_per_million": 0.25,
+          "output_per_million": 0.5,
+          "cache_read_per_million": 0.025,
           "cache_creation_per_million": null,
           "currency": "USD"
         },
         "context_window": 1048576,
-        "max_output_tokens": 943718,
+        "max_output_tokens": 32768,
         "model_type": "text",
         "supports_vision": true,
         "supports_function_calling": true,
         "supports_streaming": true,
-        "category": "standard",
+        "category": "budget",
         "sources": {
           "openrouter": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
+            "price_input": 0.25,
+            "price_output": 0.5,
+            "price_cache_read": 0.025,
             "price_cache_creation": null,
             "last_updated": "2026-12-05T06:23:12.827636Z"
           }

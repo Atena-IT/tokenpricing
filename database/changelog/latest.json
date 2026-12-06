@@ -1,29 +1,48 @@
 {
-  "generated_at": "2026-12-05T18:17:01.790069+00:00",
+  "generated_at": "2026-12-06T00:38:02.332559+00:00",
   "summary": {
-    "model_additions": 5,
-    "model_removals": 0,
-    "pricing_changes": 7,
-    "cache_price_changes": 7
+    "model_additions": 0,
+    "model_removals": 8,
+    "pricing_changes": 8,
+    "cache_price_changes": 6
   },
   "changes": [
+    {
+      "type": "pricing_changed",
+      "model_id": "deepseek/deepseek-chat",
+      "model_type": "text",
+      "before": {
+        "input_per_million": 0.2574,
+        "output_per_million": 1.0287,
+        "cache_read_per_million": 0.028,
+        "cache_creation_per_million": 0.0,
+        "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.32,
+        "output_per_million": 0.89,
+        "cache_read_per_million": 0.028,
+        "cache_creation_per_million": 0.0,
+        "currency": "USD"
+      }
+    },
     {
       "type": "pricing_changed",
       "model_id": "deepseek/deepseek-v3.2",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.259,
-        "output_per_million": 0.8,
-        "cache_read_per_million": 0.14,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
         "input_per_million": 0.28,
         "output_per_million": 0.42,
         "cache_read_per_million": 0.028,
         "cache_creation_per_million": null,
         "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.259,
+        "output_per_million": 0.8,
+        "cache_read_per_million": 0.14,
+        "cache_creation_per_million": null,
+        "currency": "USD"
       }
     },
     {
@@ -31,243 +50,94 @@
       "model_id": "deepseek/deepseek-v3.2",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.14,
-        "cache_creation_per_million": null
-      },
-      "after": {
         "cache_read_per_million": 0.028,
         "cache_creation_per_million": null
+      },
+      "after": {
+        "cache_read_per_million": 0.14,
+        "cache_creation_per_million": null
       }
     },
     {
       "type": "pricing_changed",
-      "model_id": "deepseek/deepseek-v4-pro",
+      "model_id": "deepseek/deepseek-v4-flash-0731",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.28068,
-        "output_per_million": 1.5638,
-        "cache_read_per_million": 0.24,
-        "cache_creation_per_million": 0.0,
+        "input_per_million": 0.0458,
+        "output_per_million": 0.27,
+        "cache_read_per_million": 0.035,
+        "cache_creation_per_million": null,
         "currency": "USD"
       },
       "after": {
-        "input_per_million": 0.89,
-        "output_per_million": 1.5069,
-        "cache_read_per_million": 0.2,
-        "cache_creation_per_million": 0.0,
-        "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "deepseek/deepseek-v4-pro",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": 0.24,
-        "cache_creation_per_million": 0.0
-      },
-      "after": {
-        "cache_read_per_million": 0.2,
-        "cache_creation_per_million": 0.0
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fal_ai/baidu/unlimited-svg",
-      "model_type": "image",
-      "after": {
-        "provider": "fal_ai",
-        "model_id": "fal_ai/baidu/unlimited-svg",
-        "display_name": "fal_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "image",
-        "supports_vision": true,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-05T18:17:01.454776Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fal_ai/fal-ai/rife/exr",
-      "model_type": "image",
-      "after": {
-        "provider": "fal_ai",
-        "model_id": "fal_ai/fal-ai/rife/exr",
-        "display_name": "fal_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "image",
-        "supports_vision": true,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-05T18:17:01.454776Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fal_ai/kandinsky/image-sr/v2",
-      "model_type": "image",
-      "after": {
-        "provider": "fal_ai",
-        "model_id": "fal_ai/kandinsky/image-sr/v2",
-        "display_name": "fal_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "image",
-        "supports_vision": true,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-05T18:17:01.454776Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fal_ai/kandinsky/video-sr/v2",
-      "model_type": "image",
-      "after": {
-        "provider": "fal_ai",
-        "model_id": "fal_ai/kandinsky/video-sr/v2",
-        "display_name": "fal_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "image",
-        "supports_vision": true,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-05T18:17:01.454776Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "pricing_changed",
-      "model_id": "minimax/minimax-m3.1-flash",
-      "model_type": "text",
-      "before": {
-        "input_per_million": 0.15,
-        "output_per_million": 0.6,
+        "input_per_million": 0.06,
+        "output_per_million": 0.18,
         "cache_read_per_million": 0.015,
         "cache_creation_per_million": null,
         "currency": "USD"
-      },
-      "after": {
-        "input_per_million": 0.075,
-        "output_per_million": 0.3,
-        "cache_read_per_million": 0.0075,
-        "cache_creation_per_million": null,
-        "currency": "USD"
       }
     },
     {
       "type": "cache_price_changed",
-      "model_id": "minimax/minimax-m3.1-flash",
+      "model_id": "deepseek/deepseek-v4-flash-0731",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.015,
+        "cache_read_per_million": 0.035,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.0075,
+        "cache_read_per_million": 0.015,
         "cache_creation_per_million": null
       }
     },
     {
       "type": "pricing_changed",
-      "model_id": "openai/gpt-oss-20b",
+      "model_id": "moonshotai/kimi-k3.1-pro",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.17,
-        "output_per_million": 0.36,
-        "cache_read_per_million": 0.09,
+        "input_per_million": 0.253,
+        "output_per_million": 8.8,
+        "cache_read_per_million": 0.18,
         "cache_creation_per_million": null,
         "currency": "USD"
       },
       "after": {
-        "input_per_million": 0.03,
-        "output_per_million": 0.13,
-        "cache_read_per_million": 0.03,
+        "input_per_million": 0.253,
+        "output_per_million": 8.1,
+        "cache_read_per_million": 0.18,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      }
+    },
+    {
+      "type": "pricing_changed",
+      "model_id": "qwen/qwen3.5-9b",
+      "model_type": "text",
+      "before": {
+        "input_per_million": 0.085,
+        "output_per_million": 0.125,
+        "cache_read_per_million": 0.0765,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.081,
+        "output_per_million": 0.119,
+        "cache_read_per_million": 0.073,
         "cache_creation_per_million": null,
         "currency": "USD"
       }
     },
     {
       "type": "cache_price_changed",
-      "model_id": "openai/gpt-oss-20b",
+      "model_id": "qwen/qwen3.5-9b",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.09,
+        "cache_read_per_million": 0.0765,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.03,
+        "cache_read_per_million": 0.073,
         "cache_creation_per_million": null
       }
     },
@@ -276,18 +146,18 @@
       "model_id": "qwen/qwen3.6-35b-a3b",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.109,
-        "output_per_million": 0.815,
-        "cache_read_per_million": 0.098,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
         "input_per_million": 0.106,
         "output_per_million": 0.794,
         "cache_read_per_million": 0.095,
         "cache_creation_per_million": null,
         "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.107,
+        "output_per_million": 0.805,
+        "cache_read_per_million": 0.097,
+        "cache_creation_per_million": null,
+        "currency": "USD"
       }
     },
     {
@@ -295,11 +165,11 @@
       "model_id": "qwen/qwen3.6-35b-a3b",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.098,
+        "cache_read_per_million": 0.095,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.095,
+        "cache_read_per_million": 0.097,
         "cache_creation_per_million": null
       }
     },
@@ -308,18 +178,18 @@
       "model_id": "tencent/hy3",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.132,
-        "output_per_million": 0.528,
-        "cache_read_per_million": 0.033,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
         "input_per_million": 0.0825,
         "output_per_million": 0.33,
         "cache_read_per_million": 0.020625,
         "cache_creation_per_million": null,
         "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.132,
+        "output_per_million": 0.528,
+        "cache_read_per_million": 0.033,
+        "cache_creation_per_million": null,
+        "currency": "USD"
       }
     },
     {
@@ -327,11 +197,11 @@
       "model_id": "tencent/hy3",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.033,
+        "cache_read_per_million": 0.020625,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.020625,
+        "cache_read_per_million": 0.033,
         "cache_creation_per_million": null
       }
     },
@@ -340,16 +210,16 @@
       "model_id": "tencent/hy4-preview",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.834,
-        "output_per_million": 2.501,
-        "cache_read_per_million": 0.042,
+        "input_per_million": 0.7506,
+        "output_per_million": 2.2509,
+        "cache_read_per_million": 0.0378,
         "cache_creation_per_million": null,
         "currency": "USD"
       },
       "after": {
-        "input_per_million": 0.7506,
-        "output_per_million": 2.2509,
-        "cache_read_per_million": 0.0378,
+        "input_per_million": 0.834,
+        "output_per_million": 2.501,
+        "cache_read_per_million": 0.042,
         "cache_creation_per_million": null,
         "currency": "USD"
       }
@@ -359,41 +229,279 @@
       "model_id": "tencent/hy4-preview",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.042,
+        "cache_read_per_million": 0.0378,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.0378,
+        "cache_read_per_million": 0.042,
         "cache_creation_per_million": null
       }
     },
     {
-      "type": "model_added",
-      "model_id": "xiaomi/mimo-v2.6-flash-mopd",
+      "type": "model_removed",
+      "model_id": "mistralai/devstral-2512",
       "model_type": "text",
-      "after": {
-        "provider": "xiaomi",
-        "model_id": "xiaomi/mimo-v2.6-flash-mopd",
-        "display_name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+      "before": {
+        "provider": "mistralai",
+        "model_id": "mistralai/devstral-2512",
+        "display_name": "Mistral: Devstral 2 2512",
         "pricing": {
-          "input_per_million": 0.25,
-          "output_per_million": 0.5,
-          "cache_read_per_million": 0.025,
+          "input_per_million": 0.4,
+          "output_per_million": 2.0,
+          "cache_read_per_million": 0.04,
           "cache_creation_per_million": null,
           "currency": "USD"
         },
-        "context_window": 1048576,
-        "max_output_tokens": 32768,
+        "context_window": 262144,
+        "max_output_tokens": 209715,
         "model_type": "text",
-        "supports_vision": true,
+        "supports_vision": false,
         "supports_function_calling": true,
         "supports_streaming": true,
-        "category": "budget",
+        "category": "standard",
         "sources": {
           "openrouter": {
-            "price_input": 0.25,
-            "price_output": 0.5,
-            "price_cache_read": 0.025,
+            "price_input": 0.4,
+            "price_output": 2.0,
+            "price_cache_read": 0.04,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-05T18:17:01.390361Z"
+          }
+        },
+        "affiliate_links": {}
+      }
+    },
+    {
+      "type": "model_removed",
+      "model_id": "mistralai/mistral-large",
+      "model_type": "text",
+      "before": {
+        "provider": "mistralai",
+        "model_id": "mistralai/mistral-large",
+        "display_name": "Mistral Large",
+        "pricing": {
+          "input_per_million": 2.0,
+          "output_per_million": 6.0,
+          "cache_read_per_million": 0.2,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 128000,
+        "max_output_tokens": 102400,
+        "model_type": "text",
+        "supports_vision": false,
+        "supports_function_calling": true,
+        "supports_streaming": true,
+        "category": "standard",
+        "sources": {
+          "openrouter": {
+            "price_input": 2.0,
+            "price_output": 6.0,
+            "price_cache_read": 0.2,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-05T18:17:01.390361Z"
+          }
+        },
+        "affiliate_links": {}
+      }
+    },
+    {
+      "type": "model_removed",
+      "model_id": "mistralai/mistral-large-2407",
+      "model_type": "text",
+      "before": {
+        "provider": "mistralai",
+        "model_id": "mistralai/mistral-large-2407",
+        "display_name": "Mistral Large 2407",
+        "pricing": {
+          "input_per_million": 2.0,
+          "output_per_million": 6.0,
+          "cache_read_per_million": 0.2,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 131072,
+        "max_output_tokens": 104857,
+        "model_type": "text",
+        "supports_vision": false,
+        "supports_function_calling": true,
+        "supports_streaming": true,
+        "category": "standard",
+        "sources": {
+          "openrouter": {
+            "price_input": 2.0,
+            "price_output": 6.0,
+            "price_cache_read": 0.2,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-05T18:17:01.390361Z"
+          }
+        },
+        "affiliate_links": {}
+      }
+    },
+    {
+      "type": "model_removed",
+      "model_id": "mistralai/mistral-saba",
+      "model_type": "text",
+      "before": {
+        "provider": "mistralai",
+        "model_id": "mistralai/mistral-saba",
+        "display_name": "Mistral: Saba",
+        "pricing": {
+          "input_per_million": 0.2,
+          "output_per_million": 0.6,
+          "cache_read_per_million": 0.02,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 32768,
+        "max_output_tokens": 26214,
+        "model_type": "text",
+        "supports_vision": false,
+        "supports_function_calling": true,
+        "supports_streaming": true,
+        "category": "standard",
+        "sources": {
+          "openrouter": {
+            "price_input": 0.2,
+            "price_output": 0.6,
+            "price_cache_read": 0.02,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-05T18:17:01.390361Z"
+          }
+        },
+        "affiliate_links": {}
+      }
+    },
+    {
+      "type": "model_removed",
+      "model_id": "mistralai/mixtral-8x22b-instruct",
+      "model_type": "text",
+      "before": {
+        "provider": "mistralai",
+        "model_id": "mistralai/mixtral-8x22b-instruct",
+        "display_name": "Mistral: Mixtral 8x22B Instruct",
+        "pricing": {
+          "input_per_million": 2.0,
+          "output_per_million": 6.0,
+          "cache_read_per_million": 0.2,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 65536,
+        "max_output_tokens": 52428,
+        "model_type": "text",
+        "supports_vision": false,
+        "supports_function_calling": true,
+        "supports_streaming": true,
+        "category": "standard",
+        "sources": {
+          "openrouter": {
+            "price_input": 2.0,
+            "price_output": 6.0,
+            "price_cache_read": 0.2,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-05T18:17:01.390361Z"
+          }
+        },
+        "affiliate_links": {}
+      }
+    },
+    {
+      "type": "model_removed",
+      "model_id": "openai/gpt-3.5-turbo-0613",
+      "model_type": "text",
+      "before": {
+        "provider": "openai",
+        "model_id": "openai/gpt-3.5-turbo-0613",
+        "display_name": "OpenAI: GPT-3.5 Turbo (older v0613)",
+        "pricing": {
+          "input_per_million": 1.0,
+          "output_per_million": 2.0,
+          "cache_read_per_million": null,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 4095,
+        "max_output_tokens": 3685,
+        "model_type": "text",
+        "supports_vision": false,
+        "supports_function_calling": true,
+        "supports_streaming": true,
+        "category": "standard",
+        "sources": {
+          "openrouter": {
+            "price_input": 1.0,
+            "price_output": 2.0,
+            "price_cache_read": null,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-05T18:17:01.390361Z"
+          }
+        },
+        "affiliate_links": {}
+      }
+    },
+    {
+      "type": "model_removed",
+      "model_id": "openai/gpt-3.5-turbo-16k",
+      "model_type": "text",
+      "before": {
+        "provider": "openai",
+        "model_id": "openai/gpt-3.5-turbo-16k",
+        "display_name": "OpenAI: GPT-3.5 Turbo 16k",
+        "pricing": {
+          "input_per_million": 3.0,
+          "output_per_million": 4.0,
+          "cache_read_per_million": null,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 16385,
+        "max_output_tokens": 4096,
+        "model_type": "text",
+        "supports_vision": false,
+        "supports_function_calling": true,
+        "supports_streaming": true,
+        "category": "standard",
+        "sources": {
+          "openrouter": {
+            "price_input": 3.0,
+            "price_output": 4.0,
+            "price_cache_read": null,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-05T18:17:01.390361Z"
+          }
+        },
+        "affiliate_links": {}
+      }
+    },
+    {
+      "type": "model_removed",
+      "model_id": "openai/gpt-4",
+      "model_type": "text",
+      "before": {
+        "provider": "openai",
+        "model_id": "openai/gpt-4",
+        "display_name": "OpenAI: GPT-4",
+        "pricing": {
+          "input_per_million": 30.0,
+          "output_per_million": 60.0,
+          "cache_read_per_million": null,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 8191,
+        "max_output_tokens": 4096,
+        "model_type": "text",
+        "supports_vision": false,
+        "supports_function_calling": true,
+        "supports_streaming": true,
+        "category": "standard",
+        "sources": {
+          "openrouter": {
+            "price_input": 30.0,
+            "price_output": 60.0,
+            "price_cache_read": null,
             "price_cache_creation": null,
             "last_updated": "2026-12-05T18:17:01.390361Z"
           }

@@ -1,8 +1,8 @@
 {
   "source": "openrouter",
-  "fetched_at": "2026-12-07T12:22:52.099098+00:00",
+  "fetched_at": "2026-12-07T18:19:21.532406+00:00",
   "api_url": "https://openrouter.ai/api/v1/models",
-  "model_count": 464,
+  "model_count": 465,
   "data": [
     {
       "id": "stealth/tinsel-alpha",
@@ -3079,6 +3079,92 @@
           "none"
         ],
         "default_effort": "high"
+      }
+    },
+    {
+      "id": "inclusionai/ling-3.2-flash",
+      "canonical_slug": "inclusionai/ling-3.2-flash-20261113",
+      "hugging_face_id": "inclusionAI/Ling-3.2-flash",
+      "is_open_weight": true,
+      "name": "inclusionAI: Ling 3.2 Flash",
+      "created": 1794591958,
+      "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text+image->text",
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.0000003",
+        "completion": "0.0000009",
+        "input_cache_read": "0.00000006"
+      },
+      "top_provider": {
+        "context_length": 262144,
+        "max_completion_tokens": 235929,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/inclusionai/ling-3.2-flash-20261113/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "benchmarks": {
+        "design_arena": [],
+        "artificial_analysis": {
+          "intelligence_index": 33,
+          "coding_index": null,
+          "agentic_index": null,
+          "finance_and_accounting_index": 45,
+          "strategy_and_ops_index": 49,
+          "legal_index": 38,
+          "healthcare_and_medical_index": 39,
+          "engineering_index": 37,
+          "economics_index": 41,
+          "cyber_index": null,
+          "openness_index": null,
+          "multilingual_index": null,
+          "decision_index": null
+        }
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true
       }
     },
     {
@@ -6626,9 +6712,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -13099,9 +13185,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000003",
+        "prompt": "0.0000001259",
         "completion": "0.0000044",
-        "input_cache_read": "0.0000003"
+        "input_cache_read": "0.00000013"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -16099,7 +16185,7 @@
       },
       "pricing": {
         "prompt": "0.0000000356",
-        "completion": "0.0000000815",
+        "completion": "0.0000000784",
         "input_cache_read": "0.00000003"
       },
       "top_provider": {
@@ -16356,7 +16442,7 @@
       },
       "pricing": {
         "prompt": "0.0000000356",
-        "completion": "0.0000000815",
+        "completion": "0.0000000784",
         "input_cache_read": "0.00000003"
       },
       "top_provider": {
@@ -18404,9 +18490,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000003",
+        "prompt": "0.0000001259",
         "completion": "0.0000044",
-        "input_cache_read": "0.0000003"
+        "input_cache_read": "0.00000013"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -23995,7 +24081,7 @@
       "top_provider": {
         "context_length": 500000,
         "max_completion_tokens": 450000,
-        "is_moderated": true
+        "is_moderated": false
       },
       "per_request_limits": null,
       "supported_parameters": [
@@ -24180,9 +24266,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000132",
-        "completion": "0.000000528",
-        "input_cache_read": "0.000000033",
+        "prompt": "0.0000000825",
+        "completion": "0.00000033",
+        "input_cache_read": "0.000000020625",
         "overrides": [
           {
             "utc_start": 0,
@@ -30263,9 +30349,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000012",
-        "completion": "0.0000009",
-        "input_cache_read": "0.000000108"
+        "prompt": "0.000000111",
+        "completion": "0.000000835",
+        "input_cache_read": "0.0000001"
       },
       "top_provider": {
         "context_length": 262144,
@@ -30359,7 +30445,7 @@
       },
       "pricing": {
         "prompt": "0.00000025",
-        "completion": "0.000002",
+        "completion": "0.00000243",
         "input_cache_read": "0.000000025"
       },
       "top_provider": {
@@ -31088,9 +31174,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000089",
-        "completion": "0.0000015069",
-        "input_cache_read": "0.0000002"
+        "prompt": "0.00000074712",
+        "completion": "0.0000015146",
+        "input_cache_read": "0.00000021"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -32233,8 +32319,8 @@
       },
       "pricing": {
         "prompt": "0.00000009",
-        "completion": "0.0000003",
-        "input_cache_read": "0.00000005"
+        "completion": "0.00000027",
+        "input_cache_read": "0.000000045"
       },
       "top_provider": {
         "context_length": 262144,
@@ -43441,17 +43527,7 @@
         "web_search": "0.01",
         "input_cache_read": "0.0000003",
         "input_cache_write": "0.00000375",
-        "input_cache_write_1h": "0.000006",
-        "overrides": [
-          {
-            "min_prompt_tokens": 200000,
-            "prompt": "0.000006",
-            "completion": "0.0000225",
-            "input_cache_read": "0.0000006",
-            "input_cache_write": "0.0000075",
-            "input_cache_write_1h": "0.000012"
-          }
-        ]
+        "input_cache_write_1h": "0.000006"
       },
       "top_provider": {
         "context_length": 1000000,

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T06:31:18.460701+00:00",
+  "generated_at": "2026-12-10T12:27:33.668237+00:00",
   "summary": {
-    "model_additions": 18,
-    "model_removals": 1,
-    "pricing_changes": 7,
-    "cache_price_changes": 7
+    "model_additions": 0,
+    "model_removals": 0,
+    "pricing_changes": 5,
+    "cache_price_changes": 3
   },
   "changes": [
     {
@@ -12,16 +12,16 @@
       "model_id": "deepseek/deepseek-v4-pro",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.59502,
-        "output_per_million": 1.5286,
-        "cache_read_per_million": 0.22,
+        "input_per_million": 0.44292,
+        "output_per_million": 1.5356,
+        "cache_read_per_million": 0.23,
         "cache_creation_per_million": 0.0,
         "currency": "USD"
       },
       "after": {
-        "input_per_million": 0.44292,
-        "output_per_million": 1.5356,
-        "cache_read_per_million": 0.23,
+        "input_per_million": 0.84852,
+        "output_per_million": 1.5217,
+        "cache_read_per_million": 0.2,
         "cache_creation_per_million": 0.0,
         "currency": "USD"
       }
@@ -31,850 +31,114 @@
       "model_id": "deepseek/deepseek-v4-pro",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.22,
-        "cache_creation_per_million": 0.0
-      },
-      "after": {
         "cache_read_per_million": 0.23,
         "cache_creation_per_million": 0.0
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fal_ai/alibaba/happy-wan/us/prime/image-to-video",
-      "model_type": "image",
+      },
       "after": {
-        "provider": "fal_ai",
-        "model_id": "fal_ai/alibaba/happy-wan/us/prime/image-to-video",
-        "display_name": "fal_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "image",
-        "supports_vision": true,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T06:31:18.132658Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fal_ai/alibaba/happy-wan/us/prime/text-to-video",
-      "model_type": "video",
-      "after": {
-        "provider": "fal_ai",
-        "model_id": "fal_ai/alibaba/happy-wan/us/prime/text-to-video",
-        "display_name": "fal_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "video",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T06:31:18.132658Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fal_ai/recraft/remove-background",
-      "model_type": "image",
-      "after": {
-        "provider": "fal_ai",
-        "model_id": "fal_ai/recraft/remove-background",
-        "display_name": "fal_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "image",
-        "supports_vision": true,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T06:31:18.132658Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot",
-      "model_type": "text",
-      "after": {
-        "provider": "fireworks_ai",
-        "model_id": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot",
-        "display_name": "fireworks_ai",
-        "pricing": {
-          "input_per_million": 0.075,
-          "output_per_million": 0.3,
-          "cache_read_per_million": 0.0015,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 1048576,
-        "max_output_tokens": 393216,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "budget",
-        "sources": {
-          "litellm": {
-            "price_input": 0.075,
-            "price_output": 0.3,
-            "price_cache_read": 0.0015,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T06:31:18.132658Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot",
-      "model_type": "text",
-      "after": {
-        "provider": "fireworks_ai",
-        "model_id": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot",
-        "display_name": "fireworks_ai",
-        "pricing": {
-          "input_per_million": 0.225,
-          "output_per_million": 0.9,
-          "cache_read_per_million": 0.0045,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 1048576,
-        "max_output_tokens": 393216,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "budget",
-        "sources": {
-          "litellm": {
-            "price_input": 0.225,
-            "price_output": 0.9,
-            "price_cache_read": 0.0045,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T06:31:18.132658Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-us-spot",
-      "model_type": "text",
-      "after": {
-        "provider": "fireworks_ai",
-        "model_id": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-us-spot",
-        "display_name": "fireworks_ai",
-        "pricing": {
-          "input_per_million": 0.225,
-          "output_per_million": 0.9,
-          "cache_read_per_million": 0.0045,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 1048576,
-        "max_output_tokens": 393216,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "budget",
-        "sources": {
-          "litellm": {
-            "price_input": 0.225,
-            "price_output": 0.9,
-            "price_cache_read": 0.0045,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T06:31:18.132658Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex-spot",
-      "model_type": "text",
-      "after": {
-        "provider": "fireworks_ai",
-        "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex-spot",
-        "display_name": "fireworks_ai",
-        "pricing": {
-          "input_per_million": 0.0375,
-          "output_per_million": 0.125,
-          "cache_read_per_million": 0.0075,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 1048576,
-        "max_output_tokens": 1048576,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "budget",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0375,
-            "price_output": 0.125,
-            "price_cache_read": 0.0075,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T06:31:18.132658Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-spot",
-      "model_type": "text",
-      "after": {
-        "provider": "fireworks_ai",
-        "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-spot",
-        "display_name": "fireworks_ai",
-        "pricing": {
-          "input_per_million": 0.075,
-          "output_per_million": 0.25,
-          "cache_read_per_million": 0.015,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 1048576,
-        "max_output_tokens": 1048576,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "budget",
-        "sources": {
-          "litellm": {
-            "price_input": 0.075,
-            "price_output": 0.25,
-            "price_cache_read": 0.015,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T06:31:18.132658Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us-spot",
-      "model_type": "text",
-      "after": {
-        "provider": "fireworks_ai",
-        "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us-spot",
-        "display_name": "fireworks_ai",
-        "pricing": {
-          "input_per_million": 0.1125,
-          "output_per_million": 0.375,
-          "cache_read_per_million": 0.0225,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 1048576,
-        "max_output_tokens": 1048576,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "budget",
-        "sources": {
-          "litellm": {
-            "price_input": 0.1125,
-            "price_output": 0.375,
-            "price_cache_read": 0.0225,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T06:31:18.132658Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-us-spot",
-      "model_type": "text",
-      "after": {
-        "provider": "fireworks_ai",
-        "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-us-spot",
-        "display_name": "fireworks_ai",
-        "pricing": {
-          "input_per_million": 1.05,
-          "output_per_million": 3.3,
-          "cache_read_per_million": 0.195,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 1048576,
-        "max_output_tokens": 128000,
-        "model_type": "text",
-        "supports_vision": false,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 1.05,
-            "price_output": 3.3,
-            "price_cache_read": 0.195,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T06:31:18.132658Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fireworks_ai/accounts/fireworks/routers/hy4-flash-spot",
-      "model_type": "text",
-      "after": {
-        "provider": "fireworks_ai",
-        "model_id": "fireworks_ai/accounts/fireworks/routers/hy4-flash-spot",
-        "display_name": "fireworks_ai",
-        "pricing": {
-          "input_per_million": 0.035,
-          "output_per_million": 0.1405,
-          "cache_read_per_million": 0.0015,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 524288,
-        "max_output_tokens": 0,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "budget",
-        "sources": {
-          "litellm": {
-            "price_input": 0.035,
-            "price_output": 0.1405,
-            "price_cache_read": 0.0015,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T06:31:18.132658Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fireworks_ai/accounts/fireworks/routers/inkling-2-mini-spot",
-      "model_type": "text",
-      "after": {
-        "provider": "fireworks_ai",
-        "model_id": "fireworks_ai/accounts/fireworks/routers/inkling-2-mini-spot",
-        "display_name": "fireworks_ai",
-        "pricing": {
-          "input_per_million": 0.075,
-          "output_per_million": 0.25,
-          "cache_read_per_million": 0.0075,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 1048576,
-        "max_output_tokens": 0,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "budget",
-        "sources": {
-          "litellm": {
-            "price_input": 0.075,
-            "price_output": 0.25,
-            "price_cache_read": 0.0075,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T06:31:18.132658Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fireworks_ai/accounts/fireworks/routers/kimi-k3-us-spot",
-      "model_type": "text",
-      "after": {
-        "provider": "fireworks_ai",
-        "model_id": "fireworks_ai/accounts/fireworks/routers/kimi-k3-us-spot",
-        "display_name": "fireworks_ai",
-        "pricing": {
-          "input_per_million": 2.25,
-          "output_per_million": 11.25,
-          "cache_read_per_million": 0.225,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 1048576,
-        "max_output_tokens": 131072,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 2.25,
-            "price_output": 11.25,
-            "price_cache_read": 0.225,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T06:31:18.132658Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-spot",
-      "model_type": "text",
-      "after": {
-        "provider": "fireworks_ai",
-        "model_id": "fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-spot",
-        "display_name": "fireworks_ai",
-        "pricing": {
-          "input_per_million": 1.0,
-          "output_per_million": 5.0,
-          "cache_read_per_million": 0.1,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 1048576,
-        "max_output_tokens": 131072,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "flagship",
-        "sources": {
-          "litellm": {
-            "price_input": 1.0,
-            "price_output": 5.0,
-            "price_cache_read": 0.1,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T06:31:18.132658Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fireworks_ai/accounts/fireworks/routers/muse-spark-open-spot",
-      "model_type": "text",
-      "after": {
-        "provider": "fireworks_ai",
-        "model_id": "fireworks_ai/accounts/fireworks/routers/muse-spark-open-spot",
-        "display_name": "fireworks_ai",
-        "pricing": {
-          "input_per_million": 0.625,
-          "output_per_million": 2.125,
-          "cache_read_per_million": 0.075,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 1048576,
-        "max_output_tokens": 0,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.625,
-            "price_output": 2.125,
-            "price_cache_read": 0.075,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T06:31:18.132658Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fireworks_ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot",
-      "model_type": "text",
-      "after": {
-        "provider": "fireworks_ai",
-        "model_id": "fireworks_ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot",
-        "display_name": "fireworks_ai",
-        "pricing": {
-          "input_per_million": 0.3,
-          "output_per_million": 1.2,
-          "cache_read_per_million": 0.06,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 262144,
-        "max_output_tokens": 32768,
-        "model_type": "text",
-        "supports_vision": false,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "flagship",
-        "sources": {
-          "litellm": {
-            "price_input": 0.3,
-            "price_output": 1.2,
-            "price_cache_read": 0.06,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T06:31:18.132658Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fireworks_ai/accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot",
-      "model_type": "text",
-      "after": {
-        "provider": "fireworks_ai",
-        "model_id": "fireworks_ai/accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot",
-        "display_name": "fireworks_ai",
-        "pricing": {
-          "input_per_million": 0.025,
-          "output_per_million": 0.1,
-          "cache_read_per_million": 0.005,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 262144,
-        "max_output_tokens": 32768,
-        "model_type": "text",
-        "supports_vision": false,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.025,
-            "price_output": 0.1,
-            "price_cache_read": 0.005,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T06:31:18.132658Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fireworks_ai/accounts/fireworks/routers/qwen4-max-spot",
-      "model_type": "text",
-      "after": {
-        "provider": "fireworks_ai",
-        "model_id": "fireworks_ai/accounts/fireworks/routers/qwen4-max-spot",
-        "display_name": "fireworks_ai",
-        "pricing": {
-          "input_per_million": 0.75,
-          "output_per_million": 2.25,
-          "cache_read_per_million": 0.0375,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 262144,
-        "max_output_tokens": 0,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.75,
-            "price_output": 2.25,
-            "price_cache_read": 0.0375,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T06:31:18.132658Z"
-          }
-        },
-        "affiliate_links": {}
+        "cache_read_per_million": 0.2,
+        "cache_creation_per_million": 0.0
       }
     },
     {
       "type": "pricing_changed",
-      "model_id": "google/gemma-4-26b-a4b-it",
+      "model_id": "deepseek/deepseek-v4-pro-0813",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.04455,
-        "output_per_million": 0.16335,
-        "cache_read_per_million": 0.0125,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
-        "input_per_million": 0.09,
-        "output_per_million": 0.27,
-        "cache_read_per_million": 0.045,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "google/gemma-4-26b-a4b-it",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": 0.0125,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": 0.045,
-        "cache_creation_per_million": null
-      }
-    },
-    {
-      "type": "pricing_changed",
-      "model_id": "google/gemma-4-26b-a4b-it:tee",
-      "model_type": "text",
-      "before": {
-        "input_per_million": 0.0498,
-        "output_per_million": 0.159,
-        "cache_read_per_million": 0.013446,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
-        "input_per_million": 0.0433,
-        "output_per_million": 0.159,
-        "cache_read_per_million": 0.011691,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "google/gemma-4-26b-a4b-it:tee",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": 0.013446,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": 0.011691,
-        "cache_creation_per_million": null
-      }
-    },
-    {
-      "type": "pricing_changed",
-      "model_id": "google/gemma-4-31b-it",
-      "model_type": "text",
-      "before": {
-        "input_per_million": 0.1,
-        "output_per_million": 0.34,
-        "cache_read_per_million": 0.1,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
-        "input_per_million": 0.2,
-        "output_per_million": 0.4,
-        "cache_read_per_million": null,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "google/gemma-4-31b-it",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": 0.1,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": null,
-        "cache_creation_per_million": null
-      }
-    },
-    {
-      "type": "pricing_changed",
-      "model_id": "google/gemma-4-31b-it:tee",
-      "model_type": "text",
-      "before": {
-        "input_per_million": 0.1104,
-        "output_per_million": 0.296,
-        "cache_read_per_million": 0.065136,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
-        "input_per_million": 0.096,
-        "output_per_million": 0.296,
-        "cache_read_per_million": 0.05664,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "google/gemma-4-31b-it:tee",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": 0.065136,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": 0.05664,
-        "cache_creation_per_million": null
-      }
-    },
-    {
-      "type": "pricing_changed",
-      "model_id": "minimax/minimax-m3.1-flash",
-      "model_type": "text",
-      "before": {
-        "input_per_million": 0.075,
-        "output_per_million": 0.3,
-        "cache_read_per_million": 0.0075,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
-        "input_per_million": 0.15,
-        "output_per_million": 0.6,
-        "cache_read_per_million": 0.015,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "minimax/minimax-m3.1-flash",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": 0.0075,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": 0.015,
-        "cache_creation_per_million": null
-      }
-    },
-    {
-      "type": "pricing_changed",
-      "model_id": "together_ai/zai-org/GLM-5.3",
-      "model_type": "text",
-      "before": {
-        "input_per_million": 1.4,
+        "input_per_million": 0.1294,
         "output_per_million": 4.4,
-        "cache_read_per_million": 0.26,
+        "cache_read_per_million": 0.13,
         "cache_creation_per_million": null,
         "currency": "USD"
       },
       "after": {
-        "input_per_million": 1.26,
-        "output_per_million": 3.96,
-        "cache_read_per_million": 0.234,
+        "input_per_million": 0.1556,
+        "output_per_million": 4.4,
+        "cache_read_per_million": 0.16,
         "cache_creation_per_million": null,
         "currency": "USD"
       }
     },
     {
       "type": "cache_price_changed",
-      "model_id": "together_ai/zai-org/GLM-5.3",
+      "model_id": "deepseek/deepseek-v4-pro-0813",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.26,
+        "cache_read_per_million": 0.13,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.234,
+        "cache_read_per_million": 0.16,
         "cache_creation_per_million": null
       }
     },
     {
-      "type": "model_removed",
-      "model_id": "particle-ai/particle-1:free",
+      "type": "pricing_changed",
+      "model_id": "qwen/qwen3.5-27b:tee",
       "model_type": "text",
       "before": {
-        "provider": "particle-ai",
-        "model_id": "particle-ai/particle-1:free",
-        "display_name": "Particle AI: Particle-1 (free)",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 1048576,
-        "max_output_tokens": 943718,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "openrouter": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-10T00:41:22.783442Z"
-          }
-        },
-        "affiliate_links": {}
+        "input_per_million": 0.18,
+        "output_per_million": 1.725,
+        "cache_read_per_million": 0.018,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.18,
+        "output_per_million": 1.5,
+        "cache_read_per_million": 0.018,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      }
+    },
+    {
+      "type": "pricing_changed",
+      "model_id": "qwen/qwen3.8-27b:tee",
+      "model_type": "text",
+      "before": {
+        "input_per_million": 0.034,
+        "output_per_million": 1.44,
+        "cache_read_per_million": 0.01632,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.034,
+        "output_per_million": 1.25,
+        "cache_read_per_million": 0.01632,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      }
+    },
+    {
+      "type": "pricing_changed",
+      "model_id": "~deepseek/deepseek-pro-latest",
+      "model_type": "text",
+      "before": {
+        "input_per_million": 0.1294,
+        "output_per_million": 4.4,
+        "cache_read_per_million": 0.13,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.1556,
+        "output_per_million": 4.4,
+        "cache_read_per_million": 0.16,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      }
+    },
+    {
+      "type": "cache_price_changed",
+      "model_id": "~deepseek/deepseek-pro-latest",
+      "model_type": "text",
+      "before": {
+        "cache_read_per_million": 0.13,
+        "cache_creation_per_million": null
+      },
+      "after": {
+        "cache_read_per_million": 0.16,
+        "cache_creation_per_million": null
       }
     }
   ]

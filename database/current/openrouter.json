@@ -1,8 +1,8 @@
 {
   "source": "openrouter",
-  "fetched_at": "2026-12-15T00:42:00.746582+00:00",
+  "fetched_at": "2026-12-15T06:30:17.785324+00:00",
   "api_url": "https://openrouter.ai/api/v1/models",
-  "model_count": 469,
+  "model_count": 470,
   "data": [
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -26,9 +26,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000001",
-        "completion": "0.0000004",
-        "input_cache_read": "0.000000002"
+        "prompt": "0.00000008",
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000006"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -41,6 +41,7 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
@@ -72,6 +73,76 @@
         "/api/v1/completions",
         "/api/v1/messages",
         "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low",
+          "none"
+        ],
+        "default_effort": "high"
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
+      "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "is_open_weight": true,
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "created": 1797250980,
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image->text",
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "DeepSeek",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.00000005",
+        "completion": "0.0000002",
+        "input_cache_read": "0.000000002"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "seed",
+        "stop",
+        "temperature",
+        "top_k",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/deepseek/deepseek-v4.1-flash-20261214/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/batches"
       ],
       "reasoning": {
         "mandatory": false,
@@ -7547,9 +7618,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -14237,9 +14308,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000001",
-        "completion": "0.0000004",
-        "input_cache_read": "0.000000002"
+        "prompt": "0.00000008",
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000006"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -14252,6 +14323,7 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
@@ -19213,7 +19285,7 @@
       "default_parameters": {},
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": null,
+      "expiration_date": "2027-01-28",
       "links": {
         "details": "/api/v1/models/google/gemini-3.7-flash-20260813/endpoints"
       },
@@ -19427,7 +19499,7 @@
       "default_parameters": {},
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": null,
+      "expiration_date": "2027-01-28",
       "links": {
         "details": "/api/v1/models/google/gemini-3.7-flash-20260813/endpoints"
       },
@@ -22540,7 +22612,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": null,
+      "expiration_date": "2027-01-28",
       "links": {
         "details": "/api/v1/models/google/gemini-3.6-flash-20260721/endpoints"
       },
@@ -22755,7 +22827,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": null,
+      "expiration_date": "2027-01-28",
       "links": {
         "details": "/api/v1/models/google/gemini-3.6-flash-20260721/endpoints"
       },
@@ -23299,9 +23371,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000015",
-        "completion": "0.0000075",
-        "input_cache_read": "0.00000015"
+        "prompt": "0.000000192",
+        "completion": "0.0000159",
+        "input_cache_read": "0.000000182"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -31209,9 +31281,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000015",
-        "completion": "0.0000075",
-        "input_cache_read": "0.00000015"
+        "prompt": "0.000000192",
+        "completion": "0.0000159",
+        "input_cache_read": "0.000000182"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -31617,9 +31689,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000117",
-        "completion": "0.000000878",
-        "input_cache_read": "0.000000105"
+        "prompt": "0.00000012",
+        "completion": "0.0000009",
+        "input_cache_read": "0.000000108"
       },
       "top_provider": {
         "context_length": 262144,
@@ -32536,9 +32608,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000073022",
-        "completion": "0.0000015777",
-        "input_cache_read": "0.00000029"
+        "prompt": "0.000000613616",
+        "completion": "0.0000015075",
+        "input_cache_read": "0.00000022"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -33937,9 +34009,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000000765",
-        "completion": "0.0000002295",
-        "input_cache_read": "0.00000003825"
+        "prompt": "0.00000009",
+        "completion": "0.00000027",
+        "input_cache_read": "0.000000045"
       },
       "top_provider": {
         "context_length": 262144,
@@ -35155,7 +35227,8 @@
       },
       "pricing": {
         "prompt": "0",
-        "completion": "0"
+        "completion": "0",
+        "request": "0.08"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -35215,7 +35288,8 @@
       },
       "pricing": {
         "prompt": "0",
-        "completion": "0"
+        "completion": "0",
+        "request": "0.04"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -36369,9 +36443,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000008",
-        "completion": "0.000000117",
-        "input_cache_read": "0.000000072"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "top_provider": {
         "context_length": 262144,
@@ -37031,7 +37105,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": null,
+      "expiration_date": "2026-12-28",
       "links": {
         "details": "/api/v1/models/google/gemini-3.1-flash-lite-preview-20260303/endpoints"
       },
@@ -37266,7 +37340,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": null,
+      "expiration_date": "2026-12-28",
       "links": {
         "details": "/api/v1/models/google/gemini-3.1-flash-image-preview-20260226/endpoints"
       },
@@ -40452,7 +40526,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": null,
+      "expiration_date": "2027-01-20",
       "links": {
         "details": "/api/v1/models/openai/gpt-audio/endpoints"
       },
@@ -40520,7 +40594,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": null,
+      "expiration_date": "2027-01-20",
       "links": {
         "details": "/api/v1/models/openai/gpt-audio-mini/endpoints"
       },
@@ -43534,7 +43608,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": null,
+      "expiration_date": "2026-12-28",
       "links": {
         "details": "/api/v1/models/google/gemini-3-pro-image-preview-20251120/endpoints"
       },
@@ -46246,7 +46320,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": "2024-09-30",
-      "expiration_date": null,
+      "expiration_date": "2027-02-09",
       "links": {
         "details": "/api/v1/models/openai/gpt-5-2025-08-07/endpoints"
       },
@@ -46548,7 +46622,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": "2024-05-31",
-      "expiration_date": null,
+      "expiration_date": "2027-02-09",
       "links": {
         "details": "/api/v1/models/openai/gpt-5-nano-2025-08-07/endpoints"
       },
@@ -47183,7 +47257,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": "2025-01-31",
-      "expiration_date": null,
+      "expiration_date": "2027-01-08",
       "links": {
         "details": "/api/v1/models/anthropic/claude-4.1-opus-20250805/endpoints"
       },
@@ -47314,7 +47388,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": "2025-01-31",
-      "expiration_date": null,
+      "expiration_date": "2026-12-28",
       "links": {
         "details": "/api/v1/models/anthropic/claude-4.1-opus-20250805/endpoints"
       },
@@ -48951,7 +49025,7 @@
       "default_parameters": {},
       "supported_voices": null,
       "knowledge_cutoff": "2025-01-31",
-      "expiration_date": null,
+      "expiration_date": "2026-12-28",
       "links": {
         "details": "/api/v1/models/google/gemini-2.5-pro-preview-06-05/endpoints"
       },
@@ -49665,7 +49739,7 @@
       "default_parameters": {},
       "supported_voices": null,
       "knowledge_cutoff": "2024-06-30",
-      "expiration_date": null,
+      "expiration_date": "2027-01-14",
       "links": {
         "details": "/api/v1/models/openai/gpt-4.1-mini-2025-04-14/endpoints"
       },
@@ -49768,7 +49842,7 @@
       "default_parameters": {},
       "supported_voices": null,
       "knowledge_cutoff": "2024-06-30",
-      "expiration_date": null,
+      "expiration_date": "2027-01-14",
       "links": {
         "details": "/api/v1/models/openai/gpt-4.1-mini-2025-04-14/endpoints"
       },

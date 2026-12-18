@@ -1,8 +1,8 @@
 {
   "source": "litellm",
-  "fetched_at": "2026-12-18T06:22:30.096980+00:00",
+  "fetched_at": "2026-12-18T12:19:49.020168+00:00",
   "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-  "model_count": 7612,
+  "model_count": 7614,
   "data": {
     "azure/gpt-realtime-2.1-2026-07-07": {
       "cache_creation_input_audio_token_cost": 4e-07,
@@ -141766,6 +141766,33 @@
       "supports_reasoning": true,
       "supports_response_schema": true,
       "supports_tool_choice": true,
+      "supports_vision": true
+    },
+    "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-fast": {
+      "cache_read_input_token_cost": 9.6e-09,
+      "input_cost_per_token": 4.8e-07,
+      "litellm_provider": "together_ai",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 1048576,
+      "mode": "chat",
+      "output_cost_per_token": 1.92e-06,
+      "source": "https://api.together.ai/v1/models",
+      "supports_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_reasoning": true,
+      "supports_response_schema": true,
+      "supports_tool_choice": true,
+      "supports_vision": true
+    },
+    "fal_ai/pixelcut/expand": {
+      "litellm_provider": "fal_ai",
+      "mode": "image_generation",
+      "output_cost_per_image": 0.02,
+      "source": "https://fal.ai/models/pixelcut/expand",
+      "supported_endpoints": [
+        "/v1/images/edits",
+        "/v1/images/generations"
+      ],
       "supports_vision": true
     }
   }

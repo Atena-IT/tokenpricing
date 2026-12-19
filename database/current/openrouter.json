@@ -1,9 +1,152 @@
 {
   "source": "openrouter",
-  "fetched_at": "2026-12-19T00:30:34.969484+00:00",
+  "fetched_at": "2026-12-19T06:20:33.892315+00:00",
   "api_url": "https://openrouter.ai/api/v1/models",
-  "model_count": 478,
+  "model_count": 477,
   "data": [
+    {
+      "id": "prime-intellect/intellect-4",
+      "canonical_slug": "prime-intellect/intellect-4-20261218",
+      "hugging_face_id": "PrimeIntellect/INTELLECT-4",
+      "is_open_weight": true,
+      "name": "Prime Intellect: INTELLECT-4",
+      "created": 1797646072,
+      "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.0000001",
+        "completion": "0.0000004",
+        "input_cache_read": "0.00000001"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 131072,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "parallel_tool_calls",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "default_parameters": {
+        "temperature": 1,
+        "top_p": 0.95
+      },
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/prime-intellect/intellect-4-20261218/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low"
+        ],
+        "default_effort": "max"
+      }
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "canonical_slug": "prime-intellect/intellect-4-20261218",
+      "hugging_face_id": "PrimeIntellect/INTELLECT-4",
+      "is_open_weight": true,
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "created": 1797646072,
+      "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 131072,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "parallel_tool_calls",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "default_parameters": {
+        "temperature": 1,
+        "top_p": 0.95
+      },
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/prime-intellect/intellect-4-20261218/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low"
+        ],
+        "default_effort": "max"
+      }
+    },
     {
       "id": "~google/gemini-helium-latest",
       "canonical_slug": "~google/gemini-helium-latest",
@@ -739,7 +882,7 @@
       },
       "pricing": {
         "prompt": "0.000000034",
-        "completion": "0.0000006",
+        "completion": "0.00000075",
         "input_cache_read": "0.0000000165"
       },
       "top_provider": {
@@ -868,13 +1011,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.00000015",
-        "input_cache_read": "0"
+        "prompt": "0.000000048",
+        "completion": "0.00000019",
+        "input_cache_read": "0.000000002"
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 384000,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -889,9 +1032,13 @@
         "reasoning",
         "reasoning_effort",
         "repetition_penalty",
+        "response_format",
         "seed",
         "stop",
+        "structured_outputs",
         "temperature",
+        "tool_choice",
+        "tools",
         "top_k",
         "top_p"
       ],
@@ -1686,6 +1833,7 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -2397,9 +2545,13 @@
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
+        "response_format",
         "seed",
         "stop",
+        "structured_outputs",
         "temperature",
+        "tool_choice",
+        "tools",
         "top_k",
         "top_p"
       ],
@@ -2769,13 +2921,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000135",
-        "completion": "0.00000675",
-        "input_cache_read": "0.000000135"
+        "prompt": "0.000000207",
+        "completion": "0.0000081",
+        "input_cache_read": "0.000000155"
       },
       "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "context_length": 770000,
+        "max_completion_tokens": 693000,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -8332,13 +8484,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000135",
-        "completion": "0.00000675",
-        "input_cache_read": "0.000000135"
+        "prompt": "0.000000207",
+        "completion": "0.0000081",
+        "input_cache_read": "0.000000155"
       },
       "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "context_length": 770000,
+        "max_completion_tokens": 693000,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -8758,9 +8910,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -15587,7 +15739,7 @@
       },
       "pricing": {
         "prompt": "0.000000034",
-        "completion": "0.0000006",
+        "completion": "0.00000075",
         "input_cache_read": "0.0000000165"
       },
       "top_provider": {
@@ -34835,13 +34987,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000014",
-        "completion": "0.0000044",
-        "input_cache_read": "0.00000026"
+        "prompt": "0.00000094",
+        "completion": "0.00000295",
+        "input_cache_read": "0.00000017014"
       },
       "top_provider": {
         "context_length": 202752,
-        "max_completion_tokens": 131072,
+        "max_completion_tokens": 65535,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -37448,154 +37600,6 @@
       }
     },
     {
-      "id": "z-ai/glm-5-turbo",
-      "canonical_slug": "z-ai/glm-5-turbo-20260315",
-      "hugging_face_id": "",
-      "is_open_weight": false,
-      "name": "Z.ai: GLM 5 Turbo",
-      "created": 1773583573,
-      "description": "GLM-5 Turbo is a new model from Z.ai designed for fast inference and strong performance in agent-driven environments such as OpenClaw scenarios. It is deeply optimized for real-world agent workflows...",
-      "context_length": 202752,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.0000012",
-        "completion": "0.000004",
-        "input_cache_read": "0.00000024"
-      },
-      "top_provider": {
-        "context_length": 202752,
-        "max_completion_tokens": 131072,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": 1,
-        "top_p": 0.95,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/z-ai/glm-5-turbo-20260315/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "benchmarks": {
-        "design_arena": [
-          {
-            "arena": "agents",
-            "category": "mobileapps",
-            "elo": 1182,
-            "win_rate": 46.6,
-            "rank": 31
-          },
-          {
-            "arena": "agents",
-            "category": "pdf",
-            "elo": 1147,
-            "win_rate": 43.5,
-            "rank": 37
-          },
-          {
-            "arena": "agents",
-            "category": "spreadsheet",
-            "elo": 945,
-            "win_rate": 21.9,
-            "rank": 48
-          },
-          {
-            "arena": "models",
-            "category": "3d",
-            "elo": 1198,
-            "win_rate": 54.9,
-            "rank": 48
-          },
-          {
-            "arena": "models",
-            "category": "asciiart",
-            "elo": 1130,
-            "win_rate": 48.9,
-            "rank": 43
-          },
-          {
-            "arena": "models",
-            "category": "codecategories",
-            "elo": 1305,
-            "win_rate": 53,
-            "rank": 49
-          },
-          {
-            "arena": "models",
-            "category": "dataviz",
-            "elo": 1254,
-            "win_rate": 55,
-            "rank": 35
-          },
-          {
-            "arena": "models",
-            "category": "gamedev",
-            "elo": 1202,
-            "win_rate": 51.6,
-            "rank": 55
-          },
-          {
-            "arena": "models",
-            "category": "svg",
-            "elo": 1244,
-            "win_rate": 53.1,
-            "rank": 38
-          },
-          {
-            "arena": "models",
-            "category": "uicomponent",
-            "elo": 1240,
-            "win_rate": 54.3,
-            "rank": 44
-          },
-          {
-            "arena": "models",
-            "category": "website",
-            "elo": 1305,
-            "win_rate": 52.8,
-            "rank": 47
-          }
-        ]
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true
-      }
-    },
-    {
       "id": "nvidia/nemotron-3-super-120b-a12b",
       "canonical_slug": "nvidia/nemotron-3-super-120b-a12b-20230311",
       "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
@@ -37804,9 +37808,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.000000088",
-        "input_cache_read": "0.000000054"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "top_provider": {
         "context_length": 262144,
@@ -40911,13 +40915,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.0000032",
-        "input_cache_read": "0.0000002"
+        "prompt": "0.0000006",
+        "completion": "0.00000192",
+        "input_cache_read": "0.00000012"
       },
       "top_provider": {
-        "context_length": 202752,
-        "max_completion_tokens": 131072,
+        "context_length": 198000,
+        "max_completion_tokens": 128000,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -42242,9 +42246,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000006",
-        "completion": "0.0000022",
-        "input_cache_read": "0.00000011"
+        "prompt": "0.0000004",
+        "completion": "0.00000175",
+        "input_cache_read": "0.00000008"
       },
       "top_provider": {
         "context_length": 202752,
@@ -42281,7 +42285,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": "2026-12-31",
+      "expiration_date": null,
       "links": {
         "details": "/api/v1/models/z-ai/glm-4.7-20251222/endpoints"
       },
@@ -47576,89 +47580,6 @@
       }
     },
     {
-      "id": "z-ai/glm-4.5v",
-      "canonical_slug": "z-ai/glm-4.5v",
-      "hugging_face_id": "zai-org/GLM-4.5V",
-      "is_open_weight": true,
-      "name": "Z.ai: GLM 4.5V",
-      "created": 1754922288,
-      "description": "GLM-4.5V is a vision-language foundation model for multimodal agent applications. Built on a Mixture-of-Experts (MoE) architecture with 106B parameters and 12B activated parameters, it achieves state-of-the-art results in video understanding,...",
-      "context_length": 65536,
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.0000006",
-        "completion": "0.0000018",
-        "input_cache_read": "0.00000011"
-      },
-      "top_provider": {
-        "context_length": 65536,
-        "max_completion_tokens": 16384,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": 0.75,
-        "top_p": null,
-        "frequency_penalty": null
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": "2024-12-31",
-      "expiration_date": "2026-12-31",
-      "links": {
-        "details": "/api/v1/models/z-ai/glm-4.5v/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "benchmarks": {
-        "design_arena": [],
-        "artificial_analysis": {
-          "intelligence_index": null,
-          "coding_index": null,
-          "agentic_index": null,
-          "finance_and_accounting_index": null,
-          "strategy_and_ops_index": null,
-          "legal_index": null,
-          "healthcare_and_medical_index": null,
-          "engineering_index": null,
-          "economics_index": null,
-          "cyber_index": null,
-          "openness_index": 53,
-          "multilingual_index": null,
-          "decision_index": null,
-          "coding_agent_index": null
-        }
-      },
-      "reasoning": {
-        "mandatory": false
-      }
-    },
-    {
       "id": "openai/gpt-5",
       "canonical_slug": "openai/gpt-5-2025-08-07",
       "hugging_face_id": "",
@@ -48121,8 +48042,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000009",
-        "completion": "0.00000036"
+        "prompt": "0.000000037",
+        "completion": "0.00000017",
+        "input_cache_read": "0.0000000185"
       },
       "top_provider": {
         "context_length": 131072,
@@ -49247,138 +49169,6 @@
           "decision_index": null,
           "coding_agent_index": null
         }
-      }
-    },
-    {
-      "id": "z-ai/glm-4.5",
-      "canonical_slug": "z-ai/glm-4.5",
-      "hugging_face_id": "zai-org/GLM-4.5",
-      "is_open_weight": true,
-      "name": "Z.ai: GLM 4.5",
-      "created": 1753471347,
-      "description": "GLM-4.5 is our latest flagship foundation model, purpose-built for agent-based applications. It leverages a Mixture-of-Experts (MoE) architecture and supports a context length of up to 128k tokens. GLM-4.5 delivers significantly...",
-      "context_length": 131072,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.0000006",
-        "completion": "0.0000022",
-        "input_cache_read": "0.00000011"
-      },
-      "top_provider": {
-        "context_length": 131072,
-        "max_completion_tokens": 98304,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": 0.75,
-        "top_p": null,
-        "frequency_penalty": null
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": "2024-12-31",
-      "expiration_date": "2026-12-31",
-      "links": {
-        "details": "/api/v1/models/z-ai/glm-4.5/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "benchmarks": {
-        "design_arena": [
-          {
-            "arena": "models",
-            "category": "3d",
-            "elo": 1120,
-            "win_rate": 60.2,
-            "rank": 84
-          },
-          {
-            "arena": "models",
-            "category": "codecategories",
-            "elo": 1206,
-            "win_rate": 54.5,
-            "rank": 94
-          },
-          {
-            "arena": "models",
-            "category": "dataviz",
-            "elo": 1152,
-            "win_rate": 53.5,
-            "rank": 86
-          },
-          {
-            "arena": "models",
-            "category": "gamedev",
-            "elo": 1096,
-            "win_rate": 54.6,
-            "rank": 95
-          },
-          {
-            "arena": "models",
-            "category": "svg",
-            "elo": 1137,
-            "win_rate": 50.8,
-            "rank": 78
-          },
-          {
-            "arena": "models",
-            "category": "uicomponent",
-            "elo": 1122,
-            "win_rate": 55,
-            "rank": 96
-          },
-          {
-            "arena": "models",
-            "category": "website",
-            "elo": 1210,
-            "win_rate": 53.7,
-            "rank": 96
-          }
-        ],
-        "artificial_analysis": {
-          "intelligence_index": null,
-          "coding_index": null,
-          "agentic_index": null,
-          "finance_and_accounting_index": null,
-          "strategy_and_ops_index": null,
-          "legal_index": null,
-          "healthcare_and_medical_index": null,
-          "engineering_index": null,
-          "economics_index": null,
-          "cyber_index": null,
-          "openness_index": 56,
-          "multilingual_index": null,
-          "decision_index": null,
-          "coding_agent_index": null
-        }
-      },
-      "reasoning": {
-        "mandatory": false
       }
     },
     {
@@ -52076,12 +51866,11 @@
       },
       "pricing": {
         "prompt": "0.00000008",
-        "completion": "0.00000045",
-        "input_cache_read": "0.00000004"
+        "completion": "0.00000016"
       },
       "top_provider": {
         "context_length": 131072,
-        "max_completion_tokens": 117964,
+        "max_completion_tokens": 16384,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -52776,12 +52565,12 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000032",
-        "completion": "0.00000089"
+        "prompt": "0.0000002574",
+        "completion": "0.0000010287"
       },
       "top_provider": {
-        "context_length": 163840,
-        "max_completion_tokens": 16384,
+        "context_length": 128000,
+        "max_completion_tokens": 16000,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -55078,6 +54867,7 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",

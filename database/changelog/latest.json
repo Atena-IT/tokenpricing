@@ -1,73 +1,75 @@
 {
-  "generated_at": "2026-12-20T00:32:38.031925+00:00",
+  "generated_at": "2026-12-20T06:21:24.841155+00:00",
   "summary": {
-    "model_additions": 1,
+    "model_additions": 2,
     "model_removals": 0,
-    "pricing_changes": 5,
-    "cache_price_changes": 5
+    "pricing_changes": 3,
+    "cache_price_changes": 3
   },
   "changes": [
     {
-      "type": "pricing_changed",
-      "model_id": "deepseek/deepseek-v4.1-flash-1017",
+      "type": "model_added",
+      "model_id": "bivia/bivia",
       "model_type": "text",
-      "before": {
-        "input_per_million": 0.1,
-        "output_per_million": 0.4,
-        "cache_read_per_million": 0.002,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
       "after": {
-        "input_per_million": 0.098,
-        "output_per_million": 0.294,
-        "cache_read_per_million": 0.00294,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "deepseek/deepseek-v4.1-flash-1017",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": 0.002,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": 0.00294,
-        "cache_creation_per_million": null
+        "provider": "bivia",
+        "model_id": "bivia/bivia",
+        "display_name": "bivia",
+        "pricing": {
+          "input_per_million": 0.042,
+          "output_per_million": 0.0,
+          "cache_read_per_million": null,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 0,
+        "max_output_tokens": 0,
+        "model_type": "text",
+        "supports_vision": true,
+        "supports_function_calling": false,
+        "supports_streaming": true,
+        "category": "standard",
+        "sources": {
+          "litellm": {
+            "price_input": 0.042,
+            "price_output": 0.0,
+            "price_cache_read": null,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-20T06:21:24.570235Z"
+          }
+        },
+        "affiliate_links": {}
       }
     },
     {
       "type": "model_added",
-      "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast",
+      "model_id": "bivia/dec-1",
       "model_type": "text",
       "after": {
-        "provider": "fireworks_ai",
-        "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast",
-        "display_name": "fireworks_ai",
+        "provider": "bivia",
+        "model_id": "bivia/dec-1",
+        "display_name": "bivia",
         "pricing": {
-          "input_per_million": 0.15,
-          "output_per_million": 0.5,
-          "cache_read_per_million": 0.03,
+          "input_per_million": 0.042,
+          "output_per_million": 0.0,
+          "cache_read_per_million": null,
           "cache_creation_per_million": null,
           "currency": "USD"
         },
-        "context_window": 1048576,
-        "max_output_tokens": 1048576,
+        "context_window": 0,
+        "max_output_tokens": 0,
         "model_type": "text",
         "supports_vision": true,
-        "supports_function_calling": true,
+        "supports_function_calling": false,
         "supports_streaming": true,
-        "category": "budget",
+        "category": "standard",
         "sources": {
           "litellm": {
-            "price_input": 0.15,
-            "price_output": 0.5,
-            "price_cache_read": 0.03,
+            "price_input": 0.042,
+            "price_output": 0.0,
+            "price_cache_read": null,
             "price_cache_creation": null,
-            "last_updated": "2026-12-20T00:32:37.671440Z"
+            "last_updated": "2026-12-20T06:21:24.570235Z"
           }
         },
         "affiliate_links": {}
@@ -75,97 +77,33 @@
     },
     {
       "type": "pricing_changed",
-      "model_id": "google/gemma-3-27b-it",
+      "model_id": "minimax/minimax-m3.1-flash",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.08,
-        "output_per_million": 0.16,
-        "cache_read_per_million": null,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
-        "input_per_million": 0.08,
-        "output_per_million": 0.45,
-        "cache_read_per_million": 0.04,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "google/gemma-3-27b-it",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": null,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": 0.04,
-        "cache_creation_per_million": null
-      }
-    },
-    {
-      "type": "pricing_changed",
-      "model_id": "moonshotai/kimi-k2.5",
-      "model_type": "text",
-      "before": {
-        "input_per_million": 0.5,
-        "output_per_million": 2.5,
-        "cache_read_per_million": 0.15,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
-        "input_per_million": 0.6,
-        "output_per_million": 3.0,
-        "cache_read_per_million": null,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "moonshotai/kimi-k2.5",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": 0.15,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": null,
-        "cache_creation_per_million": null
-      }
-    },
-    {
-      "type": "pricing_changed",
-      "model_id": "qwen/qwen3.5-35b-a3b",
-      "model_type": "text",
-      "before": {
-        "input_per_million": 0.065,
-        "output_per_million": 0.75,
-        "cache_read_per_million": 0.0325,
+        "input_per_million": 0.075,
+        "output_per_million": 0.3,
+        "cache_read_per_million": 0.0075,
         "cache_creation_per_million": null,
         "currency": "USD"
       },
       "after": {
         "input_per_million": 0.15,
-        "output_per_million": 1.0,
-        "cache_read_per_million": 0.05,
+        "output_per_million": 0.6,
+        "cache_read_per_million": 0.015,
         "cache_creation_per_million": null,
         "currency": "USD"
       }
     },
     {
       "type": "cache_price_changed",
-      "model_id": "qwen/qwen3.5-35b-a3b",
+      "model_id": "minimax/minimax-m3.1-flash",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.0325,
+        "cache_read_per_million": 0.0075,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.05,
+        "cache_read_per_million": 0.015,
         "cache_creation_per_million": null
       }
     },
@@ -174,16 +112,16 @@
       "model_id": "qwen/qwen3.5-9b",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.085,
-        "output_per_million": 0.125,
-        "cache_read_per_million": 0.0765,
+        "input_per_million": 0.06,
+        "output_per_million": 0.088,
+        "cache_read_per_million": 0.054,
         "cache_creation_per_million": null,
         "currency": "USD"
       },
       "after": {
-        "input_per_million": 0.06,
-        "output_per_million": 0.088,
-        "cache_read_per_million": 0.054,
+        "input_per_million": 0.085,
+        "output_per_million": 0.125,
+        "cache_read_per_million": 0.0765,
         "cache_creation_per_million": null,
         "currency": "USD"
       }
@@ -193,11 +131,43 @@
       "model_id": "qwen/qwen3.5-9b",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.0765,
+        "cache_read_per_million": 0.054,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.054,
+        "cache_read_per_million": 0.0765,
+        "cache_creation_per_million": null
+      }
+    },
+    {
+      "type": "pricing_changed",
+      "model_id": "qwen/qwen3.6-35b-a3b",
+      "model_type": "text",
+      "before": {
+        "input_per_million": 0.12,
+        "output_per_million": 0.9,
+        "cache_read_per_million": 0.108,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.117,
+        "output_per_million": 0.878,
+        "cache_read_per_million": 0.105,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      }
+    },
+    {
+      "type": "cache_price_changed",
+      "model_id": "qwen/qwen3.6-35b-a3b",
+      "model_type": "text",
+      "before": {
+        "cache_read_per_million": 0.108,
+        "cache_creation_per_million": null
+      },
+      "after": {
+        "cache_read_per_million": 0.105,
         "cache_creation_per_million": null
       }
     }

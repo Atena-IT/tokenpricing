@@ -1,8 +1,8 @@
 {
   "source": "openrouter",
-  "fetched_at": "2026-12-21T00:38:45.254975+00:00",
+  "fetched_at": "2026-12-21T06:30:15.846098+00:00",
   "api_url": "https://openrouter.ai/api/v1/models",
-  "model_count": 479,
+  "model_count": 480,
   "data": [
     {
       "id": "prime-intellect/intellect-4",
@@ -1123,7 +1123,7 @@
       },
       "pricing": {
         "prompt": "0.000000045",
-        "completion": "0.000000151",
+        "completion": "0.000000191",
         "input_cache_read": "0.000000002"
       },
       "top_provider": {
@@ -3151,8 +3151,8 @@
         "input_cache_read": "0.000000155"
       },
       "top_provider": {
-        "context_length": 770000,
-        "max_completion_tokens": 693000,
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -6667,6 +6667,152 @@
       }
     },
     {
+      "id": "thinkingmachines/inkling-2-small:tee",
+      "canonical_slug": "thinkingmachines/inkling-2-small-20261107",
+      "hugging_face_id": "thinkingmachines/Inkling-2-Small",
+      "is_open_weight": true,
+      "name": "Thinking Machines: Inkling 2 Small (TEE)",
+      "created": 1794261847,
+      "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",
+      "context_length": 524288,
+      "architecture": {
+        "modality": "text+image->text",
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.0000003",
+        "completion": "0.000001",
+        "input_cache_read": "0.00000003"
+      },
+      "top_provider": {
+        "context_length": 524288,
+        "max_completion_tokens": 471859,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "top_logprobs"
+      ],
+      "default_parameters": {
+        "temperature": null,
+        "top_p": null,
+        "top_k": null,
+        "frequency_penalty": null,
+        "presence_penalty": null,
+        "repetition_penalty": null
+      },
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/thinkingmachines/inkling-2-small-20261107/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "benchmarks": {
+        "design_arena": [
+          {
+            "arena": "agents",
+            "category": "python-pptxslides",
+            "elo": 1220,
+            "win_rate": 48,
+            "rank": 8
+          },
+          {
+            "arena": "agents",
+            "category": "spreadsheet",
+            "elo": 1291,
+            "win_rate": 69.3,
+            "rank": 6
+          },
+          {
+            "arena": "agents",
+            "category": "webapps",
+            "elo": 1273,
+            "win_rate": 55.4,
+            "rank": 9
+          },
+          {
+            "arena": "models",
+            "category": "3d",
+            "elo": 1416,
+            "win_rate": 68.8,
+            "rank": 6
+          },
+          {
+            "arena": "models",
+            "category": "codecategories",
+            "elo": 1433,
+            "win_rate": 61.5,
+            "rank": 5
+          },
+          {
+            "arena": "models",
+            "category": "gamedev",
+            "elo": 1390,
+            "win_rate": 64.5,
+            "rank": 6
+          },
+          {
+            "arena": "models",
+            "category": "website",
+            "elo": 1388,
+            "win_rate": 57.4,
+            "rank": 7
+          }
+        ],
+        "artificial_analysis": {
+          "intelligence_index": 28,
+          "coding_index": null,
+          "agentic_index": null,
+          "finance_and_accounting_index": 45,
+          "strategy_and_ops_index": 42,
+          "legal_index": 42,
+          "healthcare_and_medical_index": 38,
+          "engineering_index": 36,
+          "economics_index": 45,
+          "cyber_index": null,
+          "openness_index": 39,
+          "multilingual_index": null,
+          "decision_index": null,
+          "coding_agent_index": null
+        }
+      },
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "medium",
+          "low",
+          "minimal"
+        ],
+        "default_effort": "high"
+      }
+    },
+    {
       "id": "anthropic/claude-fable-5.2",
       "canonical_slug": "anthropic/claude-fable-5.2-20261109",
       "hugging_face_id": null,
@@ -8735,8 +8881,8 @@
         "input_cache_read": "0.000000155"
       },
       "top_provider": {
-        "context_length": 770000,
-        "max_completion_tokens": 693000,
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -9156,9 +9302,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -15817,9 +15963,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000066",
-        "completion": "0.00000198",
-        "input_cache_read": "0.000000022",
+        "prompt": "0.00000132",
+        "completion": "0.00000396",
+        "input_cache_read": "0.000000044",
         "overrides": [
           {
             "utc_days": [
@@ -16784,9 +16930,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.00000048",
-        "input_cache_read": "0.000000018"
+        "prompt": "0.00000013",
+        "completion": "0.00000059",
+        "input_cache_read": "0.000000002"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -20580,14 +20726,14 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.00000156",
-        "input_cache_read": "0.0000000204"
+        "prompt": "0.00000004",
+        "completion": "0.00000125",
+        "input_cache_read": "0.00000001632"
       },
       "top_provider": {
         "context_length": 262144,
         "max_completion_tokens": 65536,
-        "is_moderated": false
+        "is_moderated": true
       },
       "per_request_limits": null,
       "supported_parameters": [
@@ -21268,9 +21414,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000066",
-        "completion": "0.00000198",
-        "input_cache_read": "0.000000022",
+        "prompt": "0.00000132",
+        "completion": "0.00000396",
+        "input_cache_read": "0.000000044",
         "overrides": [
           {
             "utc_days": [
@@ -34340,7 +34486,7 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000881228",
+        "prompt": "0.000000888188",
         "completion": "0.0000015082",
         "input_cache_read": "0.0000002"
       },
@@ -35748,9 +35894,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000005625",
-        "completion": "0.00000016875",
-        "input_cache_read": "0.000000028125"
+        "prompt": "0.000000075",
+        "completion": "0.000000225",
+        "input_cache_read": "0.0000000375"
       },
       "top_provider": {
         "context_length": 262144,

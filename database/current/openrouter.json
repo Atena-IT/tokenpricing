@@ -1,8 +1,8 @@
 {
   "source": "openrouter",
-  "fetched_at": "2026-12-23T12:21:03.405389+00:00",
+  "fetched_at": "2026-12-23T18:18:15.187106+00:00",
   "api_url": "https://openrouter.ai/api/v1/models",
-  "model_count": 488,
+  "model_count": 489,
   "data": [
     {
       "id": "openai/gpt-6.2-cyber",
@@ -1580,8 +1580,8 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000032",
-        "completion": "0.0000176"
+        "prompt": "0.000004",
+        "completion": "0.000022"
       },
       "top_provider": {
         "context_length": 32000,
@@ -1596,6 +1596,55 @@
       "expiration_date": null,
       "links": {
         "details": "/api/v1/models/juice/juice-1-20261215/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ]
+    },
+    {
+      "id": "scaledown/toolcall-fast",
+      "canonical_slug": "scaledown/toolcall-fast-20261215",
+      "hugging_face_id": null,
+      "is_open_weight": false,
+      "name": "ScaleDown: Toolcall Fast",
+      "created": 1797356898,
+      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+      "context_length": 100000,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.00000004",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 100000,
+        "max_completion_tokens": 90000,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "max_tokens",
+        "tool_choice",
+        "tools"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/scaledown/toolcall-fast-20261215/endpoints"
       },
       "endpoints": [
         "/api/v1/chat/completions",
@@ -1626,13 +1675,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000019",
-        "completion": "0.00000013",
-        "input_cache_read": "0.0000000006"
+        "prompt": "0.00000002",
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000018"
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 4096,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -1784,8 +1833,8 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000026",
-        "completion": "0.000000098",
+        "prompt": "0.000000024",
+        "completion": "0.000000088",
         "input_cache_read": "0.000000001"
       },
       "top_provider": {
@@ -3561,8 +3610,8 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000448",
-        "completion": "0.000001357",
+        "prompt": "0.000000485",
+        "completion": "0.000001466",
         "input_cache_read": "0.000000015"
       },
       "top_provider": {
@@ -10526,9 +10575,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -17394,13 +17443,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000019",
-        "completion": "0.00000013",
-        "input_cache_read": "0.0000000006"
+        "prompt": "0.00000002",
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000018"
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 4096,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -20080,7 +20129,6 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
-        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
@@ -20340,7 +20388,6 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
-        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
@@ -21121,7 +21168,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": "2027-01-07",
+      "expiration_date": null,
       "links": {
         "details": "/api/v1/models/~z-ai/glm-latest/endpoints"
       },
@@ -21705,7 +21752,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": "2027-01-07",
+      "expiration_date": null,
       "links": {
         "details": "/api/v1/models/z-ai/glm-5.3-20260816/endpoints"
       },
@@ -35952,8 +35999,8 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000888188",
-        "completion": "0.0000015082",
+        "prompt": "0.00000078599",
+        "completion": "0.0000015652",
         "input_cache_read": "0.0000002"
       },
       "top_provider": {
@@ -35966,7 +36013,6 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
-        "logprobs",
         "max_completion_tokens",
         "max_tokens",
         "min_p",
@@ -35983,7 +36029,6 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ],
       "default_parameters": {
@@ -36846,13 +36891,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000966",
-        "completion": "0.000003036",
-        "input_cache_read": "0.0000001794"
+        "prompt": "0.00000125",
+        "completion": "0.000004",
+        "input_cache_read": "0.0000002"
       },
       "top_provider": {
-        "context_length": 200000,
-        "max_completion_tokens": 128000,
+        "context_length": 202752,
+        "max_completion_tokens": 65535,
         "is_moderated": false
       },
       "per_request_limits": null,

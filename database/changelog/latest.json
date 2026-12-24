@@ -1,61 +1,29 @@
 {
-  "generated_at": "2026-12-24T12:20:55.471651+00:00",
+  "generated_at": "2026-12-24T18:17:23.395893+00:00",
   "summary": {
-    "model_additions": 0,
-    "model_removals": 0,
+    "model_additions": 5,
+    "model_removals": 3,
     "pricing_changes": 5,
     "cache_price_changes": 3
   },
   "changes": [
     {
       "type": "pricing_changed",
-      "model_id": "amazon/ergo-1.0:batch",
+      "model_id": "deepseek/deepseek-v4-pro",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.5,
-        "output_per_million": 1.33,
-        "cache_read_per_million": 0.015,
-        "cache_creation_per_million": null,
+        "input_per_million": 0.89,
+        "output_per_million": 1.5016,
+        "cache_read_per_million": 0.2,
+        "cache_creation_per_million": 0.0,
         "currency": "USD"
       },
       "after": {
-        "input_per_million": 0.485,
-        "output_per_million": 1.466,
-        "cache_read_per_million": 0.015,
-        "cache_creation_per_million": null,
+        "input_per_million": 0.87894,
+        "output_per_million": 1.5146,
+        "cache_read_per_million": 0.2,
+        "cache_creation_per_million": 0.0,
         "currency": "USD"
-      }
-    },
-    {
-      "type": "pricing_changed",
-      "model_id": "deepseek/deepseek-v4-pro-0813",
-      "model_type": "text",
-      "before": {
-        "input_per_million": 1.32,
-        "output_per_million": 3.96,
-        "cache_read_per_million": 0.044,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
-        "input_per_million": 0.66,
-        "output_per_million": 1.98,
-        "cache_read_per_million": 0.022,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "deepseek/deepseek-v4-pro-0813",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": 0.044,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": 0.022,
-        "cache_creation_per_million": null
       }
     },
     {
@@ -63,82 +31,386 @@
       "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.035,
-        "output_per_million": 0.133,
-        "cache_read_per_million": 0.001,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
         "input_per_million": 0.032,
         "output_per_million": 0.123,
         "cache_read_per_million": 0.001,
         "cache_creation_per_million": null,
         "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.025,
+        "output_per_million": 0.15,
+        "cache_read_per_million": 0.001,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      }
+    },
+    {
+      "type": "model_added",
+      "model_id": "exa_ai/search-deep",
+      "model_type": "text",
+      "after": {
+        "provider": "exa_ai",
+        "model_id": "exa_ai/search-deep",
+        "display_name": "exa_ai",
+        "pricing": {
+          "input_per_million": 0.0,
+          "output_per_million": 0.0,
+          "cache_read_per_million": null,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 0,
+        "max_output_tokens": 0,
+        "model_type": "text",
+        "supports_vision": false,
+        "supports_function_calling": false,
+        "supports_streaming": true,
+        "category": "standard",
+        "sources": {
+          "litellm": {
+            "price_input": 0.0,
+            "price_output": 0.0,
+            "price_cache_read": null,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-24T18:17:23.157007Z"
+          }
+        },
+        "affiliate_links": {}
+      }
+    },
+    {
+      "type": "model_added",
+      "model_id": "exa_ai/search-deep-lite",
+      "model_type": "text",
+      "after": {
+        "provider": "exa_ai",
+        "model_id": "exa_ai/search-deep-lite",
+        "display_name": "exa_ai",
+        "pricing": {
+          "input_per_million": 0.0,
+          "output_per_million": 0.0,
+          "cache_read_per_million": null,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 0,
+        "max_output_tokens": 0,
+        "model_type": "text",
+        "supports_vision": false,
+        "supports_function_calling": false,
+        "supports_streaming": true,
+        "category": "budget",
+        "sources": {
+          "litellm": {
+            "price_input": 0.0,
+            "price_output": 0.0,
+            "price_cache_read": null,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-24T18:17:23.157007Z"
+          }
+        },
+        "affiliate_links": {}
+      }
+    },
+    {
+      "type": "model_added",
+      "model_id": "exa_ai/search-deep-reasoning",
+      "model_type": "text",
+      "after": {
+        "provider": "exa_ai",
+        "model_id": "exa_ai/search-deep-reasoning",
+        "display_name": "exa_ai",
+        "pricing": {
+          "input_per_million": 0.0,
+          "output_per_million": 0.0,
+          "cache_read_per_million": null,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 0,
+        "max_output_tokens": 0,
+        "model_type": "text",
+        "supports_vision": false,
+        "supports_function_calling": false,
+        "supports_streaming": true,
+        "category": "standard",
+        "sources": {
+          "litellm": {
+            "price_input": 0.0,
+            "price_output": 0.0,
+            "price_cache_read": null,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-24T18:17:23.157007Z"
+          }
+        },
+        "affiliate_links": {}
+      }
+    },
+    {
+      "type": "model_added",
+      "model_id": "exa_ai/search-instant",
+      "model_type": "text",
+      "after": {
+        "provider": "exa_ai",
+        "model_id": "exa_ai/search-instant",
+        "display_name": "exa_ai",
+        "pricing": {
+          "input_per_million": 0.0,
+          "output_per_million": 0.0,
+          "cache_read_per_million": null,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 0,
+        "max_output_tokens": 0,
+        "model_type": "text",
+        "supports_vision": false,
+        "supports_function_calling": false,
+        "supports_streaming": true,
+        "category": "standard",
+        "sources": {
+          "litellm": {
+            "price_input": 0.0,
+            "price_output": 0.0,
+            "price_cache_read": null,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-24T18:17:23.157007Z"
+          }
+        },
+        "affiliate_links": {}
+      }
+    },
+    {
+      "type": "model_added",
+      "model_id": "exa_ai/search-lite",
+      "model_type": "text",
+      "after": {
+        "provider": "exa_ai",
+        "model_id": "exa_ai/search-lite",
+        "display_name": "exa_ai",
+        "pricing": {
+          "input_per_million": 0.0,
+          "output_per_million": 0.0,
+          "cache_read_per_million": null,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 0,
+        "max_output_tokens": 0,
+        "model_type": "text",
+        "supports_vision": false,
+        "supports_function_calling": false,
+        "supports_streaming": true,
+        "category": "budget",
+        "sources": {
+          "litellm": {
+            "price_input": 0.0,
+            "price_output": 0.0,
+            "price_cache_read": null,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-24T18:17:23.157007Z"
+          }
+        },
+        "affiliate_links": {}
       }
     },
     {
       "type": "pricing_changed",
-      "model_id": "meta-llama/llama-3.1-8b-instruct",
+      "model_id": "minimax/minimax-m3.1-flash",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.05,
-        "output_per_million": 0.08,
-        "cache_read_per_million": 0.025,
+        "input_per_million": 0.15,
+        "output_per_million": 0.6,
+        "cache_read_per_million": 0.015,
         "cache_creation_per_million": null,
         "currency": "USD"
       },
       "after": {
-        "input_per_million": 0.02,
-        "output_per_million": 0.04,
-        "cache_read_per_million": null,
+        "input_per_million": 0.075,
+        "output_per_million": 0.3,
+        "cache_read_per_million": 0.0075,
         "cache_creation_per_million": null,
         "currency": "USD"
       }
     },
     {
       "type": "cache_price_changed",
-      "model_id": "meta-llama/llama-3.1-8b-instruct",
+      "model_id": "minimax/minimax-m3.1-flash",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.025,
+        "cache_read_per_million": 0.015,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": null,
+        "cache_read_per_million": 0.0075,
         "cache_creation_per_million": null
       }
     },
     {
       "type": "pricing_changed",
-      "model_id": "~deepseek/deepseek-pro-latest",
+      "model_id": "moonshotai/kimi-k3:tee",
       "model_type": "text",
       "before": {
-        "input_per_million": 1.32,
-        "output_per_million": 3.96,
-        "cache_read_per_million": 0.044,
+        "input_per_million": 1.85,
+        "output_per_million": 9.5,
+        "cache_read_per_million": 0.140045,
         "cache_creation_per_million": null,
         "currency": "USD"
       },
       "after": {
-        "input_per_million": 0.66,
-        "output_per_million": 1.98,
-        "cache_read_per_million": 0.022,
+        "input_per_million": 2.3,
+        "output_per_million": 12.0,
+        "cache_read_per_million": 0.17411,
         "cache_creation_per_million": null,
         "currency": "USD"
       }
     },
     {
       "type": "cache_price_changed",
-      "model_id": "~deepseek/deepseek-pro-latest",
+      "model_id": "moonshotai/kimi-k3:tee",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.044,
+        "cache_read_per_million": 0.140045,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.022,
+        "cache_read_per_million": 0.17411,
         "cache_creation_per_million": null
+      }
+    },
+    {
+      "type": "pricing_changed",
+      "model_id": "~moonshotai/kimi-latest:tee",
+      "model_type": "text",
+      "before": {
+        "input_per_million": 1.85,
+        "output_per_million": 9.5,
+        "cache_read_per_million": 0.140045,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 2.3,
+        "output_per_million": 12.0,
+        "cache_read_per_million": 0.17411,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      }
+    },
+    {
+      "type": "cache_price_changed",
+      "model_id": "~moonshotai/kimi-latest:tee",
+      "model_type": "text",
+      "before": {
+        "cache_read_per_million": 0.140045,
+        "cache_creation_per_million": null
+      },
+      "after": {
+        "cache_read_per_million": 0.17411,
+        "cache_creation_per_million": null
+      }
+    },
+    {
+      "type": "model_removed",
+      "model_id": "fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1017-us",
+      "model_type": "text",
+      "before": {
+        "provider": "fireworks_ai",
+        "model_id": "fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1017-us",
+        "display_name": "fireworks_ai",
+        "pricing": {
+          "input_per_million": 0.45,
+          "output_per_million": 1.8,
+          "cache_read_per_million": 0.009,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 1048576,
+        "max_output_tokens": 393216,
+        "model_type": "text",
+        "supports_vision": true,
+        "supports_function_calling": true,
+        "supports_streaming": true,
+        "category": "budget",
+        "sources": {
+          "litellm": {
+            "price_input": 0.45,
+            "price_output": 1.8,
+            "price_cache_read": 0.009,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-24T12:20:55.144896Z"
+          }
+        },
+        "affiliate_links": {}
+      }
+    },
+    {
+      "type": "model_removed",
+      "model_id": "scaledown/toolcall-fast",
+      "model_type": "text",
+      "before": {
+        "provider": "scaledown",
+        "model_id": "scaledown/toolcall-fast",
+        "display_name": "ScaleDown: Toolcall Fast",
+        "pricing": {
+          "input_per_million": 0.04,
+          "output_per_million": 0.0,
+          "cache_read_per_million": null,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 100000,
+        "max_output_tokens": 90000,
+        "model_type": "text",
+        "supports_vision": false,
+        "supports_function_calling": true,
+        "supports_streaming": true,
+        "category": "standard",
+        "sources": {
+          "openrouter": {
+            "price_input": 0.04,
+            "price_output": 0.0,
+            "price_cache_read": null,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-24T12:20:55.076988Z"
+          }
+        },
+        "affiliate_links": {}
+      }
+    },
+    {
+      "type": "model_removed",
+      "model_id": "thinkingmachines/inkling-small",
+      "model_type": "text",
+      "before": {
+        "provider": "thinkingmachines",
+        "model_id": "thinkingmachines/inkling-small",
+        "display_name": "Thinking Machines: Inkling Small",
+        "pricing": {
+          "input_per_million": 0.45,
+          "output_per_million": 1.2,
+          "cache_read_per_million": 0.1,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 524288,
+        "max_output_tokens": 262144,
+        "model_type": "text",
+        "supports_vision": true,
+        "supports_function_calling": true,
+        "supports_streaming": true,
+        "category": "budget",
+        "sources": {
+          "openrouter": {
+            "price_input": 0.45,
+            "price_output": 1.2,
+            "price_cache_read": 0.1,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-24T12:20:55.076988Z"
+          }
+        },
+        "affiliate_links": {}
       }
     }
   ]

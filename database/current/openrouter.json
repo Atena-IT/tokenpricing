@@ -1,8 +1,8 @@
 {
   "source": "openrouter",
-  "fetched_at": "2026-12-24T12:20:55.076988+00:00",
+  "fetched_at": "2026-12-24T18:17:23.101491+00:00",
   "api_url": "https://openrouter.ai/api/v1/models",
-  "model_count": 490,
+  "model_count": 488,
   "data": [
     {
       "id": "tencent/hy4.1-flash",
@@ -1789,55 +1789,6 @@
       ]
     },
     {
-      "id": "scaledown/toolcall-fast",
-      "canonical_slug": "scaledown/toolcall-fast-20261215",
-      "hugging_face_id": null,
-      "is_open_weight": false,
-      "name": "ScaleDown: Toolcall Fast",
-      "created": 1797356898,
-      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
-      "context_length": 100000,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.00000004",
-        "completion": "0"
-      },
-      "top_provider": {
-        "context_length": 100000,
-        "max_completion_tokens": 90000,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "max_tokens",
-        "tool_choice",
-        "tools"
-      ],
-      "default_parameters": {},
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/scaledown/toolcall-fast-20261215/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ]
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -2017,8 +1968,8 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000032",
-        "completion": "0.000000123",
+        "prompt": "0.000000025",
+        "completion": "0.00000015",
         "input_cache_read": "0.000000001"
       },
       "top_provider": {
@@ -3290,8 +3241,8 @@
         "input_cache_read": "0.00000005"
       },
       "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "context_length": 1000000,
+        "max_completion_tokens": 524288,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -10766,9 +10717,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -16709,7 +16660,6 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
-        "logprobs",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -16723,7 +16673,6 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ],
       "default_parameters": {
@@ -25125,110 +25074,6 @@
       }
     },
     {
-      "id": "thinkingmachines/inkling-small",
-      "canonical_slug": "thinkingmachines/inkling-small-20260730",
-      "hugging_face_id": "thinkingmachines/Inkling-Small",
-      "is_open_weight": true,
-      "name": "Thinking Machines: Inkling Small",
-      "created": 1785443117,
-      "description": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of...",
-      "context_length": 524288,
-      "architecture": {
-        "modality": "text+image+audio->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.00000045",
-        "completion": "0.0000012",
-        "input_cache_read": "0.0000001"
-      },
-      "top_provider": {
-        "context_length": 524288,
-        "max_completion_tokens": 262144,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "seed",
-        "stop",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": null,
-        "top_p": null,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": "2026-12-24",
-      "links": {
-        "details": "/api/v1/models/thinkingmachines/inkling-small-20260730/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "benchmarks": {
-        "design_arena": [],
-        "artificial_analysis": {
-          "intelligence_index": null,
-          "coding_index": null,
-          "agentic_index": null,
-          "finance_and_accounting_index": null,
-          "strategy_and_ops_index": null,
-          "legal_index": null,
-          "healthcare_and_medical_index": null,
-          "engineering_index": null,
-          "economics_index": null,
-          "cyber_index": null,
-          "openness_index": 33,
-          "multilingual_index": null,
-          "decision_index": null,
-          "coding_agent_index": null
-        }
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true,
-        "supported_efforts": [
-          "max",
-          "high",
-          "medium",
-          "low",
-          "minimal",
-          "none"
-        ],
-        "default_effort": "high"
-      }
-    },
-    {
       "id": "thinkingmachines/inkling-small:batch",
       "canonical_slug": "thinkingmachines/inkling-small-20260730",
       "hugging_face_id": "thinkingmachines/Inkling-Small",
@@ -27150,9 +26995,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000185",
-        "completion": "0.0000095",
-        "input_cache_read": "0.000000140045"
+        "prompt": "0.0000023",
+        "completion": "0.000012",
+        "input_cache_read": "0.00000017411"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -34881,9 +34726,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000185",
-        "completion": "0.0000095",
-        "input_cache_read": "0.000000140045"
+        "prompt": "0.0000023",
+        "completion": "0.000012",
+        "input_cache_read": "0.00000017411"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -36208,8 +36053,8 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000089",
-        "completion": "0.0000015016",
+        "prompt": "0.00000087894",
+        "completion": "0.0000015146",
         "input_cache_read": "0.0000002"
       },
       "top_provider": {

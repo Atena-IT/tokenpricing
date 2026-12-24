@@ -1,9 +1,85 @@
 {
   "source": "openrouter",
-  "fetched_at": "2026-12-24T00:32:50.481060+00:00",
+  "fetched_at": "2026-12-24T06:23:30.262761+00:00",
   "api_url": "https://openrouter.ai/api/v1/models",
-  "model_count": 489,
+  "model_count": 490,
   "data": [
+    {
+      "id": "tencent/hy4.1-flash",
+      "canonical_slug": "tencent/hy4.1-flash-20261224",
+      "hugging_face_id": "tencent/Hy4.1-flash",
+      "is_open_weight": true,
+      "name": "Tencent: Hy4.1 flash",
+      "created": 1798084902,
+      "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image->text",
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.000000035",
+        "completion": "0.0000001405",
+        "input_cache_read": "0.0000000015"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 65536,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/tencent/hy4.1-flash-20261224/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "supported_efforts": [
+          "high",
+          "none"
+        ],
+        "default_effort": "high"
+      }
+    },
     {
       "id": "openai/gpt-6.2-cyber",
       "canonical_slug": "openai/gpt-6.2-cyber-20261221",
@@ -1712,13 +1788,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000012",
-        "completion": "0.00000012",
-        "input_cache_read": "0.00000001"
+        "prompt": "0.00000002",
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000018"
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 262144,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -3650,8 +3726,8 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000485",
-        "completion": "0.000001466",
+        "prompt": "0.0000005",
+        "completion": "0.00000133",
         "input_cache_read": "0.000000015"
       },
       "top_provider": {
@@ -6229,13 +6305,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000007",
-        "completion": "0.000000281",
-        "input_cache_read": "0.000000003"
+        "prompt": "0.000000035",
+        "completion": "0.0000001405",
+        "input_cache_read": "0.0000000015"
       },
       "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 65536,
+        "context_length": 524288,
+        "max_completion_tokens": 471859,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -6244,7 +6320,6 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
-        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -10613,9 +10688,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -17324,9 +17399,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000066",
-        "completion": "0.00000198",
-        "input_cache_read": "0.000000022",
+        "prompt": "0.00000132",
+        "completion": "0.00000396",
+        "input_cache_read": "0.000000044",
         "overrides": [
           {
             "utc_days": [
@@ -17491,13 +17566,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000012",
-        "completion": "0.00000012",
-        "input_cache_read": "0.00000001"
+        "prompt": "0.00000002",
+        "completion": "0.0000001",
+        "input_cache_read": "0.000000018"
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 262144,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -23034,9 +23109,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000066",
-        "completion": "0.00000198",
-        "input_cache_read": "0.000000022",
+        "prompt": "0.00000132",
+        "completion": "0.00000396",
+        "input_cache_read": "0.000000044",
         "overrides": [
           {
             "utc_days": [
@@ -30695,9 +30770,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000025",
-        "completion": "0.000002",
-        "input_cache_read": "0.0000001"
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.00000006"
       },
       "top_provider": {
         "context_length": 262144,
@@ -37461,9 +37536,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000006375",
-        "completion": "0.00000019125",
-        "input_cache_read": "0.000000031875"
+        "prompt": "0.000000075",
+        "completion": "0.000000225",
+        "input_cache_read": "0.0000000375"
       },
       "top_provider": {
         "context_length": 262144,

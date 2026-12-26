@@ -1,8 +1,8 @@
 {
   "source": "litellm",
-  "fetched_at": "2026-12-26T12:18:32.664403+00:00",
+  "fetched_at": "2026-12-26T18:16:01.800590+00:00",
   "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-  "model_count": 7918,
+  "model_count": 7919,
   "data": {
     "azure/gpt-realtime-2.1-2026-07-07": {
       "cache_creation_input_audio_token_cost": 4e-07,
@@ -56498,12 +56498,19 @@
       "mode": "chat",
       "output_cost_per_token": 4.4e-06,
       "output_cost_per_token_batches": 2.2e-06,
+      "reasoning_effort_levels": [
+        "low",
+        "high",
+        "max"
+      ],
       "source": "https://docs.mistral.ai/models/zai-glm-5-3",
       "supports_assistant_prefill": true,
       "supports_function_calling": true,
       "supports_logprobs": true,
       "supports_prompt_caching": true,
-      "supports_response_schema": true
+      "supports_reasoning": true,
+      "supports_response_schema": true,
+      "supports_tool_choice": true
     },
     "mistral/glm-5-2": {
       "successor_model": "mistral/zai-glm-5-3",
@@ -59433,6 +59440,9 @@
       "supports_native_streaming": true
     },
     "oci/xai.grok-3": {
+      "deprecation_date": "2026-08-15",
+      "deprecation_source": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/deprecating-on-demand.htm",
+      "successor_model": "oci/xai.grok-4.3",
       "input_cost_per_token": 3e-06,
       "litellm_provider": "oci",
       "max_input_tokens": 131072,
@@ -59445,6 +59455,9 @@
       "supports_native_streaming": true
     },
     "oci/xai.grok-3-fast": {
+      "deprecation_date": "2026-08-15",
+      "deprecation_source": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/deprecating-on-demand.htm",
+      "successor_model": "oci/xai.grok-4.3",
       "input_cost_per_token": 5e-06,
       "litellm_provider": "oci",
       "max_input_tokens": 131072,
@@ -59457,6 +59470,9 @@
       "supports_native_streaming": true
     },
     "oci/xai.grok-3-mini": {
+      "deprecation_date": "2026-08-15",
+      "deprecation_source": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/deprecating-on-demand.htm",
+      "successor_model": "oci/xai.grok-4.3",
       "input_cost_per_token": 3e-07,
       "litellm_provider": "oci",
       "max_input_tokens": 131072,
@@ -59469,6 +59485,9 @@
       "supports_native_streaming": true
     },
     "oci/xai.grok-3-mini-fast": {
+      "deprecation_date": "2026-08-15",
+      "deprecation_source": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/deprecating-on-demand.htm",
+      "successor_model": "oci/xai.grok-4.3",
       "input_cost_per_token": 6e-07,
       "litellm_provider": "oci",
       "max_input_tokens": 131072,
@@ -59481,6 +59500,9 @@
       "supports_native_streaming": true
     },
     "oci/xai.grok-4": {
+      "deprecation_date": "2026-08-15",
+      "deprecation_source": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/deprecating-on-demand.htm",
+      "successor_model": "oci/xai.grok-4.3",
       "input_cost_per_token": 3e-06,
       "litellm_provider": "oci",
       "max_input_tokens": 128000,
@@ -59699,6 +59721,9 @@
       "supports_response_schema": false
     },
     "oci/xai.grok-4-fast": {
+      "deprecation_date": "2026-08-15",
+      "deprecation_source": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/deprecating-on-demand.htm",
+      "successor_model": "oci/xai.grok-4.3",
       "input_cost_per_token": 5e-06,
       "litellm_provider": "oci",
       "max_input_tokens": 131072,
@@ -59710,6 +59735,9 @@
       "supports_response_schema": false
     },
     "oci/xai.grok-4.1-fast": {
+      "deprecation_date": "2026-08-15",
+      "deprecation_source": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/deprecating-on-demand.htm",
+      "successor_model": "oci/xai.grok-4.3",
       "input_cost_per_token": 5e-06,
       "litellm_provider": "oci",
       "token_count_tool_template": "grok-4.1",
@@ -59813,6 +59841,9 @@
       "supports_reasoning": true
     },
     "oci/xai.grok-code-fast-1": {
+      "deprecation_date": "2026-08-15",
+      "deprecation_source": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/deprecating-on-demand.htm",
+      "successor_model": "oci/xai.grok-4.3",
       "input_cost_per_token": 5e-06,
       "litellm_provider": "oci",
       "max_input_tokens": 131072,
@@ -106310,7 +106341,7 @@
       "cache_read_input_token_cost": 5e-08,
       "input_cost_per_token": 4e-07,
       "litellm_provider": "oathbreaker",
-      "max_input_tokens": 524288,
+      "max_input_tokens": 1048576,
       "max_output_tokens": 32768,
       "mode": "chat",
       "output_cost_per_token": 1.2e-06,
@@ -106334,7 +106365,7 @@
       "cache_read_input_token_cost": 5e-08,
       "input_cost_per_token": 4e-07,
       "litellm_provider": "oathbreaker",
-      "max_input_tokens": 524288,
+      "max_input_tokens": 1048576,
       "max_output_tokens": 32768,
       "mode": "chat",
       "output_cost_per_token": 1.2e-06,
@@ -106358,7 +106389,7 @@
       "cache_read_input_token_cost": 5e-08,
       "input_cost_per_token": 5e-07,
       "litellm_provider": "oathbreaker",
-      "max_input_tokens": 524288,
+      "max_input_tokens": 1048576,
       "max_output_tokens": 32768,
       "mode": "chat",
       "output_cost_per_token": 1.5e-06,
@@ -109885,6 +109916,7 @@
       "max_output_tokens": 131072,
       "input_cost_per_token": 1.4e-06,
       "output_cost_per_token": 4.4e-06,
+      "cache_read_input_token_cost": 2.6e-07,
       "supports_system_messages": true,
       "supports_reasoning": true,
       "supports_web_search": true,
@@ -109893,6 +109925,7 @@
         "search_context_size_medium": 0.033,
         "search_context_size_high": 0.033
       },
+      "supports_prompt_caching": true,
       "supports_function_calling": true,
       "supports_response_schema": true,
       "source": "https://empiriolabs.ai/models/glm-5-2"
@@ -109967,6 +110000,7 @@
       "max_output_tokens": 131072,
       "input_cost_per_token": 7.5e-08,
       "output_cost_per_token": 2.5e-07,
+      "cache_read_input_token_cost": 6.75e-08,
       "supports_system_messages": true,
       "supports_vision": true,
       "supports_reasoning": true,
@@ -109976,6 +110010,7 @@
         "search_context_size_medium": 0.033,
         "search_context_size_high": 0.033
       },
+      "supports_prompt_caching": true,
       "supports_function_calling": true,
       "supports_response_schema": true,
       "source": "https://empiriolabs.ai/models/glm-5-3-flash"
@@ -110025,15 +110060,15 @@
       "max_output_tokens": 131072,
       "input_cost_per_token": 9.5e-07,
       "output_cost_per_token": 4e-06,
-      "cache_read_input_token_cost": 2.2e-07,
+      "cache_read_input_token_cost": 1.9e-07,
       "supports_system_messages": true,
       "supports_vision": true,
       "supports_reasoning": true,
       "supports_web_search": true,
       "search_context_cost_per_query": {
-        "search_context_size_low": 0.015,
-        "search_context_size_medium": 0.015,
-        "search_context_size_high": 0.015
+        "search_context_size_low": 0.013,
+        "search_context_size_medium": 0.013,
+        "search_context_size_high": 0.013
       },
       "supports_prompt_caching": true,
       "supports_function_calling": true,
@@ -110382,6 +110417,11 @@
       "supports_vision": true,
       "supports_reasoning": true,
       "supports_web_search": true,
+      "search_context_cost_per_query": {
+        "search_context_size_low": 0.00825,
+        "search_context_size_medium": 0.00825,
+        "search_context_size_high": 0.00825
+      },
       "supports_prompt_caching": true,
       "supports_function_calling": true,
       "supports_response_schema": true,
@@ -110400,6 +110440,11 @@
       "supports_vision": true,
       "supports_reasoning": true,
       "supports_web_search": true,
+      "search_context_cost_per_query": {
+        "search_context_size_low": 0.00825,
+        "search_context_size_medium": 0.00825,
+        "search_context_size_high": 0.00825
+      },
       "supports_prompt_caching": true,
       "supports_function_calling": true,
       "supports_response_schema": true,
@@ -110418,6 +110463,11 @@
       "supports_vision": true,
       "supports_reasoning": true,
       "supports_web_search": true,
+      "search_context_cost_per_query": {
+        "search_context_size_low": 0.00825,
+        "search_context_size_medium": 0.00825,
+        "search_context_size_high": 0.00825
+      },
       "supports_prompt_caching": true,
       "supports_function_calling": true,
       "supports_response_schema": true,
@@ -153442,6 +153492,22 @@
       "supports_reasoning": true,
       "supports_vision": true
     },
+    "lyceum/z-ai/glm-5.4": {
+      "cache_read_input_token_cost": 3e-07,
+      "input_cost_per_token": 1.4e-06,
+      "litellm_provider": "lyceum",
+      "max_input_tokens": 1048576,
+      "max_output_tokens": 131072,
+      "mode": "chat",
+      "output_cost_per_token": 4.4e-06,
+      "source": "https://lyceum.technology/models/",
+      "supports_function_calling": true,
+      "supports_parallel_function_calling": true,
+      "supports_prompt_caching": true,
+      "supports_reasoning": true,
+      "supports_tool_choice": true,
+      "supports_vision": true
+    },
     "lyceum/z-ai/glm-5.3": {
       "cache_read_input_token_cost": 2.6e-07,
       "input_cost_per_token": 1.4e-06,
@@ -161094,6 +161160,7 @@
       "supports_reasoning": true,
       "reasoning_effort_levels": [
         "low",
+        "medium",
         "high",
         "max"
       ],
@@ -161272,6 +161339,7 @@
       "supports_reasoning": true,
       "reasoning_effort_levels": [
         "low",
+        "medium",
         "high",
         "max"
       ],
@@ -161350,6 +161418,7 @@
       "supports_reasoning": true,
       "reasoning_effort_levels": [
         "low",
+        "medium",
         "high",
         "max"
       ],
@@ -161584,6 +161653,8 @@
       "supports_reasoning": true,
       "reasoning_effort_levels": [
         "none",
+        "low",
+        "medium",
         "high"
       ],
       "supports_vision": true,
@@ -161608,6 +161679,8 @@
       "supports_reasoning": true,
       "reasoning_effort_levels": [
         "none",
+        "low",
+        "medium",
         "high"
       ],
       "supports_response_schema": true,
@@ -161692,6 +161765,9 @@
       "supports_function_calling": true,
       "supports_reasoning": true,
       "reasoning_effort_levels": [
+        "low",
+        "medium",
+        "high",
         "max"
       ],
       "supports_response_schema": true,
@@ -161720,6 +161796,7 @@
       "supports_reasoning": true,
       "reasoning_effort_levels": [
         "low",
+        "medium",
         "high",
         "max"
       ],

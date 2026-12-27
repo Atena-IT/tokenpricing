@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T18:16:02.173387+00:00",
+  "generated_at": "2026-12-27T00:35:02.879431+00:00",
   "summary": {
-    "model_additions": 5,
-    "model_removals": 0,
-    "pricing_changes": 4,
-    "cache_price_changes": 6
+    "model_additions": 2,
+    "model_removals": 2,
+    "pricing_changes": 3,
+    "cache_price_changes": 3
   },
   "changes": [
     {
@@ -12,88 +12,49 @@
       "model_id": "amazon/ergo-1.0:batch",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.485,
-        "output_per_million": 1.466,
-        "cache_read_per_million": 0.015,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
         "input_per_million": 0.5,
         "output_per_million": 1.286,
         "cache_read_per_million": 0.015,
         "cache_creation_per_million": null,
         "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "empiriolabs/glm-5-2",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": null,
-        "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.26,
-        "cache_creation_per_million": null
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "empiriolabs/glm-5-3-flash",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": null,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": 0.0675,
-        "cache_creation_per_million": null
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "empiriolabs/kimi-k2-7-code",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": 0.22,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": 0.19,
-        "cache_creation_per_million": null
+        "input_per_million": 0.485,
+        "output_per_million": 1.466,
+        "cache_read_per_million": 0.015,
+        "cache_creation_per_million": null,
+        "currency": "USD"
       }
     },
     {
       "type": "model_added",
-      "model_id": "lyceum/z-ai/glm-5.4",
+      "model_id": "deepseek/deepseek-v3.2:tee",
       "model_type": "text",
       "after": {
-        "provider": "lyceum",
-        "model_id": "lyceum/z-ai/glm-5.4",
-        "display_name": "lyceum",
+        "provider": "deepseek",
+        "model_id": "deepseek/deepseek-v3.2:tee",
+        "display_name": "DeepSeek: DeepSeek V3.2 (TEE)",
         "pricing": {
-          "input_per_million": 1.4,
-          "output_per_million": 4.4,
-          "cache_read_per_million": 0.3,
+          "input_per_million": 0.26,
+          "output_per_million": 0.42,
+          "cache_read_per_million": 0.13,
           "cache_creation_per_million": null,
           "currency": "USD"
         },
-        "context_window": 1048576,
-        "max_output_tokens": 131072,
+        "context_window": 163840,
+        "max_output_tokens": 65536,
         "model_type": "text",
-        "supports_vision": true,
+        "supports_vision": false,
         "supports_function_calling": true,
         "supports_streaming": true,
         "category": "standard",
         "sources": {
-          "litellm": {
-            "price_input": 1.4,
-            "price_output": 4.4,
-            "price_cache_read": 0.3,
+          "openrouter": {
+            "price_input": 0.26,
+            "price_output": 0.42,
+            "price_cache_read": 0.13,
             "price_cache_creation": null,
-            "last_updated": "2026-12-26T18:16:01.800590Z"
+            "last_updated": "2026-12-27T00:35:02.563292Z"
           }
         },
         "affiliate_links": {}
@@ -101,48 +62,61 @@
     },
     {
       "type": "pricing_changed",
-      "model_id": "minimax/minimax-m3.1-flash",
+      "model_id": "google/gemma-3-27b-it",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.15,
-        "output_per_million": 0.6,
-        "cache_read_per_million": 0.015,
+        "input_per_million": 0.08,
+        "output_per_million": 0.16,
+        "cache_read_per_million": null,
         "cache_creation_per_million": null,
         "currency": "USD"
       },
       "after": {
-        "input_per_million": 0.075,
-        "output_per_million": 0.3,
-        "cache_read_per_million": 0.0075,
+        "input_per_million": 0.08,
+        "output_per_million": 0.45,
+        "cache_read_per_million": 0.04,
         "cache_creation_per_million": null,
         "currency": "USD"
       }
     },
     {
       "type": "cache_price_changed",
-      "model_id": "minimax/minimax-m3.1-flash",
+      "model_id": "google/gemma-3-27b-it",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.015,
+        "cache_read_per_million": null,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.0075,
+        "cache_read_per_million": 0.04,
+        "cache_creation_per_million": null
+      }
+    },
+    {
+      "type": "cache_price_changed",
+      "model_id": "mistralai/mistral-large-2512",
+      "model_type": "text",
+      "before": {
+        "cache_read_per_million": 0.05,
+        "cache_creation_per_million": null
+      },
+      "after": {
+        "cache_read_per_million": null,
         "cache_creation_per_million": null
       }
     },
     {
       "type": "model_added",
-      "model_id": "mistralai/mistral-nemo:tee",
+      "model_id": "openai/gpt-oss-120b:tee",
       "model_type": "text",
       "after": {
-        "provider": "mistralai",
-        "model_id": "mistralai/mistral-nemo:tee",
-        "display_name": "Mistral: Mistral Nemo (TEE)",
+        "provider": "openai",
+        "model_id": "openai/gpt-oss-120b:tee",
+        "display_name": "OpenAI: gpt-oss-120b (TEE)",
         "pricing": {
-          "input_per_million": 0.03,
-          "output_per_million": 0.03,
-          "cache_read_per_million": 0.015,
+          "input_per_million": 0.09,
+          "output_per_million": 0.36,
+          "cache_read_per_million": 0.0315,
           "cache_creation_per_million": null,
           "currency": "USD"
         },
@@ -155,11 +129,11 @@
         "category": "standard",
         "sources": {
           "openrouter": {
-            "price_input": 0.03,
-            "price_output": 0.03,
-            "price_cache_read": 0.015,
+            "price_input": 0.09,
+            "price_output": 0.36,
+            "price_cache_read": 0.0315,
             "price_cache_creation": null,
-            "last_updated": "2026-12-26T18:16:01.724329Z"
+            "last_updated": "2026-12-27T00:35:02.563292Z"
           }
         },
         "affiliate_links": {}
@@ -167,121 +141,53 @@
     },
     {
       "type": "pricing_changed",
-      "model_id": "moonshotai/kimi-k3.1-pro:tee",
+      "model_id": "qwen/qwen3.8-27b",
       "model_type": "text",
       "before": {
-        "input_per_million": 4.0,
-        "output_per_million": 20.0,
-        "cache_read_per_million": 0.4,
+        "input_per_million": 0.06,
+        "output_per_million": 1.96,
+        "cache_read_per_million": 0.059,
         "cache_creation_per_million": null,
         "currency": "USD"
       },
       "after": {
-        "input_per_million": 2.0,
-        "output_per_million": 10.0,
-        "cache_read_per_million": 0.2,
+        "input_per_million": 0.04,
+        "output_per_million": 2.3,
+        "cache_read_per_million": 0.02,
         "cache_creation_per_million": null,
         "currency": "USD"
       }
     },
     {
       "type": "cache_price_changed",
-      "model_id": "moonshotai/kimi-k3.1-pro:tee",
+      "model_id": "qwen/qwen3.8-27b",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.4,
+        "cache_read_per_million": 0.059,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.2,
+        "cache_read_per_million": 0.02,
         "cache_creation_per_million": null
       }
     },
     {
-      "type": "model_added",
-      "model_id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "type": "model_removed",
+      "model_id": "moonshotai/kimi-k3:tee",
       "model_type": "text",
-      "after": {
-        "provider": "qwen",
-        "model_id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
-        "display_name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+      "before": {
+        "provider": "moonshotai",
+        "model_id": "moonshotai/kimi-k3:tee",
+        "display_name": "MoonshotAI: Kimi K3 (TEE)",
         "pricing": {
-          "input_per_million": 0.1,
-          "output_per_million": 0.32,
-          "cache_read_per_million": 0.05,
+          "input_per_million": 2.3,
+          "output_per_million": 12.0,
+          "cache_read_per_million": 0.17411,
           "cache_creation_per_million": null,
           "currency": "USD"
         },
-        "context_window": 262144,
-        "max_output_tokens": 65536,
-        "model_type": "text",
-        "supports_vision": false,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "openrouter": {
-            "price_input": 0.1,
-            "price_output": 0.32,
-            "price_cache_read": 0.05,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-26T18:16:01.724329Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "qwen/qwen3-coder-next:tee",
-      "model_type": "text",
-      "after": {
-        "provider": "qwen",
-        "model_id": "qwen/qwen3-coder-next:tee",
-        "display_name": "Qwen: Qwen3 Coder Next (TEE)",
-        "pricing": {
-          "input_per_million": 0.11,
-          "output_per_million": 0.8,
-          "cache_read_per_million": 0.0495,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 262144,
-        "max_output_tokens": 65536,
-        "model_type": "text",
-        "supports_vision": false,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "openrouter": {
-            "price_input": 0.11,
-            "price_output": 0.8,
-            "price_cache_read": 0.0495,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-26T18:16:01.724329Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
-      "model_type": "text",
-      "after": {
-        "provider": "qwen",
-        "model_id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
-        "display_name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
-        "pricing": {
-          "input_per_million": 0.17,
-          "output_per_million": 0.65,
-          "cache_read_per_million": 0.085,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 262144,
-        "max_output_tokens": 65536,
+        "context_window": 1048576,
+        "max_output_tokens": 65535,
         "model_type": "text",
         "supports_vision": true,
         "supports_function_calling": true,
@@ -289,9 +195,9 @@
         "category": "standard",
         "sources": {
           "openrouter": {
-            "price_input": 0.17,
-            "price_output": 0.65,
-            "price_cache_read": 0.085,
+            "price_input": 2.3,
+            "price_output": 12.0,
+            "price_cache_read": 0.17411,
             "price_cache_creation": null,
             "last_updated": "2026-12-26T18:16:01.724329Z"
           }
@@ -300,35 +206,37 @@
       }
     },
     {
-      "type": "pricing_changed",
-      "model_id": "~moonshotai/kimi-pro-latest:tee",
+      "type": "model_removed",
+      "model_id": "~moonshotai/kimi-latest:tee",
       "model_type": "text",
       "before": {
-        "input_per_million": 4.0,
-        "output_per_million": 20.0,
-        "cache_read_per_million": 0.4,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
-        "input_per_million": 2.0,
-        "output_per_million": 10.0,
-        "cache_read_per_million": 0.2,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "~moonshotai/kimi-pro-latest:tee",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": 0.4,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": 0.2,
-        "cache_creation_per_million": null
+        "provider": "~moonshotai",
+        "model_id": "~moonshotai/kimi-latest:tee",
+        "display_name": "MoonshotAI: Kimi Latest (TEE)",
+        "pricing": {
+          "input_per_million": 2.3,
+          "output_per_million": 12.0,
+          "cache_read_per_million": 0.17411,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 1048576,
+        "max_output_tokens": 65535,
+        "model_type": "text",
+        "supports_vision": true,
+        "supports_function_calling": true,
+        "supports_streaming": true,
+        "category": "standard",
+        "sources": {
+          "openrouter": {
+            "price_input": 2.3,
+            "price_output": 12.0,
+            "price_cache_read": 0.17411,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-26T18:16:01.724329Z"
+          }
+        },
+        "affiliate_links": {}
       }
     }
   ]

@@ -1,8 +1,8 @@
 {
   "source": "openrouter",
-  "fetched_at": "2026-12-28T12:21:35.549441+00:00",
+  "fetched_at": "2026-12-28T18:18:19.631184+00:00",
   "api_url": "https://openrouter.ai/api/v1/models",
-  "model_count": 496,
+  "model_count": 491,
   "data": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -2459,8 +2459,8 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000024",
-        "completion": "0.000000143",
+        "prompt": "0.000000023",
+        "completion": "0.000000135",
         "input_cache_read": "0.000000001"
       },
       "top_provider": {
@@ -11311,9 +11311,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -37957,9 +37957,8 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000085",
-        "completion": "0.000000142",
-        "input_cache_read": "0.000000042"
+        "prompt": "0.0000002",
+        "completion": "0.0000004"
       },
       "top_provider": {
         "context_length": 262144,
@@ -40606,153 +40605,6 @@
       }
     },
     {
-      "id": "google/gemini-3.1-flash-lite-preview",
-      "canonical_slug": "google/gemini-3.1-flash-lite-preview-20260303",
-      "hugging_face_id": "",
-      "is_open_weight": false,
-      "name": "Google: Gemini 3.1 Flash Lite Preview",
-      "created": 1772512673,
-      "description": "Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized for high-volume use cases. It outperforms Gemini 2.5 Flash Lite on overall quality and approaches Gemini 2.5 Flash performance across...",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+file+audio+video->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "video",
-          "file",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Gemini",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.00000025",
-        "completion": "0.0000015",
-        "image": "0.00000025",
-        "audio": "0.0000005",
-        "input_audio_cache": "0.00000005",
-        "web_search": "0.014",
-        "internal_reasoning": "0.0000015",
-        "input_cache_read": "0.000000025",
-        "input_cache_write": "0.0000000833333333333333"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 65536,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "seed",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": null,
-        "top_p": null,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": "2026-12-28",
-      "links": {
-        "details": "/api/v1/models/google/gemini-3.1-flash-lite-preview-20260303/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "benchmarks": {
-        "design_arena": [
-          {
-            "arena": "models",
-            "category": "3d",
-            "elo": 988,
-            "win_rate": 39.2,
-            "rank": 131
-          },
-          {
-            "arena": "models",
-            "category": "asciiart",
-            "elo": 1131,
-            "win_rate": 50.8,
-            "rank": 41
-          },
-          {
-            "arena": "models",
-            "category": "codecategories",
-            "elo": 1115,
-            "win_rate": 36.5,
-            "rank": 133
-          },
-          {
-            "arena": "models",
-            "category": "dataviz",
-            "elo": 1037,
-            "win_rate": 33.4,
-            "rank": 122
-          },
-          {
-            "arena": "models",
-            "category": "gamedev",
-            "elo": 968,
-            "win_rate": 33.6,
-            "rank": 142
-          },
-          {
-            "arena": "models",
-            "category": "svg",
-            "elo": 1093,
-            "win_rate": 42.5,
-            "rank": 87
-          },
-          {
-            "arena": "models",
-            "category": "uicomponent",
-            "elo": 1050,
-            "win_rate": 37.7,
-            "rank": 117
-          },
-          {
-            "arena": "models",
-            "category": "website",
-            "elo": 1121,
-            "win_rate": 36.4,
-            "rank": 134
-          }
-        ]
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true,
-        "supported_efforts": [
-          "high",
-          "medium",
-          "low",
-          "minimal",
-          "none"
-        ],
-        "default_effort": "minimal"
-      }
-    },
-    {
       "id": "bytedance-seed/seed-2.0-mini",
       "canonical_slug": "bytedance-seed/seed-2.0-mini-20260224",
       "hugging_face_id": "",
@@ -40832,108 +40684,6 @@
           "none"
         ],
         "default_effort": "medium"
-      }
-    },
-    {
-      "id": "google/gemini-3.1-flash-image-preview",
-      "canonical_slug": "google/gemini-3.1-flash-image-preview-20260226",
-      "hugging_face_id": "",
-      "is_open_weight": false,
-      "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-      "created": 1772119558,
-      "description": "Gemini 3.1 Flash Image Preview, a.k.a. \"Nano Banana 2,\" is Google’s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed. It combines...",
-      "context_length": 65536,
-      "architecture": {
-        "modality": "text+image->text+image",
-        "input_modalities": [
-          "image",
-          "text"
-        ],
-        "output_modalities": [
-          "image",
-          "text"
-        ],
-        "tokenizer": "Gemini",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.000003",
-        "image_output": "0.00006",
-        "web_search": "0.014"
-      },
-      "top_provider": {
-        "context_length": 65536,
-        "max_completion_tokens": 58982,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "seed",
-        "structured_outputs",
-        "temperature",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": null,
-        "top_p": null,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": "2026-12-28",
-      "links": {
-        "details": "/api/v1/models/google/gemini-3.1-flash-image-preview-20260226/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses",
-        "/api/v1/images"
-      ],
-      "benchmarks": {
-        "design_arena": [
-          {
-            "arena": "models",
-            "category": "graphicdesign",
-            "elo": 1319,
-            "win_rate": 66.3,
-            "rank": 4
-          },
-          {
-            "arena": "models",
-            "category": "image",
-            "elo": 1319,
-            "win_rate": 65.1,
-            "rank": 7
-          },
-          {
-            "arena": "models",
-            "category": "logo",
-            "elo": 1303,
-            "win_rate": 62.9,
-            "rank": 4
-          }
-        ]
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true,
-        "supported_efforts": [
-          "high",
-          "minimal",
-          "none"
-        ],
-        "default_effort": "minimal"
       }
     },
     {
@@ -47303,111 +47053,6 @@
       }
     },
     {
-      "id": "google/gemini-3-pro-image-preview",
-      "canonical_slug": "google/gemini-3-pro-image-preview-20251120",
-      "hugging_face_id": "",
-      "is_open_weight": false,
-      "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
-      "created": 1763653797,
-      "description": "Nano Banana Pro is Google’s most advanced image-generation and editing model, built on Gemini 3 Pro. It extends the original Nano Banana with significantly improved multimodal reasoning, real-world grounding, and...",
-      "context_length": 65536,
-      "architecture": {
-        "modality": "text+image->text+image",
-        "input_modalities": [
-          "image",
-          "text"
-        ],
-        "output_modalities": [
-          "image",
-          "text"
-        ],
-        "tokenizer": "Gemini",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000012",
-        "image": "0.000002",
-        "image_output": "0.00012",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000002",
-        "web_search": "0.014",
-        "internal_reasoning": "0.000012",
-        "input_cache_read": "0.0000002",
-        "input_cache_write": "0.000000375"
-      },
-      "top_provider": {
-        "context_length": 65536,
-        "max_completion_tokens": 32768,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": null,
-        "top_p": null,
-        "frequency_penalty": null
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": "2026-12-28",
-      "links": {
-        "details": "/api/v1/models/google/gemini-3-pro-image-preview-20251120/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses",
-        "/api/v1/images"
-      ],
-      "benchmarks": {
-        "design_arena": [
-          {
-            "arena": "models",
-            "category": "graphicdesign",
-            "elo": 1309,
-            "win_rate": 65.8,
-            "rank": 5
-          },
-          {
-            "arena": "models",
-            "category": "image",
-            "elo": 1287,
-            "win_rate": 62.1,
-            "rank": 8
-          },
-          {
-            "arena": "models",
-            "category": "logo",
-            "elo": 1281,
-            "win_rate": 61,
-            "rank": 6
-          },
-          {
-            "arena": "models",
-            "category": "imageediting",
-            "elo": 1277,
-            "win_rate": 66,
-            "rank": 6
-          }
-        ]
-      },
-      "reasoning": {
-        "mandatory": true
-      }
-    },
-    {
       "id": "openai/gpt-5.1",
       "canonical_slug": "openai/gpt-5.1-20251113",
       "hugging_face_id": "",
@@ -51173,134 +50818,6 @@
       }
     },
     {
-      "id": "anthropic/claude-opus-4.1:batch",
-      "canonical_slug": "anthropic/claude-4.1-opus-20250805",
-      "hugging_face_id": "",
-      "is_open_weight": false,
-      "name": "Anthropic: Claude Opus 4.1 (batch)",
-      "created": 1754411591,
-      "description": "Claude Opus 4.1 is an updated version of Anthropic’s flagship model, offering improved performance in coding, reasoning, and agentic tasks. It achieves 74.5% on SWE-bench Verified and shows notable gains...",
-      "context_length": 200000,
-      "architecture": {
-        "modality": "text+image+file->text",
-        "input_modalities": [
-          "image",
-          "text",
-          "file"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Claude",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.0000075",
-        "completion": "0.0000375",
-        "web_search": "0.01",
-        "input_cache_read": "0.00000075",
-        "input_cache_write": "0.000009375",
-        "input_cache_write_1h": "0.000015"
-      },
-      "top_provider": {
-        "context_length": 200000,
-        "max_completion_tokens": 32000,
-        "is_moderated": true
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools"
-      ],
-      "default_parameters": {
-        "temperature": null,
-        "top_p": null,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": "2025-01-31",
-      "expiration_date": "2026-12-28",
-      "links": {
-        "details": "/api/v1/models/anthropic/claude-4.1-opus-20250805/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/batches"
-      ],
-      "benchmarks": {
-        "design_arena": [
-          {
-            "arena": "models",
-            "category": "3d",
-            "elo": 1091,
-            "win_rate": 52.2,
-            "rank": 98
-          },
-          {
-            "arena": "models",
-            "category": "asciiart",
-            "elo": 1129,
-            "win_rate": 50.8,
-            "rank": 45
-          },
-          {
-            "arena": "models",
-            "category": "codecategories",
-            "elo": 1213,
-            "win_rate": 55.9,
-            "rank": 94
-          },
-          {
-            "arena": "models",
-            "category": "dataviz",
-            "elo": 1158,
-            "win_rate": 56.4,
-            "rank": 83
-          },
-          {
-            "arena": "models",
-            "category": "gamedev",
-            "elo": 1110,
-            "win_rate": 58.6,
-            "rank": 92
-          },
-          {
-            "arena": "models",
-            "category": "svg",
-            "elo": 1194,
-            "win_rate": 60.8,
-            "rank": 58
-          },
-          {
-            "arena": "models",
-            "category": "uicomponent",
-            "elo": 1143,
-            "win_rate": 57.8,
-            "rank": 85
-          },
-          {
-            "arena": "models",
-            "category": "website",
-            "elo": 1217,
-            "win_rate": 55.3,
-            "rank": 97
-          }
-        ]
-      },
-      "reasoning": {
-        "mandatory": false
-      }
-    },
-    {
       "id": "mistralai/codestral-2508",
       "canonical_slug": "mistralai/codestral-2508",
       "hugging_face_id": "",
@@ -51534,13 +51051,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006"
+        "prompt": "0.00000007",
+        "completion": "0.00000028"
       },
       "top_provider": {
         "context_length": 262144,
         "max_completion_tokens": 235929,
-        "is_moderated": true
+        "is_moderated": false
       },
       "per_request_limits": null,
       "supported_parameters": [
@@ -52709,86 +52226,6 @@
           "decision_index": null,
           "coding_agent_index": null
         }
-      }
-    },
-    {
-      "id": "google/gemini-2.5-pro-preview",
-      "canonical_slug": "google/gemini-2.5-pro-preview-06-05",
-      "hugging_face_id": "",
-      "is_open_weight": false,
-      "name": "Google: Gemini 2.5 Pro Preview 06-05",
-      "created": 1749137257,
-      "description": "Gemini 2.5 Pro is Google’s state-of-the-art AI model designed for advanced reasoning, coding, mathematics, and scientific tasks. It employs “thinking” capabilities, enabling it to reason through responses with enhanced accuracy...",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+file+audio->text",
-        "input_modalities": [
-          "file",
-          "image",
-          "text",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Gemini",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.00000125",
-        "completion": "0.00001",
-        "image": "0.00000125",
-        "audio": "0.00000125",
-        "input_audio_cache": "0.000000125",
-        "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.000000125",
-        "input_cache_write": "0.000000375",
-        "overrides": [
-          {
-            "min_prompt_tokens": 200000,
-            "prompt": "0.0000025",
-            "completion": "0.000015",
-            "audio": "0.0000025",
-            "input_audio_cache": "0.00000025",
-            "input_cache_read": "0.00000025"
-          }
-        ]
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 65536,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "default_parameters": {},
-      "supported_voices": null,
-      "knowledge_cutoff": "2025-01-31",
-      "expiration_date": "2026-12-28",
-      "links": {
-        "details": "/api/v1/models/google/gemini-2.5-pro-preview-06-05/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "reasoning": {
-        "mandatory": true
       }
     },
     {
@@ -54642,6 +54079,7 @@
         "max_tokens",
         "presence_penalty",
         "reasoning",
+        "structured_outputs",
         "temperature",
         "top_k",
         "top_p",
@@ -54757,6 +54195,7 @@
         "max_tokens",
         "presence_penalty",
         "reasoning",
+        "structured_outputs",
         "temperature",
         "top_k",
         "top_p",
@@ -55061,6 +54500,7 @@
         "frequency_penalty",
         "max_tokens",
         "presence_penalty",
+        "structured_outputs",
         "temperature",
         "top_k",
         "top_p",

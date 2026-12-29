@@ -1,295 +1,29 @@
 {
-  "generated_at": "2026-12-29T06:23:48.328498+00:00",
+  "generated_at": "2026-12-29T12:20:26.075627+00:00",
   "summary": {
-    "model_additions": 7,
+    "model_additions": 0,
     "model_removals": 0,
-    "pricing_changes": 6,
-    "cache_price_changes": 6
+    "pricing_changes": 2,
+    "cache_price_changes": 2
   },
   "changes": [
-    {
-      "type": "model_added",
-      "model_id": "databricks/system.ai.claude-fable-5-1-pre-efs-zdr",
-      "model_type": "text",
-      "after": {
-        "provider": "databricks",
-        "model_id": "databricks/system.ai.claude-fable-5-1-pre-efs-zdr",
-        "display_name": "databricks",
-        "pricing": {
-          "input_per_million": 9.99999,
-          "output_per_million": 50.00002,
-          "cache_read_per_million": 0.24997,
-          "cache_creation_per_million": 12.49997,
-          "currency": "USD"
-        },
-        "context_window": 1000000,
-        "max_output_tokens": 128000,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 9.99999,
-            "price_output": 50.00002,
-            "price_cache_read": 0.24997,
-            "price_cache_creation": 12.49997,
-            "last_updated": "2026-12-29T06:23:48.007924Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "databricks/system.ai.claude-fable-5-2-pre-efs-zdr",
-      "model_type": "text",
-      "after": {
-        "provider": "databricks",
-        "model_id": "databricks/system.ai.claude-fable-5-2-pre-efs-zdr",
-        "display_name": "databricks",
-        "pricing": {
-          "input_per_million": 8.00002,
-          "output_per_million": 40.00003,
-          "cache_read_per_million": 0.19999,
-          "cache_creation_per_million": 9.99999,
-          "currency": "USD"
-        },
-        "context_window": 1000000,
-        "max_output_tokens": 128000,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 8.00002,
-            "price_output": 40.00003,
-            "price_cache_read": 0.19999,
-            "price_cache_creation": 9.99999,
-            "last_updated": "2026-12-29T06:23:48.007924Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "pricing_changed",
-      "model_id": "deepseek/deepseek-v4.1-flash-1214",
-      "model_type": "text",
-      "before": {
-        "input_per_million": 0.02,
-        "output_per_million": 0.1,
-        "cache_read_per_million": 0.018,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
-        "input_per_million": 0.015,
-        "output_per_million": 0.06,
-        "cache_read_per_million": 0.0003,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "deepseek/deepseek-v4.1-flash-1214",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": 0.018,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": 0.0003,
-        "cache_creation_per_million": null
-      }
-    },
-    {
-      "type": "pricing_changed",
-      "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "model_type": "text",
-      "before": {
-        "input_per_million": 0.023,
-        "output_per_million": 0.135,
-        "cache_read_per_million": 0.001,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
-        "input_per_million": 0.038,
-        "output_per_million": 0.135,
-        "cache_read_per_million": 0.002,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": 0.001,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": 0.002,
-        "cache_creation_per_million": null
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fal_ai/krea/v2/large/image-to-image",
-      "model_type": "image",
-      "after": {
-        "provider": "fal_ai",
-        "model_id": "fal_ai/krea/v2/large/image-to-image",
-        "display_name": "fal_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "image",
-        "supports_vision": true,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-29T06:23:48.007924Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fal_ai/krea/v2/medium/image-to-image",
-      "model_type": "image",
-      "after": {
-        "provider": "fal_ai",
-        "model_id": "fal_ai/krea/v2/medium/image-to-image",
-        "display_name": "fal_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "image",
-        "supports_vision": true,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-29T06:23:48.007924Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "fal_ai/krea/v2/medium/turbo/image-to-image",
-      "model_type": "image",
-      "after": {
-        "provider": "fal_ai",
-        "model_id": "fal_ai/krea/v2/medium/turbo/image-to-image",
-        "display_name": "fal_ai",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "image",
-        "supports_vision": true,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-29T06:23:48.007924Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "pricing_changed",
-      "model_id": "google/gemma-4-26b-a4b-it",
-      "model_type": "text",
-      "before": {
-        "input_per_million": 0.06375,
-        "output_per_million": 0.19125,
-        "cache_read_per_million": 0.031875,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
-        "input_per_million": 0.075,
-        "output_per_million": 0.225,
-        "cache_read_per_million": 0.0375,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "google/gemma-4-26b-a4b-it",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": 0.031875,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": 0.0375,
-        "cache_creation_per_million": null
-      }
-    },
     {
       "type": "pricing_changed",
       "model_id": "google/gemma-4-31b-it",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.08,
-        "output_per_million": 0.133,
-        "cache_read_per_million": 0.04,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
         "input_per_million": 0.085,
         "output_per_million": 0.143,
         "cache_read_per_million": 0.043,
         "cache_creation_per_million": null,
         "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.083,
+        "output_per_million": 0.139,
+        "cache_read_per_million": 0.042,
+        "cache_creation_per_million": null,
+        "currency": "USD"
       }
     },
     {
@@ -297,143 +31,43 @@
       "model_id": "google/gemma-4-31b-it",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.04,
-        "cache_creation_per_million": null
-      },
-      "after": {
         "cache_read_per_million": 0.043,
         "cache_creation_per_million": null
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "gradium/stt-translate",
-      "model_type": "transcription",
+      },
       "after": {
-        "provider": "gradium",
-        "model_id": "gradium/stt-translate",
-        "display_name": "gradium",
-        "pricing": {
-          "input_per_million": 0.0,
-          "output_per_million": 0.0,
-          "cache_read_per_million": null,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 0,
-        "max_output_tokens": 0,
-        "model_type": "transcription",
-        "supports_vision": false,
-        "supports_function_calling": false,
-        "supports_streaming": true,
-        "category": "standard",
-        "sources": {
-          "litellm": {
-            "price_input": 0.0,
-            "price_output": 0.0,
-            "price_cache_read": null,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-29T06:23:48.007924Z"
-          }
-        },
-        "affiliate_links": {}
+        "cache_read_per_million": 0.042,
+        "cache_creation_per_million": null
       }
     },
     {
       "type": "pricing_changed",
-      "model_id": "minimax/minimax-m3.1-flash",
+      "model_id": "thinkingmachines/inkling-2-small",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.075,
-        "output_per_million": 0.3,
-        "cache_read_per_million": 0.0075,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
         "input_per_million": 0.15,
-        "output_per_million": 0.6,
-        "cache_read_per_million": 0.015,
+        "output_per_million": 0.5,
+        "cache_read_per_million": 0.03,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.19,
+        "output_per_million": 1.5,
+        "cache_read_per_million": null,
         "cache_creation_per_million": null,
         "currency": "USD"
       }
     },
     {
       "type": "cache_price_changed",
-      "model_id": "minimax/minimax-m3.1-flash",
+      "model_id": "thinkingmachines/inkling-2-small",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.0075,
+        "cache_read_per_million": 0.03,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.015,
-        "cache_creation_per_million": null
-      }
-    },
-    {
-      "type": "model_added",
-      "model_id": "wandb/thinkingmachines/Inkling-2-Small",
-      "model_type": "text",
-      "after": {
-        "provider": "wandb",
-        "model_id": "wandb/thinkingmachines/Inkling-2-Small",
-        "display_name": "wandb",
-        "pricing": {
-          "input_per_million": 0.3,
-          "output_per_million": 1.0,
-          "cache_read_per_million": 0.029,
-          "cache_creation_per_million": null,
-          "currency": "USD"
-        },
-        "context_window": 1048576,
-        "max_output_tokens": 1048576,
-        "model_type": "text",
-        "supports_vision": true,
-        "supports_function_calling": true,
-        "supports_streaming": true,
-        "category": "budget",
-        "sources": {
-          "litellm": {
-            "price_input": 0.3,
-            "price_output": 1.0,
-            "price_cache_read": 0.029,
-            "price_cache_creation": null,
-            "last_updated": "2026-12-29T06:23:48.007924Z"
-          }
-        },
-        "affiliate_links": {}
-      }
-    },
-    {
-      "type": "pricing_changed",
-      "model_id": "~deepseek/deepseek-flash-latest",
-      "model_type": "text",
-      "before": {
-        "input_per_million": 0.02,
-        "output_per_million": 0.1,
-        "cache_read_per_million": 0.018,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
-        "input_per_million": 0.015,
-        "output_per_million": 0.06,
-        "cache_read_per_million": 0.0003,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "~deepseek/deepseek-flash-latest",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": 0.018,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": 0.0003,
+        "cache_read_per_million": null,
         "cache_creation_per_million": null
       }
     }

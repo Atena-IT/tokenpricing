@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T00:33:06.995011+00:00",
+  "generated_at": "2026-12-30T06:23:57.077338+00:00",
   "summary": {
-    "model_additions": 0,
+    "model_additions": 5,
     "model_removals": 0,
     "pricing_changes": 7,
-    "cache_price_changes": 5
+    "cache_price_changes": 6
   },
   "changes": [
     {
@@ -12,196 +12,379 @@
       "model_id": "amazon/ergo-1.0:batch",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.5,
-        "output_per_million": 1.337,
-        "cache_read_per_million": 0.015,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
         "input_per_million": 0.489,
         "output_per_million": 1.467,
         "cache_read_per_million": 0.015,
         "cache_creation_per_million": null,
         "currency": "USD"
-      }
-    },
-    {
-      "type": "pricing_changed",
-      "model_id": "deepseek/deepseek-v4-pro",
-      "model_type": "text",
-      "before": {
-        "input_per_million": 0.87894,
-        "output_per_million": 1.5069,
-        "cache_read_per_million": 0.2,
-        "cache_creation_per_million": 0.0,
-        "currency": "USD"
       },
       "after": {
-        "input_per_million": 0.89,
-        "output_per_million": 1.5069,
-        "cache_read_per_million": 0.2,
-        "cache_creation_per_million": 0.0,
+        "input_per_million": 0.467,
+        "output_per_million": 1.366,
+        "cache_read_per_million": 0.015,
+        "cache_creation_per_million": null,
         "currency": "USD"
       }
     },
     {
       "type": "pricing_changed",
-      "model_id": "google/gemma-4-26b-a4b-it",
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.075,
-        "output_per_million": 0.225,
-        "cache_read_per_million": 0.0375,
+        "input_per_million": 0.015,
+        "output_per_million": 0.06,
+        "cache_read_per_million": 0.0003,
         "cache_creation_per_million": null,
         "currency": "USD"
       },
       "after": {
-        "input_per_million": 0.06375,
-        "output_per_million": 0.19125,
-        "cache_read_per_million": 0.031875,
+        "input_per_million": 0.3,
+        "output_per_million": 1.2,
+        "cache_read_per_million": 0.006,
         "cache_creation_per_million": null,
         "currency": "USD"
       }
     },
     {
       "type": "cache_price_changed",
-      "model_id": "google/gemma-4-26b-a4b-it",
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.0375,
+        "cache_read_per_million": 0.0003,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.031875,
+        "cache_read_per_million": 0.006,
         "cache_creation_per_million": null
       }
     },
     {
       "type": "pricing_changed",
-      "model_id": "qwen/qwen4-35b-a3b",
+      "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.02,
-        "output_per_million": 0.15,
-        "cache_read_per_million": null,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      },
-      "after": {
-        "input_per_million": 0.06,
-        "output_per_million": 0.36,
-        "cache_read_per_million": 0.003,
-        "cache_creation_per_million": null,
-        "currency": "USD"
-      }
-    },
-    {
-      "type": "cache_price_changed",
-      "model_id": "qwen/qwen4-35b-a3b",
-      "model_type": "text",
-      "before": {
-        "cache_read_per_million": null,
-        "cache_creation_per_million": null
-      },
-      "after": {
-        "cache_read_per_million": 0.003,
-        "cache_creation_per_million": null
-      }
-    },
-    {
-      "type": "pricing_changed",
-      "model_id": "tencent/hy4-flash",
-      "model_type": "text",
-      "before": {
-        "input_per_million": 0.035,
-        "output_per_million": 0.1405,
-        "cache_read_per_million": 0.0015,
+        "input_per_million": 0.038,
+        "output_per_million": 0.135,
+        "cache_read_per_million": 0.002,
         "cache_creation_per_million": null,
         "currency": "USD"
       },
       "after": {
         "input_per_million": 0.05,
-        "output_per_million": 0.2,
-        "cache_read_per_million": 0.003,
+        "output_per_million": 0.15,
+        "cache_read_per_million": 0.0,
         "cache_creation_per_million": null,
         "currency": "USD"
       }
     },
     {
       "type": "cache_price_changed",
-      "model_id": "tencent/hy4-flash",
+      "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.0015,
+        "cache_read_per_million": 0.002,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.003,
+        "cache_read_per_million": 0.0,
+        "cache_creation_per_million": null
+      }
+    },
+    {
+      "type": "model_added",
+      "model_id": "fireworks_ai/accounts/fireworks/models/drex",
+      "model_type": "text",
+      "after": {
+        "provider": "fireworks_ai",
+        "model_id": "fireworks_ai/accounts/fireworks/models/drex",
+        "display_name": "fireworks_ai",
+        "pricing": {
+          "input_per_million": 0.035,
+          "output_per_million": 0.0,
+          "cache_read_per_million": 0.007,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 262144,
+        "max_output_tokens": 0,
+        "model_type": "text",
+        "supports_vision": false,
+        "supports_function_calling": false,
+        "supports_streaming": true,
+        "category": "standard",
+        "sources": {
+          "litellm": {
+            "price_input": 0.035,
+            "price_output": 0.0,
+            "price_cache_read": 0.007,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-30T06:23:56.704982Z"
+          }
+        },
+        "affiliate_links": {}
+      }
+    },
+    {
+      "type": "model_added",
+      "model_id": "fireworks_ai/accounts/fireworks/routers/muse-spark-open-ultrafast",
+      "model_type": "text",
+      "after": {
+        "provider": "fireworks_ai",
+        "model_id": "fireworks_ai/accounts/fireworks/routers/muse-spark-open-ultrafast",
+        "display_name": "fireworks_ai",
+        "pricing": {
+          "input_per_million": 3.125,
+          "output_per_million": 10.625,
+          "cache_read_per_million": 0.375,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 1048576,
+        "max_output_tokens": 0,
+        "model_type": "text",
+        "supports_vision": true,
+        "supports_function_calling": true,
+        "supports_streaming": true,
+        "category": "flagship",
+        "sources": {
+          "litellm": {
+            "price_input": 3.125,
+            "price_output": 10.625,
+            "price_cache_read": 0.375,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-30T06:23:56.704982Z"
+          }
+        },
+        "affiliate_links": {}
+      }
+    },
+    {
+      "type": "pricing_changed",
+      "model_id": "google/gemma-4-26b-a4b-it",
+      "model_type": "text",
+      "before": {
+        "input_per_million": 0.06375,
+        "output_per_million": 0.19125,
+        "cache_read_per_million": 0.031875,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.075,
+        "output_per_million": 0.225,
+        "cache_read_per_million": 0.0375,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      }
+    },
+    {
+      "type": "cache_price_changed",
+      "model_id": "google/gemma-4-26b-a4b-it",
+      "model_type": "text",
+      "before": {
+        "cache_read_per_million": 0.031875,
+        "cache_creation_per_million": null
+      },
+      "after": {
+        "cache_read_per_million": 0.0375,
         "cache_creation_per_million": null
       }
     },
     {
       "type": "pricing_changed",
-      "model_id": "z-ai/glm-5.2",
+      "model_id": "google/gemma-4-31b-it",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.62,
-        "output_per_million": 2.42,
-        "cache_read_per_million": 0.14,
+        "input_per_million": 0.083,
+        "output_per_million": 0.139,
+        "cache_read_per_million": 0.042,
         "cache_creation_per_million": null,
         "currency": "USD"
       },
       "after": {
-        "input_per_million": 0.065,
-        "output_per_million": 5.2,
-        "cache_read_per_million": 0.055,
+        "input_per_million": 0.079,
+        "output_per_million": 0.132,
+        "cache_read_per_million": 0.039,
         "cache_creation_per_million": null,
         "currency": "USD"
       }
     },
     {
       "type": "cache_price_changed",
-      "model_id": "z-ai/glm-5.2",
+      "model_id": "google/gemma-4-31b-it",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.14,
+        "cache_read_per_million": 0.042,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.055,
+        "cache_read_per_million": 0.039,
         "cache_creation_per_million": null
       }
     },
     {
       "type": "pricing_changed",
-      "model_id": "z-ai/glm-5.3",
+      "model_id": "minimax/minimax-m3.1-flash",
       "model_type": "text",
       "before": {
-        "input_per_million": 0.45,
-        "output_per_million": 2.0,
-        "cache_read_per_million": 0.0,
+        "input_per_million": 0.075,
+        "output_per_million": 0.3,
+        "cache_read_per_million": 0.0075,
         "cache_creation_per_million": null,
         "currency": "USD"
       },
       "after": {
-        "input_per_million": 0.0774,
-        "output_per_million": 1.554,
-        "cache_read_per_million": 0.0765,
+        "input_per_million": 0.15,
+        "output_per_million": 0.6,
+        "cache_read_per_million": 0.015,
         "cache_creation_per_million": null,
         "currency": "USD"
       }
     },
     {
       "type": "cache_price_changed",
-      "model_id": "z-ai/glm-5.3",
+      "model_id": "minimax/minimax-m3.1-flash",
       "model_type": "text",
       "before": {
-        "cache_read_per_million": 0.0,
+        "cache_read_per_million": 0.0075,
         "cache_creation_per_million": null
       },
       "after": {
-        "cache_read_per_million": 0.0765,
+        "cache_read_per_million": 0.015,
+        "cache_creation_per_million": null
+      }
+    },
+    {
+      "type": "model_added",
+      "model_id": "replicate/ideogram-ai/ideogram-v4-turbo",
+      "model_type": "image",
+      "after": {
+        "provider": "replicate",
+        "model_id": "replicate/ideogram-ai/ideogram-v4-turbo",
+        "display_name": "replicate",
+        "pricing": {
+          "input_per_million": 0.0,
+          "output_per_million": 0.0,
+          "cache_read_per_million": null,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 0,
+        "max_output_tokens": 0,
+        "model_type": "image",
+        "supports_vision": true,
+        "supports_function_calling": false,
+        "supports_streaming": true,
+        "category": "standard",
+        "sources": {
+          "litellm": {
+            "price_input": 0.0,
+            "price_output": 0.0,
+            "price_cache_read": null,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-30T06:23:56.704982Z"
+          }
+        },
+        "affiliate_links": {}
+      }
+    },
+    {
+      "type": "model_added",
+      "model_id": "replicate/recraft-ai/recraft-v4-styles",
+      "model_type": "image",
+      "after": {
+        "provider": "replicate",
+        "model_id": "replicate/recraft-ai/recraft-v4-styles",
+        "display_name": "replicate",
+        "pricing": {
+          "input_per_million": 0.0,
+          "output_per_million": 0.0,
+          "cache_read_per_million": null,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 0,
+        "max_output_tokens": 0,
+        "model_type": "image",
+        "supports_vision": true,
+        "supports_function_calling": false,
+        "supports_streaming": true,
+        "category": "standard",
+        "sources": {
+          "litellm": {
+            "price_input": 0.0,
+            "price_output": 0.0,
+            "price_cache_read": null,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-30T06:23:56.704982Z"
+          }
+        },
+        "affiliate_links": {}
+      }
+    },
+    {
+      "type": "model_added",
+      "model_id": "replicate/recraft-ai/recraft-v4-styles-svg",
+      "model_type": "image",
+      "after": {
+        "provider": "replicate",
+        "model_id": "replicate/recraft-ai/recraft-v4-styles-svg",
+        "display_name": "replicate",
+        "pricing": {
+          "input_per_million": 0.0,
+          "output_per_million": 0.0,
+          "cache_read_per_million": null,
+          "cache_creation_per_million": null,
+          "currency": "USD"
+        },
+        "context_window": 0,
+        "max_output_tokens": 0,
+        "model_type": "image",
+        "supports_vision": true,
+        "supports_function_calling": false,
+        "supports_streaming": true,
+        "category": "standard",
+        "sources": {
+          "litellm": {
+            "price_input": 0.0,
+            "price_output": 0.0,
+            "price_cache_read": null,
+            "price_cache_creation": null,
+            "last_updated": "2026-12-30T06:23:56.704982Z"
+          }
+        },
+        "affiliate_links": {}
+      }
+    },
+    {
+      "type": "pricing_changed",
+      "model_id": "~deepseek/deepseek-flash-latest",
+      "model_type": "text",
+      "before": {
+        "input_per_million": 0.015,
+        "output_per_million": 0.06,
+        "cache_read_per_million": 0.0003,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      },
+      "after": {
+        "input_per_million": 0.3,
+        "output_per_million": 1.2,
+        "cache_read_per_million": 0.006,
+        "cache_creation_per_million": null,
+        "currency": "USD"
+      }
+    },
+    {
+      "type": "cache_price_changed",
+      "model_id": "~deepseek/deepseek-flash-latest",
+      "model_type": "text",
+      "before": {
+        "cache_read_per_million": 0.0003,
+        "cache_creation_per_million": null
+      },
+      "after": {
+        "cache_read_per_million": 0.006,
         "cache_creation_per_million": null
       }
     }

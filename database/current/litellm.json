@@ -1,8 +1,8 @@
 {
   "source": "litellm",
-  "fetched_at": "2026-12-30T00:33:06.772826+00:00",
+  "fetched_at": "2026-12-30T06:23:56.704982+00:00",
   "source_url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-  "model_count": 7941,
+  "model_count": 7946,
   "data": {
     "azure/gpt-realtime-2.1-2026-07-07": {
       "cache_creation_input_audio_token_cost": 4e-07,
@@ -106737,6 +106737,18 @@
         "max"
       ]
     },
+    "fireworks_ai/accounts/fireworks/models/drex": {
+      "cache_read_input_token_cost": 7e-09,
+      "input_cost_per_token": 3.5e-08,
+      "litellm_provider": "fireworks_ai",
+      "max_input_tokens": 262144,
+      "mode": "decisions",
+      "output_cost_per_token": 0.0,
+      "source": "https://fireworks.ai/models/fireworks/drex",
+      "supported_endpoints": [
+        "/v1/systemone"
+      ]
+    },
     "fireworks_ai/accounts/fireworks/models/rune": {
       "cache_read_input_token_cost": 8.4e-09,
       "input_cost_per_token": 4.2e-08,
@@ -166746,6 +166758,38 @@
       "supported_endpoints": [
         "/v1/images/generations"
       ],
+      "supports_vision": true
+    },
+    "replicate/ideogram-ai/ideogram-v4-turbo": {
+      "litellm_provider": "replicate",
+      "mode": "image_generation",
+      "output_cost_per_image": 0.03,
+      "source": "https://replicate.com/ideogram-ai/ideogram-v4-turbo"
+    },
+    "replicate/recraft-ai/recraft-v4-styles": {
+      "litellm_provider": "replicate",
+      "mode": "image_generation",
+      "output_cost_per_image": 0.035,
+      "source": "https://replicate.com/recraft-ai/recraft-v4-styles"
+    },
+    "replicate/recraft-ai/recraft-v4-styles-svg": {
+      "litellm_provider": "replicate",
+      "mode": "image_generation",
+      "output_cost_per_image": 0.05,
+      "source": "https://replicate.com/recraft-ai/recraft-v4-styles-svg"
+    },
+    "fireworks_ai/accounts/fireworks/routers/muse-spark-open-ultrafast": {
+      "cache_read_input_token_cost": 3.75e-07,
+      "input_cost_per_token": 3.125e-06,
+      "litellm_provider": "fireworks_ai",
+      "max_input_tokens": 1048576,
+      "mode": "chat",
+      "output_cost_per_token": 1.0625e-05,
+      "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+      "supports_function_calling": true,
+      "supports_mid_conversation_system": true,
+      "supports_reasoning": true,
+      "supports_tool_choice": true,
       "supports_vision": true
     }
   }

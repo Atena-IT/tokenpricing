@@ -1,8 +1,8 @@
 {
   "source": "openrouter",
-  "fetched_at": "2027-01-02T00:31:50.293035+00:00",
+  "fetched_at": "2027-01-02T06:21:03.398593+00:00",
   "api_url": "https://openrouter.ai/api/v1/models",
-  "model_count": 490,
+  "model_count": 491,
   "data": [
     {
       "id": "river/river-1-base",
@@ -12047,9 +12047,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -16582,6 +16582,130 @@
       }
     },
     {
+      "id": "upstage/solar-mini4",
+      "canonical_slug": "upstage/solar-mini4-20260922",
+      "hugging_face_id": null,
+      "is_open_weight": false,
+      "name": "Upstage: Solar Mini 4",
+      "created": 1790160358,
+      "description": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response...",
+      "context_length": 524288,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.00000005",
+        "completion": "0.0000002",
+        "input_cache_read": "0.000000005"
+      },
+      "top_provider": {
+        "context_length": 524288,
+        "max_completion_tokens": 131072,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/upstage/solar-mini4-20260922/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "benchmarks": {
+        "design_arena": [
+          {
+            "arena": "agents",
+            "category": "pdf",
+            "elo": 1086,
+            "win_rate": 38.2,
+            "rank": 52
+          },
+          {
+            "arena": "models",
+            "category": "3d",
+            "elo": 1015,
+            "win_rate": 22.1,
+            "rank": 123
+          },
+          {
+            "arena": "models",
+            "category": "codecategories",
+            "elo": 1168,
+            "win_rate": 28.4,
+            "rank": 118
+          },
+          {
+            "arena": "models",
+            "category": "dataviz",
+            "elo": 1119,
+            "win_rate": 31.4,
+            "rank": 103
+          },
+          {
+            "arena": "models",
+            "category": "gamedev",
+            "elo": 1040,
+            "win_rate": 25.4,
+            "rank": 122
+          },
+          {
+            "arena": "models",
+            "category": "uicomponent",
+            "elo": 1062,
+            "win_rate": 25.1,
+            "rank": 114
+          },
+          {
+            "arena": "models",
+            "category": "website",
+            "elo": 1185,
+            "win_rate": 31.6,
+            "rank": 115
+          }
+        ]
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": false,
+        "supported_efforts": [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal",
+          "none"
+        ],
+        "default_effort": "medium"
+      }
+    },
+    {
       "id": "cohere/command-a-plus",
       "canonical_slug": "cohere/command-a-plus-05-2026",
       "hugging_face_id": "CohereLabs/command-a-plus-05-2026-bf16",
@@ -19821,9 +19945,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.00000024",
-        "input_cache_read": "0.000000024"
+        "prompt": "0.00000013",
+        "completion": "0.00000059",
+        "input_cache_read": "0.000000002"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -38610,13 +38734,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000024",
-        "completion": "0.000000086",
-        "input_cache_read": "0.000000012"
+        "prompt": "0.000000032878",
+        "completion": "0.000000120553",
+        "input_cache_read": "0.000000009225"
       },
       "top_provider": {
         "context_length": 262144,
-        "max_completion_tokens": 32768,
+        "max_completion_tokens": 235929,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -38885,9 +39009,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000079",
-        "completion": "0.000000132",
-        "input_cache_read": "0.000000039"
+        "prompt": "0.000000059",
+        "completion": "0.000000098",
+        "input_cache_read": "0.000000029"
       },
       "top_provider": {
         "context_length": 262144,
